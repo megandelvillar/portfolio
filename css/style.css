@@ -760,3 +760,158 @@ button {
   font-size: 16px;
 }
 
+/* ~~ contact page ~~ */
+.contact-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 110px 20px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.flyer {
+  position: relative;
+  width: min(440px, 92vw);
+  padding: 34px 30px 0;
+  background: var(--paper2);
+  color: var(--night);
+  transform: rotate(-1.5deg);
+  box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.35);
+}
+
+.staple {
+  position: absolute;
+  top: 10px;
+  width: 22px;
+  height: 4px;
+  background: var(--dust);
+  border-radius: 2px;
+}
+
+.staple.s1 {
+  left: 30px;
+  transform: rotate(-6deg);
+}
+
+.staple.s2 {
+  right: 30px;
+  transform: rotate(4deg);
+}
+
+.flyer-top {
+  font-family: var(--marker);
+  font-size: 22px;
+  margin: 0;
+  color: var(--night3);
+}
+
+.flyer h1 {
+  font-family: var(--marker);
+  font-weight: normal;
+  font-size: clamp(40px, 6vw, 56px);
+  line-height: 1;
+  margin: 4px 0 12px;
+}
+
+.flyer-sub {
+  font-size: 17px;
+}
+
+.flyer p {
+  line-height: 1.45;
+}
+
+.flyer-small {
+  font-size: 13px;
+  color: var(--night3);
+}
+
+.tabs {
+  display: flex;
+  margin: 26px -30px 0;
+  border-top: 2px dashed var(--dust);
+}
+
+.tab {
+  flex: 1;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  border-left: 1px dashed var(--dust);
+  color: var(--night);
+  text-decoration: none;
+  font-size: 15px;
+  background: var(--paper2);
+  transition: transform 0.6s ease-in, opacity 0.6s;
+}
+
+.tab:first-child {
+  border-left: 0;
+}
+
+.tab:hover {
+  background: var(--mint);
+}
+
+.tab.torn {
+  transform: translateY(80px) rotate(25deg);
+  opacity: 0;
+}
+
+.side-cam {
+  position: relative;
+  width: min(400px, 86vw);
+  margin-top: 60px;
+  transform: rotate(5deg);
+}
+
+.side-cam img {
+  display: block;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.side-screen {
+  position: absolute;
+  left: 8.7%;
+  top: 17.8%;
+  width: 60.8%;
+  height: 67.6%;
+  z-index: 1;
+  background: var(--night2);
+  color: var(--mint);
+  font-family: var(--lcd);
+  font-size: clamp(26px, 5vw, 44px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cursor {
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.side-sticker {
+  bottom: -30px;
+  left: -20px;
+  z-index: 3;
+}
+
+.contact-pile {
+  display: block;
+  width: min(760px, 92vw);
+  margin: -40px auto 0;
+  filter: brightness(0.7);
+  position: relative;
+  z-index: 1;
+}

@@ -1,5 +1,45 @@
-# megan's portfolio
+# megan's garage sale 📷
 
-my portfolio website!! its a garage sale themed portfolio because i love photography and old cameras
+my portfolio!! but it's a garage sale at night.
 
-work in progress
+i love photography and a lot of my projects ended up being horror and mystery, so i wanted the whole site to feel analog, vintage and a little haunted. like digging through a pile of old cameras and tvs at someone's garage sale and finding my projects inside them.
+
+still a work in progress so some stuff is broken lol (see the list at the bottom)
+
+## what's inside
+
+* **intro** (index.html) it's dark out, you get a flashlight. click the old camera to come in
+* **the sale** (sale.html) towers of old stuff. the tv, the computer and the digicam show my projects, click them and you get a camera popup. the camera buttons actually work
+* **contact** (contact.html) a flyer with tear off tabs like the ones on light poles
+
+## projects in the sale
+
+* [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/) interactive short film
+* [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/) audio murder mystery
+* [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html) interactive comic
+
+to add a new one just add it to `js/projects.js` and put a screenshot in `img/`
+
+## how to run it
+
+just open `index.html` or use live server in vs code. no frameworks, no npm, nothing. plain html, css and js.
+
+## stuff to fix
+
+* [ ] mobile is kinda broken, the towers get tiny and the stickers cover everything
+* [ ] flashlight doesn't really work on phones (no mouse lol)
+* [ ] if you go back from the sale page the intro sometimes stays white from the flash
+* [ ] esc doesn't close the camera popup, you have to click the x
+* [ ] the tv and computer screens are a little off on some screen sizes
+* [ ] add a real pic of me in the about polaroid
+* [ ] add more projects + my photos
+* [ ] add linkedin and insta to the contact flyer
+
+## inspo
+
+* [bruno simon's folio](https://github.com/brunosimon/folio-2019) the idea that a portfolio can be a place you explore and not just a page you scroll
+* [bruno arizio's portfolio repo](https://github.com/lhbzr/bruno-arizio) plain js, no frameworks, and it still looks so good
+* [codrops demos](https://tympanus.net/codrops/demos/) hover and image effect ideas
+* [odnavin/photography](https://github.com/odnavin/photography) a simple site for photographers, made me want to keep mine simple too
+
+fonts are Permanent Marker, Special Elite and VT323 from google fonts. the cameras and garage sale piles are my own mockups.

@@ -91,3 +91,31 @@ document.getElementById('btnMenu').addEventListener('click', function () {
 
 // TODO: close with esc key
 
+// ~~ about me + mixtape notes ~~
+const notes = {
+  about: {
+    pic: "(a real photo of me coming soon lol)",
+    text: "hi i'm megan! bolivian, studying interactive media + computer science at nyu abu dhabi. i love photography, creative coding and making websites that feel like places you can walk around in."
+  },
+  mixtape: {
+    pic: "SIDE A ♪",
+    text: "songs i code to: frank ocean, mac miller, daniel caesar. on repeat. always."
+  }
+};
+
+const notePop = document.getElementById('notePop');
+const notePic = document.getElementById('notePic');
+const noteText = document.getElementById('noteText');
+
+document.querySelectorAll('.hotspot').forEach(function (spot) {
+  spot.addEventListener('click', function () {
+    const n = notes[spot.dataset.note];
+    notePic.textContent = n.pic;
+    noteText.textContent = n.text;
+    notePop.hidden = false;
+  });
+});
+
+document.getElementById('closeNote').addEventListener('click', function () {
+  notePop.hidden = true;
+});

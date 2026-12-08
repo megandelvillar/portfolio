@@ -34,6 +34,9 @@
 
     <div class="tower t-fotos">
       <img src="img/torre_fotos.webp" alt="tower of old cameras, lamps, paint cans and a typewriter">
+      <button class="hotspot" data-note="about" style="left:26%; top:43.5%; width:30%; height:12%;">
+        <span class="sticker small-sticker">about<br>me</span>
+      </button>
     </div>
 
     <div class="tower t-pantallas">
@@ -46,6 +49,9 @@
 
     <div class="tower t-musica">
       <img src="img/torre_muscia.webp" alt="tower of a gramophone, speakers, a boombox, a reel to reel and records">
+      <button class="hotspot" data-note="mixtape" style="left:24%; top:45%; width:61%; height:14%;">
+        <span class="sticker small-sticker">mix<br>tape</span>
+      </button>
     </div>
 
   </section>
@@ -90,6 +96,14 @@
     </div>
   </div>
 
+  <!-- little notes for about me + mixtape -->
+  <div class="note-pop" id="notePop" hidden>
+    <div class="polaroid" id="noteBox">
+      <button class="close-btn small" id="closeNote">x</button>
+      <div class="polaroid-pic" id="notePic"></div>
+      <div class="polaroid-text" id="noteText"></div>
+    </div>
+  </div>
 
   <script src="js/projects.js"></script>
   <script src="js/sale.js"></script>

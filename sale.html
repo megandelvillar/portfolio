@@ -62,6 +62,33 @@
     <p class="table-note">this camera has all my projects in it. click it ↑</p>
   </div>
 
+  <!-- popup when you click a camera / screen -->
+  <div class="viewer" id="viewer" hidden>
+    <button class="close-btn" id="closeViewer">x</button>
+
+    <div class="viewer-cam">
+      <img class="viewer-shot" id="viewerShot" src="" alt="">
+      <img class="frame" src="img/digicam.webp" alt="">
+      <span class="date-stamp" id="dateStamp"></span>
+      <!-- the real camera buttons work!! -->
+      <button class="cam-btn btn-play" id="btnPlay" title="open project"></button>
+      <button class="cam-btn btn-menu" id="btnMenu" title="info"></button>
+      <button class="cam-btn btn-left" id="btnLeft" title="previous"></button>
+      <button class="cam-btn btn-right" id="btnRight" title="next"></button>
+    </div>
+
+    <div class="price-tag" id="priceTag">
+      <h2 id="vTitle"></h2>
+      <p class="tag-type" id="vType"></p>
+      <p id="vText"></p>
+      <p class="tag-who" id="vWho"></p>
+      <div class="tag-btns">
+        <button id="prevBtn">&lt; prev</button>
+        <a id="vLink" href="#" target="_blank">open it ↗</a>
+        <button id="nextBtn">next &gt;</button>
+      </div>
+    </div>
+  </div>
 
 
   <script src="js/projects.js"></script>

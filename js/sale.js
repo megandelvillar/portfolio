@@ -17,4 +17,77 @@ setInterval(function () {
   }, 150);
 }, 3000);
 
+// ~~ camera popup ~~
+const viewer = document.getElementById('viewer');
+const viewerShot = document.getElementById('viewerShot');
+const dateStamp = document.getElementById('dateStamp');
+const vTitle = document.getElementById('vTitle');
+const vType = document.getElementById('vType');
+const vText = document.getElementById('vText');
+const vWho = document.getElementById('vWho');
+const vLink = document.getElementById('vLink');
+const priceTag = document.getElementById('priceTag');
+
+let current = 0;
+
+function showProject() {
+  const p = projects[current];
+  viewerShot.src = p.img;
+  dateStamp.textContent = p.date;
+  vTitle.textContent = p.title;
+  vType.textContent = p.type;
+  vText.textContent = p.text;
+  vWho.textContent = p.who;
+  vLink.href = p.link;
+}
+
+function openViewer(i) {
+  current = i;
+  showProject();
+  viewer.hidden = false;
+}
+
+function nextProject() {
+  current = current + 1;
+  if (current >= projects.length) current = 0;
+  showProject();
+}
+
+function prevProject() {
+  current = current - 1;
+  if (current < 0) current = projects.length - 1;
+  showProject();
+}
+
+// the tv and the computer open their own project
+document.querySelectorAll('.screen').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    openViewer(Number(btn.dataset.project));
+  });
+});
+
+// the digicam opens whatever is on its screen rn
+document.getElementById('digi').addEventListener('click', function () {
+  openViewer(digiIndex);
+});
+
+document.getElementById('closeViewer').addEventListener('click', function () {
+  viewer.hidden = true;
+});
+
+document.getElementById('nextBtn').addEventListener('click', nextProject);
+document.getElementById('prevBtn').addEventListener('click', prevProject);
+
+// camera buttons
+document.getElementById('btnRight').addEventListener('click', nextProject);
+document.getElementById('btnLeft').addEventListener('click', prevProject);
+document.getElementById('btnPlay').addEventListener('click', function () {
+  window.open(projects[current].link, '_blank');
+});
+document.getElementById('btnMenu').addEventListener('click', function () {
+  // hide / show the info tag
+  priceTag.classList.toggle('hide');
+});
+
+// TODO: close with esc key
 

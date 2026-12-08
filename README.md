@@ -1,5 +1,5 @@
-# megan's protfolio
+# megan's portfolio
 
-my portfolio website!! its a garage sale themed portfolio becuase i love photography and old cameras
+my portfolio website!! its a garage sale themed portfolio because i love photography and old cameras
 
-work in progres
+work in progress

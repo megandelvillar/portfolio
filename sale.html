@@ -38,6 +38,10 @@
 
     <div class="tower t-pantallas">
       <img src="img/torre_pantallas.webp" alt="tower of old tvs, a computer monitor, phones and cables">
+      <!-- tv + computer screens show projects -->
+      <button class="screen tv" data-project="0"><img src="img/heist.jpg" alt="The Heist"></button>
+      <button class="screen crt" data-project="1"><img src="img/murder.jpg" alt="Murder on Record"></button>
+      <span class="sticker screens-sticker">ON SALE!</span>
     </div>
 
     <div class="tower t-musica">
@@ -48,8 +52,19 @@
 
   <div class="ground"></div>
 
+  <!-- the digicam in front flips through all the projects -->
+  <div class="front-table">
+    <button class="digi" id="digi">
+      <img class="digi-shot" id="digiShot" src="img/comic.jpg" alt="">
+      <img class="frame" src="img/digicam_interfaz.webp" alt="teal digital camera">
+      <span class="sticker digi-sticker">ON SALE!<br>$0.99</span>
+    </button>
+    <p class="table-note">this camera has all my projects in it. click it ↑</p>
+  </div>
 
 
 
+  <script src="js/projects.js"></script>
+  <script src="js/sale.js"></script>
 </body>
 </html>

@@ -41,5 +41,6 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 * [bruno arizio's portfolio repo](https://github.com/lhbzr/bruno-arizio) plain js, no frameworks, and it still looks so good
 * [codrops demos](https://tympanus.net/codrops/demos/) hover and image effect ideas
 * [odnavin/photography](https://github.com/odnavin/photography) a simple site for photographers, made me want to keep mine simple too
+* [ahzamhaq's portfolio newspaper](https://github.com/ahzamhaq/Portfolio-Website) the fonts and the old newspaper look (datelines, double rules, newsprint dots)
 
-fonts are Permanent Marker, Special Elite and VT323 from google fonts. the cameras and garage sale piles are my own mockups.
+the typography is the same one [ahzamhaq's old newspaper portfolio](https://github.com/ahzamhaq/Portfolio-Website) uses: UnifrakturCook for the big titles, Playfair Display for headlines, Lora for text and Cormorant Garamond for the little labels (all from google fonts). VT323 is only on the camera screens. the cameras and garage sale piles are my own mockups.

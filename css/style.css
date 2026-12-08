@@ -1,5 +1,6 @@
 /* megan's garage sale */
-/* fonts: Permanent Marker (signs), Special Elite (typewriter), VT323 (camera screens) */
+/* fonts: UnifrakturCook (big titles), Playfair Display (headlines), Lora (text),
+   Cormorant Garamond (little labels), VT323 (only for the camera screens) */
 
 :root {
   --night: #0a192f;
@@ -11,8 +12,10 @@
   --paper2: #e6f1ff;
   --mint: #64ffda;
 
-  --marker: 'Permanent Marker', cursive;
-  --type: 'Special Elite', monospace;
+  --display: 'UnifrakturCook', 'Playfair Display', Georgia, serif;
+  --headline: 'Playfair Display', 'Old Standard TT', Georgia, serif;
+  --serif: 'Lora', 'Old Standard TT', Georgia, serif;
+  --meta: 'Cormorant Garamond', Georgia, serif;
   --lcd: 'VT323', monospace;
 }
 
@@ -30,7 +33,7 @@ body {
   background: radial-gradient(ellipse at 50% 30%, var(--night2) 0%, var(--night) 70%);
   background-attachment: fixed;
   color: var(--dust2);
-  font-family: var(--type);
+  font-family: var(--serif);
   overflow-x: hidden;
 }
 
@@ -67,8 +70,11 @@ button {
 }
 
 .tape {
-  font-family: var(--marker);
-  font-size: 17px;
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
   color: var(--night);
   text-decoration: none;
   background: rgba(204, 214, 246, 0.82);
@@ -96,7 +102,7 @@ button {
   position: relative;
   background: var(--paper);
   color: var(--night);
-  font-family: var(--marker);
+  font-family: var(--display);
   padding: 22px 36px 18px;
   transform: rotate(-3deg);
   box-shadow: 5px 7px 0 rgba(0, 0, 0, 0.35);
@@ -131,13 +137,19 @@ button {
 }
 
 .sign-small {
-  font-size: 22px;
+  margin-top: 6px;
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 17px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
   display: block;
 }
 
 .sign-sub {
-  font-family: var(--type);
-  font-size: 15px;
+  font-family: var(--headline);
+  font-style: italic;
+  font-size: 17px;
   margin: 10px 0 0;
 }
 
@@ -149,7 +161,9 @@ button {
   border-radius: 50%;
   background: var(--mint);
   color: var(--night);
-  font-family: var(--marker);
+  font-family: var(--headline);
+  font-weight: 900;
+  font-style: italic;
   font-size: 15px;
   line-height: 1.05;
   display: flex;
@@ -163,7 +177,9 @@ button {
 
 .hint {
   color: var(--dust);
-  font-size: 14px;
+  font-family: var(--meta);
+  font-style: italic;
+  font-size: 18px;
 }
 
 /* ~~ intro page ~~ */
@@ -186,7 +202,9 @@ button {
 }
 
 .catchy {
-  font-size: clamp(17px, 2.2vw, 23px);
+  font-family: var(--headline);
+  font-style: italic;
+  font-size: clamp(19px, 2.4vw, 26px);
   color: var(--paper2);
   margin: 34px 0 4px;
 }
@@ -236,7 +254,8 @@ button {
   z-index: 1;
   background: var(--night2);
   color: var(--mint);
-  font-family: var(--marker);
+  font-family: var(--headline);
+  font-style: italic;
   font-size: clamp(12px, 1.7vw, 22px);
   display: flex;
   align-items: center;
@@ -253,8 +272,11 @@ button {
   position: relative;
   z-index: 20;
   margin-top: 10px;
-  font-family: var(--marker);
-  font-size: 24px;
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
   color: var(--night);
   text-decoration: none;
   background: var(--paper);
@@ -513,6 +535,9 @@ button {
 
 .table-note {
   color: var(--dust);
+  font-family: var(--meta);
+  font-style: italic;
+  font-size: 18px;
   margin-top: 18px;
 }
 
@@ -642,9 +667,9 @@ button {
 }
 
 .price-tag h2 {
-  font-family: var(--marker);
-  font-weight: normal;
-  font-size: 30px;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 36px;
   margin: 0;
 }
 
@@ -656,6 +681,11 @@ button {
 
 .tag-type {
   color: var(--night3);
+  font-family: var(--meta);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 13px !important;
 }
 
 .tag-who {
@@ -672,8 +702,11 @@ button {
 
 .tag-btns button,
 .tag-btns a {
-  font-family: var(--marker);
-  font-size: 17px;
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
   color: var(--night);
   background: none;
   border: 0;
@@ -702,7 +735,8 @@ button {
   border-radius: 50%;
   background: var(--mint);
   color: var(--night);
-  font-family: var(--marker);
+  font-family: var(--headline);
+  font-weight: 700;
   font-size: 20px;
   cursor: pointer;
 }
@@ -740,14 +774,16 @@ button {
   justify-content: center;
   text-align: center;
   padding: 20px;
-  font-family: var(--lcd);
-  font-size: 24px;
+  font-family: var(--meta);
+  font-style: italic;
+  font-size: 22px;
 }
 
 .polaroid-text {
-  font-family: var(--marker);
+  font-family: var(--serif);
+  font-style: italic;
   color: var(--night);
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.3;
   margin-top: 16px;
 }
@@ -802,22 +838,27 @@ button {
 }
 
 .flyer-top {
-  font-family: var(--marker);
-  font-size: 22px;
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
   margin: 0;
   color: var(--night3);
 }
 
 .flyer h1 {
-  font-family: var(--marker);
-  font-weight: normal;
+  font-family: var(--display);
+  font-weight: 700;
   font-size: clamp(40px, 6vw, 56px);
   line-height: 1;
   margin: 4px 0 12px;
 }
 
 .flyer-sub {
-  font-size: 17px;
+  font-family: var(--headline);
+  font-style: italic;
+  font-size: 19px;
 }
 
 .flyer p {
@@ -845,7 +886,11 @@ button {
   border-left: 1px dashed var(--dust);
   color: var(--night);
   text-decoration: none;
+  font-family: var(--meta);
+  font-weight: 600;
   font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
   background: var(--paper2);
   transition: transform 0.6s ease-in, opacity 0.6s;
 }
@@ -915,3 +960,4 @@ button {
   position: relative;
   z-index: 1;
 }
+

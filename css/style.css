@@ -293,6 +293,116 @@ button {
   opacity: 1;
 }
 
+/* ~~ sale page ~~ */
+.lights {
+  position: absolute;
+  top: 58px;
+  left: 0;
+  right: 0;
+  height: 40px;
+  display: flex;
+  justify-content: space-around;
+  border-top: 2px solid var(--night3);
+  border-radius: 0 0 50% 50% / 0 0 30px 30px;
+}
+
+.lights span {
+  width: 12px;
+  height: 16px;
+  margin-top: 8px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--paper2);
+  box-shadow: 0 0 14px 4px rgba(230, 241, 255, 0.45);
+}
+
+.lights span:nth-child(odd) {
+  margin-top: 16px;
+  background: var(--mint);
+  box-shadow: 0 0 14px 4px rgba(100, 255, 218, 0.4);
+}
+
+.lights .flicker {
+  animation: flicker 3.7s infinite;
+}
+
+@keyframes flicker {
+  0%, 18%, 22%, 60%, 64%, 100% { opacity: 1; }
+  20%, 62% { opacity: 0.15; }
+  63% { opacity: 0.6; }
+}
+
+.sale-head {
+  text-align: center;
+  padding-top: 120px;
+  position: relative;
+  z-index: 5;
+}
+
+.hanging {
+  transform: rotate(1.5deg);
+}
+
+.hanging h1 {
+  font-size: clamp(34px, 6vw, 70px);
+}
+
+.towers {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 3vw;
+  padding: 30px 20px 0;
+}
+
+.tower {
+  position: relative;
+}
+
+.tower > img {
+  display: block;
+  width: 100%;
+}
+
+.t-fotos {
+  width: min(340px, 31vw);
+}
+
+.t-pantallas {
+  width: min(270px, 25vw);
+}
+
+.t-musica {
+  width: min(290px, 27vw);
+}
+
+.hotspot {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.hotspot:hover {
+  outline: 2px dashed var(--mint);
+  outline-offset: 4px;
+}
+
+.small-sticker {
+  width: 64px;
+  height: 64px;
+  font-size: 13px;
+  top: -30px;
+  right: -26px;
+}
+
+/* the driveway */
+.ground {
+  height: 70px;
+  margin-top: -30px;
+  background: linear-gradient(to bottom, rgba(35, 53, 84, 0) 0%, var(--night3) 40%, var(--night) 100%);
+}
 
 
 

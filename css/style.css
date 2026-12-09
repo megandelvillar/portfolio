@@ -608,6 +608,25 @@ button {
   pointer-events: none;
 }
 
+.viewer-cam[hidden] {
+  display: none;
+}
+
+.film-view {
+  width: min(470px, 80vw);
+}
+
+.film-view-screen {
+  position: absolute;
+  left: 24.2%;
+  top: 34.9%;
+  width: 55.3%;
+  height: 38%;
+  object-fit: cover;
+  z-index: 1;
+  background: #000;
+}
+
 .viewer-shot {
   position: absolute;
   left: 8.7%;

@@ -85,7 +85,14 @@
   <div class="viewer" id="viewer" hidden>
     <button class="close-btn" id="closeViewer">x</button>
 
-    <div class="viewer-cam">
+    <!-- videos show up in the old film camera -->
+    <div class="viewer-cam film-view" id="filmView" hidden>
+      <video class="film-view-screen" id="filmVideo" src="" autoplay muted loop playsinline></video>
+      <img class="frame" src="img/camara_vieja_frente.webp" alt="">
+    </div>
+
+    <!-- everything else shows up in the digicam -->
+    <div class="viewer-cam" id="digiView">
       <img class="viewer-shot" id="viewerShot" src="" alt="">
       <img class="frame" src="img/digicam.webp" alt="">
       <span class="date-stamp" id="dateStamp"></span>

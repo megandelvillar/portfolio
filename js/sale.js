@@ -1,18 +1,22 @@
 // sale page stuff
 
 // ~~ digicam in front flips through projects ~~
+// (only the ones that aren't videos, videos live in the film camera)
+const digiProjects = projects.filter(function (p) {
+  return p.kind !== 'video';
+});
 const digiShot = document.getElementById('digiShot');
 let digiIndex = 0;
 
 setInterval(function () {
   digiIndex = digiIndex + 1;
-  if (digiIndex >= projects.length) {
+  if (digiIndex >= digiProjects.length) {
     digiIndex = 0;
   }
   // little blink like a shutter
   digiShot.style.opacity = 0;
   setTimeout(function () {
-    digiShot.src = projects[digiIndex].img;
+    digiShot.src = digiProjects[digiIndex].img;
     digiShot.style.opacity = 1;
   }, 150);
 }, 3000);
@@ -27,13 +31,27 @@ const vText = document.getElementById('vText');
 const vWho = document.getElementById('vWho');
 const vLink = document.getElementById('vLink');
 const priceTag = document.getElementById('priceTag');
+const digiView = document.getElementById('digiView');
+const filmView = document.getElementById('filmView');
+const filmVideo = document.getElementById('filmVideo');
 
 let current = 0;
 
 function showProject() {
   const p = projects[current];
-  viewerShot.src = p.img;
-  dateStamp.textContent = p.date;
+
+  // videos go in the film camera, the rest in the digicam
+  if (p.kind === 'video') {
+    digiView.hidden = true;
+    filmView.hidden = false;
+    filmVideo.src = p.video;
+  } else {
+    filmView.hidden = true;
+    digiView.hidden = false;
+    viewerShot.src = p.img;
+    dateStamp.textContent = p.date;
+  }
+
   vTitle.textContent = p.title;
   vType.textContent = p.type;
   vText.textContent = p.text;
@@ -68,7 +86,15 @@ document.querySelectorAll('.screen').forEach(function (btn) {
 
 // the digicam opens whatever is on its screen rn
 document.getElementById('digi').addEventListener('click', function () {
-  openViewer(digiIndex);
+  openViewer(projects.indexOf(digiProjects[digiIndex]));
+});
+
+// the film camera opens the first video
+document.getElementById('filmCam').addEventListener('click', function () {
+  const firstVideo = projects.findIndex(function (p) {
+    return p.kind === 'video';
+  });
+  openViewer(firstVideo);
 });
 
 document.getElementById('closeViewer').addEventListener('click', function () {

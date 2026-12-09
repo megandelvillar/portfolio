@@ -289,18 +289,6 @@ button {
   background: var(--mint);
 }
 
-/* the dark. a hole in it follows the mouse */
-.dark {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 10;
-  background: radial-gradient(circle at var(--x, 50%) var(--y, 65%),
-    rgba(10, 25, 47, 0) 0px,
-    rgba(10, 25, 47, 0) 110px,
-    rgba(10, 25, 47, 0.94) 270px);
-}
-
 .flash {
   position: fixed;
   inset: 0;

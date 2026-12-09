@@ -6,7 +6,7 @@
 const projects = [
   {
     title: "The Heist",
-    kind: "vidoe",
+    kind: "video",
     type: "interactive short film",
     date: "'26 11 25",
     img: "img/heist.jpg",

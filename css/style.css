@@ -482,6 +482,54 @@ button {
   z-index: 3;
 }
 
+.cams {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 4vw;
+}
+
+/* old film camera, the video plays behind the glass */
+.film-cam {
+  position: relative;
+  width: min(300px, 40vw);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform: rotate(3deg);
+  transition: transform 0.2s;
+}
+
+.film-cam:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.film-cam .frame {
+  display: block;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.film-screen {
+  position: absolute;
+  left: 24.2%;
+  top: 34.9%;
+  width: 55.3%;
+  height: 38%;
+  object-fit: cover;
+  z-index: 1;
+  background: #000;
+}
+
+.film-sticker {
+  top: -18px;
+  left: -22px;
+  z-index: 3;
+}
+
 .digi {
   position: relative;
   width: min(430px, 82vw);

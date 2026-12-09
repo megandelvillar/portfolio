@@ -47,7 +47,7 @@
     <div class="tower t-pantallas">
       <img src="img/torre_pantallas.webp" alt="tower of old tvs, a computer monitor, phones and cables">
       <!-- tv + computer screens show projects -->
-      <button class="screen tv" data-project="0"><img src="img/heist.jpg" alt="The Heist"></button>
+      <button class="screen tv" data-project="2"><img src="img/comic.jpg" alt="NYUAD Experiences"></button>
       <button class="screen crt" data-project="1"><img src="img/murder.jpg" alt="Murder on Record"></button>
       <span class="sticker screens-sticker">ON SALE!</span>
     </div>
@@ -63,14 +63,22 @@
 
   <div class="ground"></div>
 
-  <!-- the digicam in front flips through all the projects -->
+  <!-- front table: the old film camera has the videos, the digicam has everything else -->
   <div class="front-table">
-    <button class="digi" id="digi">
-      <img class="digi-shot" id="digiShot" src="img/comic.jpg" alt="">
-      <img class="frame" src="img/digicam_interfaz.webp" alt="teal digital camera">
-      <span class="sticker digi-sticker">ON SALE!<br>$0.99</span>
-    </button>
-    <p class="table-note">this camera has all my projects in it. click it ↑</p>
+    <div class="cams">
+      <button class="film-cam" id="filmCam">
+        <video class="film-screen" src="video/heist_preview.mp4" autoplay muted loop playsinline></video>
+        <img class="frame" src="img/camara_vieja_frente.webp" alt="old wooden film camera">
+        <span class="sticker film-sticker">videos<br>$2</span>
+      </button>
+
+      <button class="digi" id="digi">
+        <img class="digi-shot" id="digiShot" src="img/comic.jpg" alt="">
+        <img class="frame" src="img/digicam_interfaz.webp" alt="teal digital camera">
+        <span class="sticker digi-sticker">ON SALE!<br>$0.99</span>
+      </button>
+    </div>
+    <p class="table-note">the old camera has my videos, the digicam has everything else. click them ↑</p>
   </div>
 
   <!-- popup when you click a camera / screen -->

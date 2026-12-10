@@ -1991,6 +1991,18 @@ body.night .btn:hover {
 
 /* ~~ entrance and header on phones ~~ */
 @media (max-width: 860px) {
+  /* little notes in the garage were touching the edges */
+  .hint,
+  .table-note {
+    padding: 0 20px;
+  }
+
+  /* popup buttons go in two lines if they don't fit */
+  .tag-btns {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
   /* text on top, the pile under it */
   .intro-wrap {
     grid-template-columns: 1fr;

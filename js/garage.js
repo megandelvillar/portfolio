@@ -61,3 +61,21 @@ setInterval(function () {
 document.getElementById('digi').addEventListener('click', function () {
   openProject(projects, digiIndex);
 });
+
+// ~~ the comms lab box ~~
+// opens a note with a list, and each one opens its project
+const commsLab = projects.filter(function (p) { return p.commsLab; });
+
+document.getElementById('commsBox').addEventListener('click', function () {
+  let list = '';
+  commsLab.forEach(function (p, i) {
+    list += `<button class="box-item" data-i="${i}">${p.title} <small>${p.type}</small></button>`;
+  });
+  openNote('COMMS LAB', 'my Communications Lab projects, pick one:<div class="box-list">' + list + '</div>');
+
+  document.querySelectorAll('.box-item').forEach(function (item) {
+    item.addEventListener('click', function () {
+      openProject(commsLab, Number(item.dataset.i));
+    });
+  });
+});

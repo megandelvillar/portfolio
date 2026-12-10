@@ -168,7 +168,7 @@ function renderRacks() {
 }
 
 // the posters get pinned on cork boards, one board per series
-// same idea as the racks but seperate, because posters don't go on hangers lol
+// same idea as the racks but separate, because posters don't go on hangers lol
 function renderBoards() {
   const boards = document.getElementById('boards');
   if (!boards) return;   // only the design stall has boards

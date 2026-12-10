@@ -125,6 +125,49 @@ function renderPhotos() {
   });
 }
 
+// ~~ graphic design ~~
+// every series gets its own clothes rack and the designs hang from it on hangers
+function renderRacks() {
+  const racks = document.getElementById('racks');
+  if (!racks) return;   // only the design stall has racks
+
+  const designs = projects.filter(function (p) { return p.room === 'design'; });
+
+  Object.keys(designSeries).forEach(function (key, n) {
+    const series = designSeries[key];
+    const list = designs.filter(function (p) { return p.series === key; });
+    if (list.length === 0) return;
+
+    const rack = document.createElement('div');
+    rack.className = 'rack';
+
+    // a tag at the start of the rack, like the ones on the tapes
+    rack.innerHTML = `
+      <div class="series-card">
+        <span class="series-side">rack 0${n + 1}</span>
+        <h3>${series.name}</h3>
+        <p>${series.blurb}</p>
+      </div>`;
+
+    list.forEach(function (p, i) {
+      const item = document.createElement('button');
+      item.className = 'hanging';
+      item.innerHTML = `
+        <span class="hanger"></span>
+        <img src="${p.img.replace('design/', 'design/small/')}" alt="${p.title}" loading="lazy">
+        ${p.favorite ? '<span class="tag-label">my favorite</span>' : ''}
+        <span class="photo-name">${p.title}</span>`;
+      item.addEventListener('click', function () {
+        openProject(list, i);
+      });
+      rack.appendChild(item);
+    });
+
+    racks.appendChild(rack);
+  });
+}
+
 renderSigns();
 renderRoom();
 renderPhotos();
+renderRacks();

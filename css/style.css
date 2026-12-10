@@ -1911,3 +1911,106 @@ button {
   border-color: var(--carbon);
   color: var(--neon-yellow);
 }
+
+/* ~~ graphic design stall: clothes racks ~~ */
+.design-room {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+/* the metal bar goes along everything you can scroll */
+.rack {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  overflow-x: auto;
+  padding: 40px 40px 50px;
+  background: linear-gradient(to bottom, transparent 22px, #8d8a86 22px, #d4d1cc 25px, #77736e 30px, transparent 30px);
+  background-attachment: local;
+}
+
+.rack + .rack {
+  margin-top: 10px;
+}
+
+.rack .series-card {
+  margin-top: 44px;
+}
+
+/* each design hangs from a wooden hanger */
+.hanging {
+  flex: none;
+  position: relative;
+  padding: 26px 0 28px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-origin: top center;
+  transition: transform 0.3s;
+}
+
+/* a little swing when you hover, like when you touch clothes on a rack */
+.hanging:hover {
+  transform: rotate(2deg);
+}
+
+/* the hook (metal) and the hanger (wood) */
+.hanger {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  width: 70%;
+  height: 44px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.hanger::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 16px;
+  height: 22px;
+  margin-left: -8px;
+  border: 3px solid #8d8a86;
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+}
+
+.hanger::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  border-radius: 6px;
+  background: var(--brick);
+  box-shadow: 0 3px 4px rgba(36, 26, 22, 0.3);
+}
+
+.hanging img {
+  display: block;
+  height: 280px;
+  width: auto;
+  box-shadow: 0 8px 16px rgba(36, 26, 22, 0.25);
+}
+
+/* the "my favorite" tag on the hanger */
+.hanging .tag-label {
+  top: 30px;
+  right: -12px;
+}
+
+@media (max-width: 760px) {
+  .rack {
+    gap: 22px;
+    padding: 36px 20px 40px;
+  }
+
+  .hanging img {
+    height: 200px;
+  }
+}

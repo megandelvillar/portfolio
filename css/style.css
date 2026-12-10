@@ -1,6 +1,6 @@
 /* megan's garage sale */
-/* fonts: UnifrakturCook (big titles), Playfair Display (headlines), Lora (text),
-   Cormorant Garamond (little labels), VT323 (only for the camera screens) */
+/* fonts: Letrero Paceño (titles, i made it from my specimen), Barlow (text),
+   Courier Prime (little tags), VT323 (only for the camera screens) */
 
 :root {
   /* ~~ aguayo y ladrillo palette ~~ */
@@ -103,102 +103,6 @@ img {
 
 button {
   font-family: inherit;
-}
-
-/* ~~ masking tape nav ~~ */
-.tape-nav {
-  position: fixed;
-  top: 14px;
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: center;
-  gap: 18px;
-  z-index: 60;
-}
-
-.tape {
-  font-family: var(--meta);
-  font-weight: 600;
-  font-size: 15px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ink);
-  text-decoration: none;
-  background: var(--paper);
-  padding: 6px 18px;
-  transform: rotate(-2deg);
-  /* zigzag ends like ripped tape */
-  clip-path: polygon(0 0, 4% 15%, 0 30%, 4% 45%, 0 60%, 4% 75%, 0 90%, 3% 100%, 97% 100%, 100% 88%, 96% 74%, 100% 60%, 96% 46%, 100% 32%, 96% 18%, 100% 0);
-}
-
-.tape:nth-child(2) {
-  transform: rotate(1.5deg);
-}
-
-.tape:nth-child(3) {
-  transform: rotate(-1deg);
-}
-
-.tape:hover {
-  background: var(--accent);
-}
-
-/* ~~ cardboard / paper signs ~~ */
-.sign {
-  display: inline-block;
-  position: relative;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--display);
-  padding: 22px 36px 18px;
-  transform: rotate(-3deg);
-  box-shadow: 5px 7px 0 rgba(0, 0, 0, 0.35);
-}
-
-/* two pieces of tape on top */
-.sign::before,
-.sign::after {
-  content: "";
-  position: absolute;
-  top: -13px;
-  width: 74px;
-  height: 26px;
-  background: rgba(240, 230, 210, 0.5);
-}
-
-.sign::before {
-  left: 16px;
-  transform: rotate(-8deg);
-}
-
-.sign::after {
-  right: 16px;
-  transform: rotate(7deg);
-}
-
-.sign h1 {
-  margin: 0;
-  font-weight: normal;
-  line-height: 0.95;
-  letter-spacing: 1px;
-}
-
-.sign-small {
-  margin-top: 6px;
-  font-family: var(--meta);
-  font-weight: 600;
-  font-size: 17px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  display: block;
-}
-
-.sign-sub {
-  font-family: var(--headline);
-  font-style: italic;
-  font-size: 17px;
-  margin: 10px 0 0;
 }
 
 /* round price stickers */
@@ -933,7 +837,6 @@ button {
 }
 
 /* newsprint dots on the paper stuff */
-.sign,
 .flyer,
 .polaroid,
 .price-tag {
@@ -941,14 +844,7 @@ button {
   background-size: 4px 4px;
 }
 
-/* thin frame inside the sign like an old newspaper ad */
-.sign {
-  outline: 1px solid rgba(36, 26, 22, 0.55);
-  outline-offset: -9px;
-}
-
 /* ink bleeding a little into the paper */
-.sign h1,
 .flyer h1,
 .price-tag h2 {
   text-shadow: 0 0 1px rgba(36, 26, 22, 0.45);
@@ -1296,7 +1192,6 @@ button {
 }
 
 /* ~~ easier to read titles ~~ */
-.sign h1,
 .price-tag h2,
 .flyer h1 {
   font-weight: normal;
@@ -1554,25 +1449,6 @@ button {
 
 /* ~~ phones and small windows ~~ */
 @media (max-width: 760px) {
-  .tape-nav {
-    top: 10px;
-    gap: 6px;
-  }
-
-  .tape {
-    font-size: 12px;
-    padding: 5px 10px;
-    letter-spacing: 0.04em;
-  }
-
-  .sign {
-    padding: 16px 18px 12px;
-  }
-
-  .lights {
-    top: 46px;
-  }
-
   /* towers go one under the other */
   .towers {
     flex-direction: column;

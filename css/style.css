@@ -2155,3 +2155,19 @@ button {
     font-size: 12px;
   }
 }
+
+/* bigger spots to tap with a finger. the links look the same,
+   there's just an invisble box around them that also counts */
+@media (max-width: 760px) {
+  .home-sign,
+  .footer-links a {
+    position: relative;
+  }
+
+  .home-sign::after,
+  .footer-links a::after {
+    content: "";
+    position: absolute;
+    inset: -12px -8px;
+  }
+}

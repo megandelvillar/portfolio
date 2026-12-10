@@ -14,7 +14,7 @@ up top there's a little del vill-arts sign in the corner (it takes you back to t
 * **browse the stalls** (garage.html) the garage. three towers of old stuff against a brick wall, where almost everything has a tag and opens something. the signs at the top (like the ones on the minibus windshields in bolivia) take you to each stall
 * **stalls**, one page each:
   * websites (websites.html) the heist plays in the old film camera, the rest are on tvs
-  * photography (photo.html) the tape came out of the cassette so i put my photos on it. one tape per series: landscapes from bolivia (mostly the salar), a cholet, the nyuad music program and lucid dreams
+  * photography (photo.html) the tape came out of the cassette so i put my photos on it. one tape per series: places in bolivia (the salar, the forest), plants from bolivia, a cholet, khofisuyo (a coffee shop where i worked), the nyuad music program and the lucid dreams triptych
   * creative coding (coding.html) my p5.js sketches, they run for real inside the tv so you can play with them
   * graphic design is coming soon (for now it says "back in 5 min")
 * **new arrivals** (new.html) my newest projects, right now everything from comms lab
@@ -28,7 +28,7 @@ the tabs, the phone menu and the footer are made in `js/layout.js` so i don't ha
 
 * creative coding: Megan Self Portrait, Spiraling Kantuta, YOaMoNUEvAYoL, Salteñada, Music Producer (i also connected it to an arduino kit so it works like a mini dj booth)
 * websites: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/), [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html)
-* photography: bolivia, a cholet, the nyuad music program and lucid dreams
+* photography: places in bolivia, plants, a cholet, khofisuyo, the nyuad music program and lucid dreams
 
 the heist, murder on record and nyuad experiences were for Communications Lab, so they also show up in new arrivals.
 

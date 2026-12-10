@@ -46,6 +46,8 @@ function goToRoom(key) {
     window.location.href = r.page;
     return;
   }
+  // rooms i'm still setting up get the classic sign from the little shops in bolivia
+  openNote('VUELVO<br>EN 5 MIN', 'the ' + r.name + ' room is still being set up. come back soon!');
 }
 
 // ~~ letreros ~~

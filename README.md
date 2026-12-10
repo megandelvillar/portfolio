@@ -8,10 +8,10 @@ still a work in progress so some stuff is broken lol (see the list at the bottom
 
 ## how it's organized
 
-the tabs on top are the only thing up there: browse the stalls, new arrivals, special finds, about the shopkeeper and contact. on phones they open in a full screen menu.
+up top there's a little del vill-arts sign in the corner (it takes you back to the entrance) and the tabs: browse the stalls, new arrivals, special finds, about the shopkeeper and contact. on phones the tabs open in a full screen menu.
 
 * **entrance** (index.html) the title stays stuck while the page slides over it, and then you scroll down to the three main stalls: websites, photography and creative code
-* **browse the stalls** (garage.html) the garage. three towers of old stuff where almost everything has a tag and opens something. the signs at the top (like the ones on the minibus windshields in bolivia) take you to each stall. in front there's the old film camera with the heist, a box with my comms lab projects, a walkman with my photography tape and a digicam that shuffles through everything
+* **browse the stalls** (garage.html) the garage. three towers of old stuff against a brick wall, where almost everything has a tag and opens something. the signs at the top (like the ones on the minibus windshields in bolivia) take you to each stall
 * **stalls**, one page each:
   * websites (websites.html) the heist plays in the old film camera, the rest are on tvs
   * photography (photo.html) the tape came out of the cassette so i put my photos on it. one tape per series: landscapes from bolivia (mostly the salar), a cholet, the nyuad music program and lucid dreams
@@ -20,7 +20,7 @@ the tabs on top are the only thing up there: browse the stalls, new arrivals, sp
 * **new arrivals** (new.html) my newest projects, right now everything from comms lab
 * **special finds** (special.html) my favorites: the heist, spiraling kantuta and the guy getting dragged in lucid dreams
 * **about the shopkeeper** (about.html) me, and made in bolivia
-* **contact** (contact.html) a flyer with tear off tabs like the ones on light poles
+* **contact** (contact.html) a flyer with tear off tabs like the ones on light poles. when you pull one it falls, the link opens, and 2 seconds later there's a new one. the email ones open gmail with my email already in it
 
 the tabs, the phone menu and the footer are made in `js/layout.js` so i don't have to copy them into every page.
 
@@ -30,7 +30,7 @@ the tabs, the phone menu and the footer are made in `js/layout.js` so i don't ha
 * websites: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/), [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html)
 * photography: bolivia, a cholet, the nyuad music program and lucid dreams
 
-the heist, murder on record and nyuad experiences were for Communications Lab, so they also show up in new arrivals and in the comms lab box.
+the heist, murder on record and nyuad experiences were for Communications Lab, so they also show up in new arrivals.
 
 ## how to add a project
 
@@ -53,7 +53,8 @@ the stalls are at the bottom of the same file. a stall with `page: null` shows t
 * `js/popup.js` the one popup everything opens in
 * `js/rooms.js` fills the stall pages, the photo tapes and the signs
 * `js/garage.js` everything you can click in the garage
-* `js/layout.js` tabs, phone menu and the footer
+* `js/contact.js` the tear off tabs
+* `js/layout.js` the home sign, tabs, phone menu and the footer
 * `js/letters.js` colors for the sign letters (every letter of a title is a random color, and some signs "ran out" of a color for a letter or two)
 * `js/scroll.js` fade in when things show up, the parallax piles and the title on the entrance
 * `fonts/` my sign font

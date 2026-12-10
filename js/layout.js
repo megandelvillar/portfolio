@@ -25,7 +25,6 @@ document.body.insertAdjacentHTML('afterbegin', `
   <header class="site-header">
     <a class="logo" href="index.html"><span class="pink">Megan</span> <span class="yellow">del Villar</span></a>
     <nav class="site-nav">${navLinks}</nav>
-    <button class="mode-btn" id="modeBtn" title="day / night">☾ noche</button>
     <a class="contact-tag" href="contact.html">contact</a>
     <button class="menu-btn" id="menuBtn" title="menu">☰</button>
   </header>
@@ -43,25 +42,6 @@ document.getElementById('menuBtn').addEventListener('click', function () {
 });
 document.getElementById('menuClose').addEventListener('click', function () {
   phoneMenu.hidden = true;
-});
-
-// ~~ day / night ~~
-// night mode is just a class on the body, the css changes the colors
-const modeBtn = document.getElementById('modeBtn');
-
-function setMode(night) {
-  document.body.classList.toggle('night', night);
-  modeBtn.textContent = night ? '☀ día' : '☾ noche';
-  // remember it for the next page (localStorage can fail in some browsers so i try)
-  try { localStorage.setItem('mode', night ? 'night' : 'day'); } catch (e) {}
-}
-
-let savedMode = 'day';
-try { savedMode = localStorage.getItem('mode') || 'day'; } catch (e) {}
-setMode(savedMode === 'night');
-
-modeBtn.addEventListener('click', function () {
-  setMode(!document.body.classList.contains('night'));
 });
 
 // ~~ footer: the illimani at night with the city lights ~~

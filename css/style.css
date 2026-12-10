@@ -1864,41 +1864,6 @@ button {
   margin-top: 0;
 }
 
-/* ~~ night mode ~~ */
-body.night {
-  --bg: var(--night);
-  --panel: var(--night-raised);
-  --text: var(--cream);
-  --muted: var(--adobe);
-  --button: var(--lamp);
-}
-
-body.night .btn {
-  color: var(--carbon);
-}
-
-body.night .btn:hover {
-  background: var(--cream);
-  border-color: var(--cream);
-}
-
-.mode-btn {
-  margin-left: auto;
-  padding: 6px 12px;
-  border: 2px solid var(--text);
-  background: transparent;
-  color: var(--text);
-  font-family: var(--body);
-  font-weight: 700;
-  font-size: 13px;
-  cursor: pointer;
-}
-
-.mode-btn:hover {
-  background: var(--text);
-  color: var(--bg);
-}
-
 /* ~~ entrance and header on phones ~~ */
 @media (max-width: 860px) {
   /* little notes in the garage were touching the edges */
@@ -1926,12 +1891,6 @@ body.night .btn:hover {
 
   .logo {
     font-size: 19px;
-    white-space: nowrap;
-  }
-
-  .mode-btn {
-    padding: 5px 8px;
-    font-size: 12px;
     white-space: nowrap;
   }
 }

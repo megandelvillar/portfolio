@@ -1595,12 +1595,10 @@ button {
     var(--magenta) 6px 8px, var(--orange) 8px 10px, var(--green) 10px 12px, var(--purple) 12px 14px);
 }
 
-/* ~~ header ~~ */
+/* ~~ tabs on top ~~ */
 .site-header {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  justify-content: center;
   max-width: 1200px;
   margin: 0 auto;
   padding: 22px 32px;
@@ -1608,53 +1606,41 @@ button {
   z-index: 60;
 }
 
-/* the logo is a tiny sign */
-.logo {
-  padding: 4px 10px 1px;
-  background: var(--carbon);
-  font-family: var(--display);
-  font-style: italic;
-  font-size: 24px;
-  text-transform: uppercase;
+/* little paper tabs, the page you're on is the mustard one */
+.top-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.top-tabs a {
+  padding: 8px 14px;
+  background: var(--adobe);
+  color: var(--carbon);
+  font-weight: 600;
+  font-size: 15px;
   text-decoration: none;
+  box-shadow: 2px 3px 0 rgba(36, 26, 22, 0.25);
+  transition: transform 0.15s;
+}
+
+.top-tabs a:nth-child(odd) {
   transform: rotate(-1.5deg);
 }
 
-.site-nav {
-  display: flex;
-  gap: 26px;
+.top-tabs a:nth-child(even) {
+  transform: rotate(1deg);
 }
 
-.site-nav a {
-  color: var(--text);
-  font-weight: 500;
-  font-size: 16px;
-  text-decoration: none;
-  padding-bottom: 3px;
-  border-bottom: 3px solid transparent;
-}
-
-.site-nav a:hover,
-.site-nav a.here {
-  border-bottom-color: var(--button);
-}
-
-/* mostaza tag like the ones in the garage */
-.contact-tag {
-  padding: 6px 12px;
-  background: var(--accent);
-  color: var(--carbon);
-  font-family: var(--body);
-  font-weight: 700;
-  font-size: 13px;
-  text-transform: uppercase;
-  text-decoration: none;
-  transform: rotate(-3deg);
-}
-
-.contact-tag:hover {
+.top-tabs a:hover {
+  transform: translateY(-3px);
   background: var(--carbon);
   color: var(--neon-yellow);
+}
+
+.top-tabs a.here {
+  background: var(--mustard);
 }
 
 .menu-btn {
@@ -1668,13 +1654,13 @@ button {
   cursor: pointer;
 }
 
-/* ~~ phone menu: big signs on the night ~~ */
+/* ~~ phone menu: big signs ~~ */
 .phone-menu {
   position: fixed;
   inset: 0;
   z-index: 90;
   padding: 90px 26px 30px;
-  background: var(--night);
+  background: var(--cream);
   overflow-y: auto;
 }
 
@@ -1687,8 +1673,6 @@ button {
   position: absolute;
   top: 22px;
   right: 22px;
-  border-color: var(--cream);
-  color: var(--cream);
 }
 
 .phone-menu nav {
@@ -1698,31 +1682,24 @@ button {
   gap: 16px;
 }
 
-.phone-menu nav a:not(.contact-tag) {
+.phone-menu nav a {
   padding: 6px 14px 0;
   background: var(--carbon);
+  color: var(--neon-yellow);
   font-family: var(--display);
   font-style: italic;
-  font-size: clamp(34px, 10vw, 54px);
+  font-size: clamp(28px, 8.5vw, 46px);
   text-transform: uppercase;
   text-decoration: none;
 }
 
-.phone-menu nav a:nth-child(even) {
-  transform: rotate(1deg);
-}
-
-.phone-menu nav a:nth-child(odd) {
-  transform: rotate(-1.5deg);
-}
-
-.phone-menu .contact-tag {
-  margin-top: 16px;
-}
+.phone-menu nav a:nth-child(4n+1) { color: var(--neon-pink); transform: rotate(-1.5deg); }
+.phone-menu nav a:nth-child(4n+2) { color: var(--neon-lime); transform: rotate(1deg); }
+.phone-menu nav a:nth-child(4n+3) { color: var(--neon-yellow); transform: rotate(-1deg); }
+.phone-menu nav a:nth-child(4n+4) { color: var(--neon-orange); transform: rotate(1.5deg); }
 
 @media (max-width: 860px) {
-  .site-nav,
-  .site-header > .contact-tag {
+  .top-tabs {
     display: none;
   }
 
@@ -1731,6 +1708,7 @@ button {
   }
 
   .site-header {
+    justify-content: flex-end;
     padding: 18px 20px;
   }
 }
@@ -1889,10 +1867,6 @@ button {
     right: 0;
   }
 
-  .logo {
-    font-size: 19px;
-    white-space: nowrap;
-  }
 }
 
 /* ~~ the real tvs ~~ */

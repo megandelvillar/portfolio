@@ -1969,3 +1969,17 @@ body.night .btn:hover {
   left: 0;
   top: 0;
 }
+
+/* a real photo inside the polaroid */
+.polaroid-pic:has(img) {
+  height: 300px;
+  padding: 0;
+}
+
+.polaroid-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  filter: sepia(0.15) contrast(1.05);   /* a little bit of old film */
+}

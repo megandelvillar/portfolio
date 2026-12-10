@@ -141,6 +141,7 @@ window.addEventListener('resize', function () {
 function openNote(big, small) {
   popupList = [];
   popupFrame.className = 'popup-frame';
+  popupFrame.style.width = '';   // the tvs change it
   popupFrame.innerHTML = `
     <div class="polaroid">
       <div class="polaroid-pic">${big}</div>

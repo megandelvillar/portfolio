@@ -59,12 +59,10 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 * [ ] the contact flyer still looks like the old newspaper version
 * [ ] the city lights in the footer are random so sometimes they look a little weird
 * [ ] cassettes for the menu instead of the tape
-* [ ] a real tv png instead of the css one
 * [ ] if you go back from the garage the entrance sometimes stays white from the flash
 * [ ] the tv and computer screens on the tower are a little off on some screen sizes
 * [ ] the film camera in the garage only plays the first video
 * [ ] yoamonuevayol sometimes gets stuck on "Loading..." inside the p5 page
-* [ ] add a real pic of me in the about polaroid
 * [ ] add linkedin and insta to the contact flyer
 
 ## inspo

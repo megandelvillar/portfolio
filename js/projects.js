@@ -99,7 +99,7 @@ const projects = [
     type: "game",
     year: "2026",
     img: "img/projects/saltena.jpg",
-    sketch: "DoNzovs1b",
+    sketch: "DoNzovs1B",
     size: "full",
     text: "A cooking game where you learn to make salteñas, the most iconic Bolivian dish (in my opinion). It's inspired by Papa's Pizzeria, which I played as a kid: orders come in at random and you have to fill four salteñas following each recipe. My little brother was my first tester, and thanks to him the tutorial got a lot better.",
     how: "Everything is drawn with p5 shapes and organized in classes, over an aguayo background in pointillism."

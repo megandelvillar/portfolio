@@ -21,6 +21,8 @@ tabs.forEach(function (t) {
 document.body.insertAdjacentHTML('afterbegin', `
   <div class="aguayo"></div>
   <header class="site-header">
+    <!-- little sign in the corner that takes you back to the entrance -->
+    <a class="home-sign sign-title" href="index.html" title="back to the entrance"><span>Del Vill-Arts</span></a>
     <nav class="top-tabs">${tabLinks}</nav>
     <button class="menu-btn" id="menuBtn" title="menu">☰</button>
   </header>

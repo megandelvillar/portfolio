@@ -141,11 +141,10 @@ const projects = [
   { title: "Drums and bass", room: "photo", kind: "photo", series: "music", img: "img/photos/drums_and_bass.jpg", text: "Drums and bass on stage." },
   { title: "Trio", room: "photo", kind: "photo", series: "music", img: "img/photos/trio.jpg", text: "A string trio playing." },
 
-  { title: "Lucid dreams", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_dreams.jpg", text: "What it feels like to have a lucid dream and be able to shape it." },
-
-  { title: "Untitled 1", room: "photo", kind: "photo", series: "portraits", img: "img/photos/portrait_1.jpg", text: "" },
-  { title: "Untitled 2", room: "photo", kind: "photo", series: "portraits", img: "img/photos/portrait_2.jpg", text: "" },
-  { title: "Untitled 3", room: "photo", kind: "photo", series: "portraits", img: "img/photos/portrait_3.jpg", text: "" },
+  { title: "The room", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_dreams.jpg", text: "For my IB project: what it feels like to have a lucid dream and be able to shape it." },
+  { title: "Pulled", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_1.jpg", text: "" },
+  { title: "Eyes closed", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_2.jpg", text: "" },
+  { title: "Dragged", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_3.jpg", text: "" },
 ];
 
 // each series is its own tape in the photo room, in this order
@@ -153,8 +152,7 @@ const photoSeries = {
   bolivia:   { name: "landscapes · bolivia",   blurb: "Places in Bolivia, mostly the Salar de Uyuni." },
   cholet:    { name: "cholet · bolivia",       blurb: "Inside a cholet, the colorful buildings in Bolivia. This one has a wrestling ring in the middle." },
   music:     { name: "music program · nyuad",  blurb: "Photos I took for the NYUAD music program, from rehearsals to the stage." },
-  lucid:     { name: "lucid dreams · ib",      blurb: "For my IB project about lucid dreams." },
-  portraits: { name: "portraits",              blurb: "A little series of portraits." }
+  lucid:     { name: "lucid dreams",           blurb: "What it feels like to have a lucid dream and be able to shape it." }
 };
 
 // the rooms of the garage (the stalls)

@@ -148,3 +148,11 @@ function closePopup() {
 }
 
 document.getElementById('popupClose').addEventListener('click', closePopup);
+
+// esc or clicking the dark part outside also closes it
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && !popup.hidden) closePopup();
+});
+popup.addEventListener('click', function (e) {
+  if (e.target === popup) closePopup();
+});

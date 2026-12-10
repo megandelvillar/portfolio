@@ -15,7 +15,7 @@ const projects = [
   // ~~ comms lab stuff ~~
   {
     title: "The Heist",
-    room: "videos",
+    room: "websites",
     kind: "video",
     commsLab: true,
     type: "interactive short film",
@@ -157,14 +157,13 @@ const photoSeries = {
   portraits: { name: "portraits",              blurb: "A little series of portraits." }
 };
 
-// the rooms of the garage
-// page: null means i'm still setting that room up
+// the rooms of the garage (the stalls)
+// page: null means i'm still setting that one up
 const rooms = {
-  coding:   { name: "creative coding", page: "coding.html",   blurb: "Sketches you can actually play with, all made in p5.js." },
   websites: { name: "websites",        page: "websites.html", blurb: "Things I built for the browser." },
-  videos:   { name: "videos",          page: "videos.html",   blurb: "Stories told with a camera, watched through an old one." },
-  design:   { name: "graphic design",  page: null,            blurb: "" },
-  photo:    { name: "photography",     page: "photo.html",    blurb: "My photos on a mixtape." }
+  photo:    { name: "photography",     page: "photo.html",    blurb: "My photos on a mixtape." },
+  coding:   { name: "creative coding", page: "coding.html",   blurb: "Sketches you can actually play with, all made in p5.js." },
+  design:   { name: "graphic design",  page: null,            blurb: "" }
 };
 
 // links to the p5 editor

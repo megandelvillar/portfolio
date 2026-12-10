@@ -47,13 +47,13 @@ function goToRoom(key) {
     window.location.href = r.page;
     return;
   }
-  // rooms i'm still setting up get the classic sign from the little shops in bolivia
-  openNote('VUELVO<br>EN 5 MIN', 'the ' + r.name + ' room is still being set up. come back soon!');
+  // stalls i'm still setting up get the classic sign from the little shops in bolivia
+  openNote('BACK<br>IN 5 MIN', 'the ' + r.name + ' stall is still being set up. come back soon!');
 }
 
 // ~~ signs ~~
 // the minibuses in la paz have signs on the windshield that say where they go.
-// here they say which rooms you can go to
+// here they say which stalls you can go to
 function renderSigns() {
   document.querySelectorAll('.signs').forEach(function (box) {
     let html = '';

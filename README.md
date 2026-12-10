@@ -13,7 +13,7 @@ still a work in progress so some stuff is broken lol (see the list at the bottom
 * **rooms**, one page each:
   * creative coding (coding.html) my p5.js sketches, they run for real inside the tv so you can play with them
   * websites (websites.html)
-  * photography (photo.html) the tape came out of the cassette so i taped my photos on it. you slide along it to see them all
+  * photography (photo.html) the tape came out of the cassette so i taped my photos on it. there's one tape per series: landscapes from bolivia (mostly the salar), a cholet, the nyuad music program, my ib lucid dreams project and some portraits
   * videos (videos.html) they play inside the old film camera
   * graphic design is coming soon (for now it says "vuelvo en 5 min")
 * **contact** (contact.html) a flyer with tear off tabs like the ones on light poles
@@ -34,7 +34,8 @@ everything is in `js/projects.js`. copy a block and change it:
 
 * `room` is where it goes: `coding`, `websites`, `videos` (later `design` and `photo`)
 * `kind` is how it opens: `video` (film camera), `website` (screenshot on the tv), `sketch` (the real p5 sketch on the tv) or `photo` (a big print)
-* photos go in `room: "photo"` and they get taped on the cassette tape by themselves
+* photos go in `room: "photo"` with a `series`, and they get taped on that series tape by themselves. the series are in `photoSeries` in `js/projects.js`
+* every photo needs a small version with the same name in `img/photos/small` (that one goes on the tape, the big one opens in the popup)
 * for sketches put the id from the p5 editor link in `sketch` and the canvas size in `size` (or `"full"` if it uses windowWidth)
 * `commsLab: true` if it was for comms lab
 * screenshots go in `img/projects/`, short muted clips for the film camera go in `video/`
@@ -59,7 +60,7 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 ## stuff to fix
 
 * [ ] graphic design room
-* [ ] the actual photos for the tape lol
+* [ ] more photos!! and a little story for the portraits
 * [ ] the letrero font only has 3 to 6 versions of each letter, i want to draw more
 * [ ] the contact flyer still looks like the old newspaper version
 * [ ] the city lights in the footer are random so sometimes they look a little weird

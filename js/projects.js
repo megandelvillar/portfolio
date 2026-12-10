@@ -7,7 +7,8 @@
 //             "website" shows a screenshot on the tv + a link
 //             "sketch"  runs the real p5 sketch inside the tv so people can play with it
 //             "photo"   a big print (photos go in room: "photo" and get taped on the cassette tape)
-// commsLab: true if i made it for Communications Lab
+// commsLab: true if i made it for Communications Lab (they show up in new arrivals)
+// special:  true if it's one of my favorites (they show up in special finds)
 // text:     what it is, short. how: how i made it (optional)
 
 const projects = [
@@ -16,6 +17,7 @@ const projects = [
   {
     title: "The Heist",
     room: "websites",
+    special: true,
     kind: "video",
     commsLab: true,
     type: "interactive short film",
@@ -72,6 +74,7 @@ const projects = [
   {
     title: "Spiraling Kantuta",
     room: "coding",
+    special: true,
     kind: "sketch",
     type: "generative art",
     year: "2026",
@@ -144,7 +147,7 @@ const projects = [
   { title: "The room", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_dreams.jpg", text: "For my IB project: what it feels like to have a lucid dream and be able to shape it." },
   { title: "Pulled", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_1.jpg", text: "" },
   { title: "Eyes closed", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_2.jpg", text: "" },
-  { title: "Dragged", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_3.jpg", text: "" },
+  { title: "Dragged", room: "photo", kind: "photo", series: "lucid", special: true, img: "img/photos/portrait_3.jpg", text: "" },
 ];
 
 // each series is its own tape in the photo room, in this order
@@ -192,4 +195,10 @@ function tvHtml(tv, inside, lines) {
       <div class="tv-screen" style="left:${s[0]}%; top:${s[1]}%; width:${s[2]}%; height:${s[3]}%;">${inside}</div>
       <img class="tv-frame" src="${file}" alt="">
     </div>`;
+}
+
+// the little info line: "type · year", or the series for photos
+function infoLine(p) {
+  if (p.kind === 'photo') return photoSeries[p.series].name;
+  return p.type + ' · ' + p.year;
 }

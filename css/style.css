@@ -1982,3 +1982,12 @@ button {
   opacity: 1;
   translate: 0 0;
 }
+
+/* photos on the shelf (special finds) */
+.shelf-photo {
+  display: block;
+  height: 250px;
+  width: auto;
+  margin: 0 auto;
+  box-shadow: 0 6px 14px rgba(36, 26, 22, 0.25);
+}

@@ -19,6 +19,21 @@
   --lcd: 'VT323', monospace;
 }
 
+/* letrero paceño: the minibus font, built from my specimen (see tools/build_font.py)
+   every letter has a few hand cut versions and they mix on their own as you type */
+@font-face {
+  font-family: 'Letrero Paceno';
+  src: url('../fonts/letrero-paceno.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Letrero Paceno';
+  font-style: italic;
+  src: url('../fonts/letrero-paceno-italic.woff2') format('woff2');
+  font-display: swap;
+}
+
 * {
   box-sizing: border-box;
 }

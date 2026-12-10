@@ -37,23 +37,23 @@
 
   <section class="towers">
 
-    <div class="tower t-fotos">
-      <img src="img/torre_fotos.webp" alt="tower of old cameras, lamps, paint cans and a typewriter">
+    <div class="tower t-photo">
+      <img src="img/objects/tower_photo.webp" alt="tower of old cameras, lamps, paint cans and a typewriter">
       <button class="hotspot" data-note="about" style="left:26%; top:43.5%; width:30%; height:12%;">
         <span class="sticker small-sticker">about<br>me</span>
       </button>
     </div>
 
-    <div class="tower t-pantallas">
-      <img src="img/torre_pantallas.webp" alt="tower of old tvs, a computer monitor, phones and cables">
+    <div class="tower t-screens">
+      <img src="img/objects/tower_screens.webp" alt="tower of old tvs, a computer monitor, phones and cables">
       <!-- tv + computer screens show projects -->
-      <button class="screen tv" data-project="2"><img src="img/comic.jpg" alt="NYUAD Experiences"></button>
-      <button class="screen crt" data-project="1"><img src="img/murder.jpg" alt="Murder on Record"></button>
+      <button class="screen tv" data-project="2"><img src="img/projects/comic.jpg" alt="NYUAD Experiences"></button>
+      <button class="screen crt" data-project="1"><img src="img/projects/murder.jpg" alt="Murder on Record"></button>
       <span class="sticker screens-sticker">ON SALE!</span>
     </div>
 
-    <div class="tower t-musica">
-      <img src="img/torre_musica.webp" alt="tower of a gramophone, speakers, a boombox, a reel to reel and records">
+    <div class="tower t-music">
+      <img src="img/objects/tower_music.webp" alt="tower of a gramophone, speakers, a boombox, a reel to reel and records">
       <button class="hotspot" data-note="mixtape" style="left:24%; top:45%; width:61%; height:14%;">
         <span class="sticker small-sticker">mix<br>tape</span>
       </button>
@@ -68,13 +68,13 @@
     <div class="cams">
       <button class="film-cam" id="filmCam">
         <video class="film-screen" src="video/heist_preview.mp4" autoplay muted loop playsinline></video>
-        <img class="frame" src="img/camara_vieja_frente.webp" alt="old wooden film camera">
+        <img class="frame" src="img/objects/film_camera_front.webp" alt="old wooden film camera">
         <span class="sticker film-sticker">videos<br>$2</span>
       </button>
 
       <button class="digi" id="digi">
-        <img class="digi-shot" id="digiShot" src="img/comic.jpg" alt="">
-        <img class="frame" src="img/digicam_interfaz.webp" alt="teal digital camera">
+        <img class="digi-shot" id="digiShot" src="img/projects/comic.jpg" alt="">
+        <img class="frame" src="img/objects/digicam_screen.webp" alt="teal digital camera">
         <span class="sticker digi-sticker">ON SALE!<br>$0.99</span>
       </button>
     </div>
@@ -88,13 +88,13 @@
     <!-- videos show up in the old film camera -->
     <div class="viewer-cam film-view" id="filmView" hidden>
       <video class="film-view-screen" id="filmVideo" src="" autoplay muted loop playsinline></video>
-      <img class="frame" src="img/camara_vieja_frente.webp" alt="">
+      <img class="frame" src="img/objects/film_camera_front.webp" alt="">
     </div>
 
     <!-- everything else shows up in the digicam -->
     <div class="viewer-cam" id="digiView">
       <img class="viewer-shot" id="viewerShot" src="" alt="">
-      <img class="frame" src="img/digicam.webp" alt="">
+      <img class="frame" src="img/objects/digicam.webp" alt="">
       <span class="date-stamp" id="dateStamp"></span>
       <!-- the real camera buttons work!! -->
       <button class="cam-btn btn-play" id="btnPlay" title="open project"></button>

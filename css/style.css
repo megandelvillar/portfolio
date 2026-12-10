@@ -2062,3 +2062,17 @@ button {
     width: min(320px, 88vw);
   }
 }
+
+/* ~~ fade in on scroll (scroll.js adds these) ~~ */
+/* translate is separate from transform, so it doesn't break the tilted stuff */
+.fade {
+  opacity: 0;
+  translate: 0 40px;
+  transition: opacity 0.8s ease, translate 0.8s ease;
+  transition-delay: var(--delay, 0s);
+}
+
+.fade.seen {
+  opacity: 1;
+  translate: 0 0;
+}

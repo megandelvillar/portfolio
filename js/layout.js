@@ -4,7 +4,7 @@
 const pages = [
   { name: 'The garage', href: 'garage.html', color: 'rosa' },
   { name: 'Creative code', href: 'coding.html', color: 'lima' },
-  { name: 'Websites', href: 'website.html', color: 'amarillo' },
+  { name: 'Websites', href: 'websites.html', color: 'amarillo' },
   { name: 'Videos', href: 'videos.html', color: 'neon-naranja' }
 ];
 

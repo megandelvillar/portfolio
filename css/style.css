@@ -1226,7 +1226,7 @@ button {
 .find-tag small {
   display: block;
   margin-top: 4px;
-  font-family: var(--meat);
+  font-family: var(--meta);
   font-weight: 600;
   font-size: 12px;
   text-transform: uppercase;

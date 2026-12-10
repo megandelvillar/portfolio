@@ -2064,3 +2064,10 @@ body.night .btn:hover {
   width: auto;
   height: 100%;
 }
+
+/* the sketch iframe sits inside the screen hole */
+.real-tv .tv-screen iframe {
+  position: absolute;
+  left: 0;
+  top: 0;
+}

@@ -39,3 +39,16 @@ document.getElementById('menuBtn').addEventListener('click', function () {
 document.getElementById('menuClose').addEventListener('click', function () {
   phoneMenu.hidden = true;
 });
+
+// ~~ footer ~~
+document.body.insertAdjacentHTML('beforeend', `
+  <footer class="site-footer">
+    <div class="aguayo"></div>
+    <p class="sign-line"><span class="pink">Thanks</span> <span class="lime">for</span> <span class="yellow">passing by</span></p>
+    <nav class="footer-links">
+      <a href="https://github.com/megandelvillar" target="_blank">GitHub</a>
+      <a href="mailto:megandelvillar021@gmail.com">Email</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+`);

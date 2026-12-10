@@ -2,11 +2,11 @@
 // they're added here so i don't have to copy the same html into every page
 
 const pages = [
-  { name: 'The garage', href: 'garage.html', color: 'rosa' },
-  { name: 'Creative code', href: 'coding.html', color: 'lima' },
-  { name: 'Websites', href: 'websites.html', color: 'amarillo' },
-  { name: 'Videos', href: 'videos.html', color: 'neon-naranja' },
-  { name: 'Photos', href: 'photo.html', color: 'rosa' }
+  { name: 'The garage', href: 'garage.html', color: 'pink' },
+  { name: 'Creative code', href: 'coding.html', color: 'lime' },
+  { name: 'Websites', href: 'websites.html', color: 'yellow' },
+  { name: 'Videos', href: 'videos.html', color: 'orange' },
+  { name: 'Photos', href: 'photo.html', color: 'pink' }
 ];
 
 // which page am i on? (so its link can be underlined)
@@ -23,7 +23,7 @@ pages.forEach(function (p) {
 document.body.insertAdjacentHTML('afterbegin', `
   <div class="aguayo"></div>
   <header class="site-header">
-    <a class="logo" href="index.html"><span class="rosa">Megan</span> <span class="amarillo">del Villar</span></a>
+    <a class="logo" href="index.html"><span class="pink">Megan</span> <span class="yellow">del Villar</span></a>
     <nav class="site-nav">${navLinks}</nav>
     <button class="mode-btn" id="modeBtn" title="day / night">☾ noche</button>
     <a class="contact-tag" href="contact.html">contact</a>
@@ -77,7 +77,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <g id="cityLights"></g>
     </svg>
     <div class="footer-bottom">
-      <p class="letrero-line"><span class="rosa">Gracias</span> <span class="lima">por</span> <span class="amarillo">pasar</span></p>
+      <p class="sign-line"><span class="pink">Gracias</span> <span class="lime">por</span> <span class="yellow">pasar</span></p>
       <p class="footer-note">Made between Bolivia and Abu Dhabi. Everything here is for looking, nothing is for sale.</p>
       <nav class="footer-links">
         <a href="https://github.com/megandelvillar" target="_blank">GitHub</a>

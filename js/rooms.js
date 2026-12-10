@@ -40,7 +40,7 @@ function renderRoom() {
   });
 }
 
-// go to a room (used by the garage objects and the letreros)
+// go to a room (used by the garage objects and the signs)
 function goToRoom(key) {
   const r = rooms[key];
   if (r.page) {
@@ -51,23 +51,23 @@ function goToRoom(key) {
   openNote('VUELVO<br>EN 5 MIN', 'the ' + r.name + ' room is still being set up. come back soon!');
 }
 
-// ~~ letreros ~~
+// ~~ signs ~~
 // the minibuses in la paz have signs on the windshield that say where they go.
 // here they say which rooms you can go to
-function renderLetreros() {
-  document.querySelectorAll('.letreros').forEach(function (box) {
+function renderSigns() {
+  document.querySelectorAll('.signs').forEach(function (box) {
     let html = '';
     for (const key in rooms) {
       const r = rooms[key];
       // the room you're already in gets highlighted
       const here = (r.page && window.location.pathname.endsWith(r.page)) ? ' here' : '';
       const closed = r.page ? '' : ' closed';
-      html += `<button class="letrero${here}${closed}" data-room="${key}">${r.name}</button>`;
+      html += `<button class="sign${here}${closed}" data-room="${key}">${r.name}</button>`;
     }
     box.innerHTML = html;
   });
 
-  document.querySelectorAll('.letrero').forEach(function (btn) {
+  document.querySelectorAll('.sign').forEach(function (btn) {
     btn.addEventListener('click', function () {
       goToRoom(btn.dataset.room);
     });
@@ -118,6 +118,6 @@ function renderPhotos() {
   });
 }
 
-renderLetreros();
+renderSigns();
 renderRoom();
 renderPhotos();

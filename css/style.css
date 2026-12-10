@@ -50,7 +50,7 @@
   --body: 'Instrument Sans', sans-serif;                         /* everything else */
 }
 
-/* letrero paceño: the minibus font, built from my specimen (see tools/build_font.py)
+/* sign paceño: the minibus font, built from my specimen (see tools/build_font.py)
    every letter has a few hand cut versions and they mix on their own as you type */
 @font-face {
   font-family: 'Letrero Paceno';
@@ -1155,7 +1155,7 @@ button {
   font-size: clamp(32px, 5vw, 44px);
 }
 
-/* ~~ letreros, like the signs on the minibus windshields ~~ */
+/* ~~ signs, like the signs on the minibus windshields ~~ */
 /* neon letters on carbon, every one a different color */
 .where-to {
   margin: 26px 0 10px;
@@ -1167,7 +1167,7 @@ button {
   color: var(--muted);
 }
 
-.letreros {
+.signs {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1177,7 +1177,7 @@ button {
   padding: 0 16px;
 }
 
-.letrero {
+.sign {
   position: relative;
   padding: 7px 14px 3px;
   background: var(--carbon);
@@ -1193,25 +1193,25 @@ button {
   transition: transform 0.15s;
 }
 
-.letrero:nth-child(4n+2) { color: var(--neon-lime); transform: rotate(1.2deg); }
-.letrero:nth-child(4n+3) { color: var(--neon-yellow); }
-.letrero:nth-child(4n+4) { color: var(--neon-orange); transform: rotate(1deg); }
+.sign:nth-child(4n+2) { color: var(--neon-lime); transform: rotate(1.2deg); }
+.sign:nth-child(4n+3) { color: var(--neon-yellow); }
+.sign:nth-child(4n+4) { color: var(--neon-orange); transform: rotate(1deg); }
 
-.letrero:hover {
+.sign:hover {
   transform: rotate(0deg) scale(1.06);
 }
 
 /* the room you're in */
-.letrero.here {
+.sign.here {
   box-shadow: 0 0 0 3px var(--accent), 4px 4px 0 rgba(36, 26, 22, 0.25);
 }
 
 /* rooms i'm still setting up */
-.letrero.closed {
+.sign.closed {
   opacity: 0.55;
 }
 
-.letrero.closed::after {
+.sign.closed::after {
   content: "soon";
   position: absolute;
   top: -11px;
@@ -1462,8 +1462,8 @@ button {
   }
 }
 
-/* ~~ letrero titles: neon words on carbon, like the minibus signs ~~ */
-.letrero-title {
+/* ~~ sign titles: neon words on carbon, like the minibus signs ~~ */
+.sign-title {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1478,7 +1478,7 @@ button {
 }
 
 /* every word gets its own carbon box, a little crooked */
-.letrero-title span {
+.sign-title span {
   display: inline-block;
   padding: 0.1em 0.28em 0.02em;
   background: var(--carbon);
@@ -1486,14 +1486,14 @@ button {
   box-shadow: 5px 6px 0 rgba(36, 26, 22, 0.25);
 }
 
-.letrero-title span:nth-child(2) {
+.sign-title span:nth-child(2) {
   transform: rotate(1deg);
 }
 
-.rosa { color: var(--neon-pink); }
-.lima { color: var(--neon-lime); }
-.amarillo { color: var(--neon-yellow); }
-.neon-naranja { color: var(--neon-orange); }
+.pink { color: var(--neon-pink); }
+.lime { color: var(--neon-lime); }
+.yellow { color: var(--neon-yellow); }
+.orange { color: var(--neon-orange); }
 
 /* small courier line above titles */
 .kicker {
@@ -1608,7 +1608,7 @@ button {
   z-index: 60;
 }
 
-/* the logo is a tiny letrero */
+/* the logo is a tiny sign */
 .logo {
   padding: 4px 10px 1px;
   background: var(--carbon);
@@ -1668,7 +1668,7 @@ button {
   cursor: pointer;
 }
 
-/* ~~ phone menu: big letreros on the night ~~ */
+/* ~~ phone menu: big signs on the night ~~ */
 .phone-menu {
   position: fixed;
   inset: 0;
@@ -1782,14 +1782,14 @@ button {
   box-shadow: 6px 6px 0 rgba(36, 26, 22, 0.3);
 }
 
-.band-letreros {
+.band-signs {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 14px;
 }
 
-.band-letreros .letrero {
+.band-signs .sign {
   font-size: clamp(26px, 3.4vw, 40px);
   text-decoration: none;
 }
@@ -1824,8 +1824,8 @@ button {
   padding: 30px 32px 40px;
 }
 
-/* one letrero with three colors */
-.letrero-line {
+/* one sign with three colors */
+.sign-line {
   margin: 0;
   padding: 8px 16px 2px;
   background: var(--carbon);

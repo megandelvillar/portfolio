@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>dig into megan del villar</title>
+  <title>Del Vill-Arts · an assortment of creative goods</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
@@ -11,63 +11,68 @@
 </head>
 <body class="intro">
 
-  <main class="intro-wrap">
-    <!-- left: who i am -->
-    <div class="hero-text">
-      <h1 class="sign-title big-title">
-        <span class="pink">Megan</span>
-        <span class="yellow">del Villar</span>
-      </h1>
-
-      <p class="lead">Creative coder, photographer and designer from Bolivia, studying Interactive Media and Computer Science at NYU Abu Dhabi.</p>
-      <p class="catchy">Look no more. Everything you're looking for is somewhere in this garage, you just have to dig.</p>
-
-      <div class="buttons">
-        <a href="garage.html" class="btn">Dig through the pile</a>
-        <a href="contact.html" class="btn btn-outline">Say hi</a>
-      </div>
-
-      <!-- little signs hanging from a string -->
-      <div class="cartelitos">
-        <span class="cartelito">open late</span>
-        <span class="cartelito">5 rooms</span>
-        <span class="cartelito">free entry</span>
-      </div>
-    </div>
-
-    <!-- right: the pile, the old camera is the door -->
-    <div class="pile">
-      <img src="img/objects/pile_photo.webp" alt="pile of old cameras, lamps, a typewriter and art supplies">
-
-      <!-- click the camera to "take a picture" and go in -->
-      <button class="old-cam" id="oldCam" title="click to come in">
-        <span class="cam-screen">click me<br>to come in</span>
-        <img src="img/objects/film_camera_front.webp" alt="old wooden camera">
-      </button>
-      <span class="tag-label intro-tag">or click the old camera</span>
-    </div>
-
-  </main>
-
-  <!-- brick wall band, like the houses in la paz -->
-  <section class="brick-band">
-    <div class="band-text">
-      <h2 class="sign-title band-title">
-        <span class="orange">Hecho en</span>
-        <span class="yellow">Bolivia</span>
-      </h2>
-      <p class="band-note">Brick houses, minibuses with hand cut signs, aguayos at the feria. That's where this site comes from, and a lot of my work too.</p>
-    </div>
-    <div class="band-signs">
-      <a class="sign" href="coding.html">Salteñada</a>
-      <a class="sign" href="coding.html">Kantuta</a>
-      <a class="sign" href="garage.html">The garage</a>
-    </div>
+  <!-- the title stays stuck here while the rest of the page slides over it -->
+  <section class="hero">
+    <h1 class="sign-title big-title">
+      <span>Del</span>
+      <span>Vill-Arts</span>
+    </h1>
+    <p class="subtitle">an assortment of creative goods</p>
+    <p class="scroll-cue">scroll down and dig <span>↓</span></p>
   </section>
 
-  <div class="flash" id="flash"></div>
+  <main class="over-hero">
+    <div class="aguayo"></div>
+
+    <!-- ~~ the main stalls ~~ -->
+    <section class="stalls">
+      <!-- piles in the back that move slower than everything else (parallax) -->
+      <img class="pile-back left" data-speed="0.18" src="img/objects/pile_photo.webp" alt="">
+      <img class="pile-back right" data-speed="0.1" src="img/objects/pile_music.webp" alt="">
+
+      <p class="kicker">the main stalls</p>
+      <p class="catchy">Look no more. Everything you're looking for is somewhere in here, you just have to dig.</p>
+
+      <div class="stall-row">
+        <!-- websites: the heist plays on the red tv -->
+        <a class="stall" href="websites.html">
+          <div class="real-tv stall-tv">
+            <div class="tv-screen" style="left:12.69%; top:32.71%; width:56.09%; height:46.77%;">
+              <video src="video/heist_preview.mp4" autoplay muted loop playsinline></video>
+            </div>
+            <img class="tv-frame" src="img/objects/tv_red_lines.webp" alt="red portable tv">
+          </div>
+          <h2 class="stall-name sign-title"><span>Websites</span></h2>
+          <p>Things I built for the browser.</p>
+        </a>
+
+        <!-- photography: the digicam with a photo on the screen -->
+        <a class="stall" href="photo.html">
+          <div class="stall-digi">
+            <img class="digi-shot" src="img/photos/small/salar_walk.jpg" alt="">
+            <img class="frame" src="img/objects/digicam_screen.webp" alt="teal digital camera">
+          </div>
+          <h2 class="stall-name sign-title"><span>Photography</span></h2>
+          <p>Bolivia, the music program and lucid dreams, all on a mixtape.</p>
+        </a>
+
+        <!-- creative code: the kantuta on the wood tv -->
+        <a class="stall" href="coding.html">
+          <div class="real-tv stall-tv">
+            <div class="tv-screen" style="left:11.03%; top:26.44%; width:57.76%; height:51.31%;">
+              <img src="img/projects/kantuta.jpg" alt="">
+            </div>
+            <img class="tv-frame" src="img/objects/tv_wood_lines.webp" alt="wood tv">
+          </div>
+          <h2 class="stall-name sign-title"><span>Creative</span><span>Code</span></h2>
+          <p>Sketches you can actually play with.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- posters go here: "we are open" and "the next project could be yours" (coming soon) -->
+  </main>
 
   <script src="js/layout.js"></script>
-  <script src="js/intro.js"></script>
 </body>
 </html>

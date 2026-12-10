@@ -1273,3 +1273,68 @@ button {
 .flyer h1 {
   font-size: clamp(32px, 5vw, 44px);
 }
+
+/* ~~ letreros, like the signs on the minibus windshields ~~ */
+.where-to {
+  margin: 26px 0 8px;
+  font-family: var(--meta);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--dust);
+}
+
+.letreros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 14px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.letrero {
+  position: relative;
+  padding: 6px 14px 5px;
+  background: var(--paper2);
+  color: var(--night);
+  border: 3px solid var(--night);
+  outline: 2px solid var(--paper2);   /* painted double border */
+  font-family: var(--display);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.4);
+  transform: rotate(-1.5deg);
+}
+
+.letrero:nth-child(even) {
+  transform: rotate(1.2deg);
+}
+
+.letrero:hover,
+.letrero.here {
+  background: var(--mint);
+  outline-color: var(--mint);
+}
+
+/* rooms i'm still setting up */
+.letrero.closed {
+  opacity: 0.6;
+}
+
+.letrero.closed::after {
+  content: "soon";
+  position: absolute;
+  top: -11px;
+  right: -10px;
+  padding: 1px 6px;
+  background: var(--night3);
+  color: var(--paper2);
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  transform: rotate(8deg);
+}

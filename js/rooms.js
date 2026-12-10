@@ -47,4 +47,29 @@ function goToRoom(key) {
     return;
   }
 }
+
+// ~~ letreros ~~
+// the minibuses in la paz have signs on the windshield that say where they go.
+// here they say which rooms you can go to
+function renderLetreros() {
+  document.querySelectorAll('.letreros').forEach(function (box) {
+    let html = '';
+    for (const key in rooms) {
+      const r = rooms[key];
+      // the room you're already in gets highlighted
+      const here = (r.page && window.location.pathname.endsWith(r.page)) ? ' here' : '';
+      const closed = r.page ? '' : ' closed';
+      html += `<button class="letrero${here}${closed}" data-room="${key}">${r.name}</button>`;
+    }
+    box.innerHTML = html;
+  });
+
+  document.querySelectorAll('.letrero').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      goToRoom(btn.dataset.room);
+    });
+  });
+}
+
+renderLetreros();
 renderRoom();

@@ -73,7 +73,6 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 * [ ] my font only has 3 to 6 versions of each letter, i want to draw more
 * [ ] the contact flyer still looks like the old newspaper version
 * [ ] the tv and computer screens on the tower are a little off on some screen sizes
-* [ ] yoamonuevayol sometimes gets stuck on "Loading..." inside the p5 page
 * [ ] add linkedin and insta to the contact flyer
 
 ## inspo

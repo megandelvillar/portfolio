@@ -341,13 +341,6 @@ button {
   63% { opacity: 0.6; }
 }
 
-.sale-head {
-  text-align: center;
-  padding-top: 120px;
-  position: relative;
-  z-index: 5;
-}
-
 .hanging {
   transform: rotate(1.5deg);
 }
@@ -397,14 +390,6 @@ button {
 .hotspot:hover {
   outline: 2px dashed var(--mint);
   outline-offset: 4px;
-}
-
-.small-sticker {
-  width: 64px;
-  height: 64px;
-  font-size: 13px;
-  top: -30px;
-  right: -26px;
 }
 
 /* the driveway */
@@ -467,11 +452,6 @@ button {
   height: 11.2%;
 }
 
-.screens-sticker {
-  top: 24%;
-  left: -18%;
-}
-
 .front-table {
   display: flex;
   flex-direction: column;
@@ -524,12 +504,6 @@ button {
   background: #000;
 }
 
-.film-sticker {
-  top: -18px;
-  left: -22px;
-  z-index: 3;
-}
-
 .digi {
   position: relative;
   width: min(430px, 82vw);
@@ -563,12 +537,6 @@ button {
   transition: opacity 0.15s;
 }
 
-.digi-sticker {
-  top: -26px;
-  right: -14px;
-  z-index: 3;
-}
-
 .table-note {
   color: var(--dust);
   font-family: var(--meta);
@@ -578,120 +546,6 @@ button {
 }
 
 /* ~~ camera popup ~~ */
-.viewer {
-  position: fixed;
-  inset: 0;
-  z-index: 80;
-  background: rgba(10, 25, 47, 0.93);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  overflow-y: auto;
-}
-
-.viewer[hidden] {
-  display: none;
-}
-
-.viewer-cam {
-  position: relative;
-  width: min(720px, 94vw);
-}
-
-.viewer-cam .frame {
-  display: block;
-  width: 100%;
-  position: relative;
-  z-index: 2;
-  pointer-events: none;
-}
-
-.viewer-cam[hidden] {
-  display: none;
-}
-
-.film-view {
-  width: min(470px, 80vw);
-}
-
-.film-view-screen {
-  position: absolute;
-  left: 24.2%;
-  top: 34.9%;
-  width: 55.3%;
-  height: 38%;
-  object-fit: cover;
-  z-index: 1;
-  background: #000;
-}
-
-.viewer-shot {
-  position: absolute;
-  left: 8.7%;
-  top: 17.8%;
-  width: 60.8%;
-  height: 67.6%;
-  object-fit: cover;
-  z-index: 1;
-}
-
-.date-stamp {
-  position: absolute;
-  z-index: 3;
-  left: 49%;
-  top: 75%;
-  font-family: var(--lcd);
-  font-size: clamp(18px, 3.6vw, 36px);
-  letter-spacing: 2px;
-  color: #ff9a2e;
-  text-shadow: 0 0 6px rgba(255, 140, 30, 0.7);
-}
-
-.cam-btn {
-  position: absolute;
-  z-index: 4;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  border-radius: 50%;
-  cursor: pointer;
-}
-
-.cam-btn:hover {
-  box-shadow: 0 0 0 3px var(--mint);
-}
-
-.btn-play {
-  left: 76.4%;
-  top: 65.2%;
-  width: 5.7%;
-  height: 8.8%;
-}
-
-.btn-menu {
-  left: 76.4%;
-  top: 76.2%;
-  width: 5.7%;
-  height: 8.8%;
-}
-
-.btn-left {
-  left: 75%;
-  top: 45.1%;
-  width: 5.5%;
-  height: 17.4%;
-  border-radius: 50% 0 0 50%;
-}
-
-.btn-right {
-  left: 80.5%;
-  top: 45.1%;
-  width: 5.5%;
-  height: 17.4%;
-  border-radius: 0 50% 50% 0;
-}
 
 /* price tag with the hole */
 .price-tag {
@@ -715,10 +569,6 @@ button {
   margin-top: -5px;
   border-radius: 50%;
   background: var(--night);
-}
-
-.price-tag.hide {
-  display: none;
 }
 
 .price-tag h2 {
@@ -797,19 +647,6 @@ button {
 }
 
 /* ~~ polaroid notes ~~ */
-.note-pop {
-  position: fixed;
-  inset: 0;
-  z-index: 85;
-  background: rgba(10, 25, 47, 0.85);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.note-pop[hidden] {
-  display: none;
-}
 
 .polaroid {
   position: relative;
@@ -1356,4 +1193,55 @@ button {
 .back-sign {
   display: table;
   margin: 10px auto 70px;
+}
+
+/* ~~ garage page ~~ */
+.garage-head {
+  text-align: center;
+  padding-top: 120px;
+  position: relative;
+  z-index: 5;
+}
+
+/* paper tags on everything you can click */
+.tag-label {
+  position: absolute;
+  top: -12px;
+  right: -14px;
+  z-index: 4;
+  padding: 3px 9px 3px 15px;
+  background: var(--paper);
+  color: var(--night);
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  pointer-events: none;
+  /* tag shape, pointy side on the left */
+  clip-path: polygon(9px 0, 100% 0, 100% 100%, 9px 100%, 0 50%);
+  transform: rotate(-6deg);
+}
+
+/* the ones that sit on the tower (not inside a button) */
+.tower > .tag-label {
+  right: auto;
+}
+
+.film-cam .tag-label {
+  top: -8px;
+  left: -10px;
+  right: auto;
+}
+
+.digi .tag-label {
+  top: -10px;
+  right: 8px;
+}
+
+.hotspot:hover .tag-label,
+.film-cam:hover .tag-label,
+.digi:hover .tag-label {
+  background: var(--mint);
 }

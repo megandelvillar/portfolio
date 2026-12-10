@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>the garage · megan del villar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="garage">
+
+  <nav class="tape-nav">
+    <a href="index.html" class="tape">entrance</a>
+    <a href="garage.html" class="tape">the garage</a>
+    <a href="contact.html" class="tape">contact</a>
+  </nav>
+
+  <!-- string lights, one of them flickers on purpose -->
+  <div class="lights">
+    <span></span><span></span><span></span><span class="flicker"></span><span></span><span></span><span></span><span></span><span class="flicker"></span><span></span>
+  </div>
+
+  <header class="garage-head">
+    <div class="sign hanging">
+      <h1>Look Closer</h1>
+      <span class="sign-small">(her projects are scattered around)</span>
+    </div>
+
+    <div class="dateline">
+      <span>open late</span>
+      <span>5 rooms</span>
+      <span>dig carefully</span>
+    </div>
+
+    <p class="hint">or just dig around. anything with a tag opens something.</p>
+  </header>
+
+  <section class="towers">
+
+    <!-- ~~ tower 1: photo stuff ~~ -->
+    <div class="tower t-photo">
+      <img src="img/objects/tower_photo.webp" alt="tower of old cameras, lamps, paint cans and a typewriter">
+
+      <!-- the old camera is me -->
+      <button class="hotspot" data-note="about" style="left:28%; top:43.5%; width:29%; height:11.5%;">
+        <span class="tag-label">about me</span>
+      </button>
+    </div>
+
+    <!-- ~~ tower 2: screens (the one with the most stuff to click) ~~ -->
+    <div class="tower t-screens">
+      <img src="img/objects/tower_screens.webp" alt="tower of old tvs, a computer monitor, phones and cables">
+
+      <!-- the tv shows my sketches, the computer shows my websites -->
+      <button class="screen tv" data-room="coding"><img src="img/projects/kantuta.jpg" alt="creative coding"></button>
+      <button class="screen crt" data-room="websites"><img src="img/projects/murder.jpg" alt="websites"></button>
+      <span class="tag-label" style="left:60%; top:30%;">creative coding</span>
+      <span class="tag-label" style="left:66%; top:43%;">websites</span>
+    </div>
+
+    <!-- ~~ tower 3: music stuff ~~ -->
+    <div class="tower t-music">
+      <img src="img/objects/tower_music.webp" alt="tower of a gramophone, speakers, a boombox, a reel to reel and records">
+
+      <button class="hotspot" data-note="mixtape" style="left:24%; top:45%; width:61%; height:14%;">
+        <span class="tag-label">mixtape</span>
+      </button>
+    </div>
+
+  </section>
+
+  <div class="ground"></div>
+
+  <!-- ~~ front table ~~ -->
+  <div class="front-table">
+    <div class="cams">
+      <!-- the old film camera plays my videos -->
+      <button class="film-cam" id="filmCam">
+        <video class="film-screen" src="video/heist_preview.mp4" autoplay muted loop playsinline></video>
+        <img class="frame" src="img/objects/film_camera_front.webp" alt="old wooden film camera">
+        <span class="tag-label">videos</span>
+      </button>
+
+      <!-- the digicam shuffles through everything -->
+      <button class="digi" id="digi">
+        <img class="digi-shot" id="digiShot" src="img/projects/comic.jpg" alt="">
+        <img class="frame" src="img/objects/digicam_screen.webp" alt="teal digital camera">
+        <span class="tag-label">lucky find</span>
+      </button>
+    </div>
+    <p class="table-note">the old camera plays my videos. the digicam shuffles through everything, click it for a lucky find ↑</p>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/popup.js"></script>
+  <script src="js/rooms.js"></script>
+  <script src="js/garage.js"></script>
+</body>
+</html>

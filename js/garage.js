@@ -16,6 +16,7 @@ const notes = {
 //   data-note -> opens a little note
 //   data-room -> goes to that room
 //   data-go   -> goes to a page
+//   data-film -> plays my videos in the old film camera
 document.querySelectorAll('[data-note]').forEach(function (btn) {
   btn.addEventListener('click', function () {
     const n = notes[btn.dataset.note];
@@ -35,10 +36,14 @@ document.querySelectorAll('[data-go]').forEach(function (btn) {
   });
 });
 
-// ~~ the film camera opens the first video ~~
-document.getElementById('filmCam').addEventListener('click', function () {
+// ~~ the film camera (and the video tags) open my videos ~~
+function playVideos() {
   const videos = projects.filter(function (p) { return p.kind === 'video'; });
   openProject(videos, 0);
+}
+document.getElementById('filmCam').addEventListener('click', playVideos);
+document.querySelectorAll('[data-film]').forEach(function (btn) {
+  btn.addEventListener('click', playVideos);
 });
 
 // ~~ the digicam shuffles through all the projects ~~

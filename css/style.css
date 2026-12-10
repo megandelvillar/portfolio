@@ -1208,17 +1208,18 @@ button {
   display: block;
   max-width: 92%;
   margin: 12px auto 0;
-  padding: 8px 12px 10px;
-  background: var(--paper);
+  padding: 10px 14px 12px;
+  text-align: left;
+  background: var(--panel);
   color: var(--ink);
   box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.35);
 }
 
 .find-tag b {
   display: block;
-  font-family: var(--display);
-  font-weight: normal;
-  font-size: 22px;
+  font-family: var(--body);
+  font-weight: 700;
+  font-size: 21px;
   line-height: 1.1;
 }
 
@@ -1257,8 +1258,8 @@ button {
   right: -14px;
   z-index: 4;
   padding: 3px 9px 3px 15px;
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--carbon);
   font-family: var(--meta);
   font-weight: 600;
   font-size: 12px;
@@ -1290,7 +1291,8 @@ button {
 .hotspot:hover .tag-label,
 .film-cam:hover .tag-label,
 .digi:hover .tag-label {
-  background: var(--accent);
+  background: var(--carbon);
+  color: var(--amarillo);
 }
 
 /* ~~ easier to read titles ~~ */
@@ -1318,11 +1320,14 @@ button {
 }
 
 /* ~~ letreros, like the signs on the minibus windshields ~~ */
+/* neon letters on carbon, every one a different color */
 .where-to {
-  margin: 26px 0 8px;
+  margin: 26px 0 10px;
   font-family: var(--meta);
-  font-style: italic;
-  font-size: 18px;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--muted);
 }
 
@@ -1338,33 +1343,36 @@ button {
 
 .letrero {
   position: relative;
-  padding: 6px 14px 5px;
-  background: var(--paper2);
-  color: var(--ink);
-  border: 3px solid var(--ink);
-  outline: 2px solid var(--paper2);   /* painted double border */
+  padding: 7px 14px 3px;
+  background: var(--carbon);
+  color: var(--rosa);
+  border: 0;
   font-family: var(--display);
-  font-size: 16px;
+  font-style: italic;
+  font-size: 21px;
   text-transform: uppercase;
-  letter-spacing: 0.03em;
   cursor: pointer;
-  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: 4px 4px 0 rgba(36, 26, 22, 0.25);
   transform: rotate(-1.5deg);
+  transition: transform 0.15s;
 }
 
-.letrero:nth-child(even) {
-  transform: rotate(1.2deg);
+.letrero:nth-child(4n+2) { color: var(--lima); transform: rotate(1.2deg); }
+.letrero:nth-child(4n+3) { color: var(--amarillo); }
+.letrero:nth-child(4n+4) { color: var(--neon-naranja); transform: rotate(1deg); }
+
+.letrero:hover {
+  transform: rotate(0deg) scale(1.06);
 }
 
-.letrero:hover,
+/* the room you're in */
 .letrero.here {
-  background: var(--accent);
-  outline-color: var(--lima);
+  box-shadow: 0 0 0 3px var(--accent), 4px 4px 0 rgba(36, 26, 22, 0.25);
 }
 
 /* rooms i'm still setting up */
 .letrero.closed {
-  opacity: 0.6;
+  opacity: 0.55;
 }
 
 .letrero.closed::after {
@@ -1373,12 +1381,12 @@ button {
   top: -11px;
   right: -10px;
   padding: 1px 6px;
-  background: var(--ink-soft);
-  color: var(--text);
+  background: var(--accent);
+  color: var(--carbon);
   font-family: var(--meta);
-  font-weight: 600;
+  font-style: normal;
+  font-weight: 700;
   font-size: 11px;
-  letter-spacing: 0.04em;
   transform: rotate(8deg);
 }
 
@@ -1488,7 +1496,7 @@ button {
 .cartelito {
   position: relative;
   padding: 6px 12px;
-  background: var(--paper);
+  background: var(--accent);
   color: var(--ink);
   border: 1px solid rgba(36, 26, 22, 0.45);
   font-family: var(--meta);

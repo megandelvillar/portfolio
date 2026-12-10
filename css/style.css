@@ -532,10 +532,11 @@ button {
 
 .tab {
   flex: 1;
-  height: 130px;
+  height: 170px;
   display: flex;
   align-items: center;
   justify-content: center;
+  text-align: center;   /* long ones like "back to the garage" stay in the middle */
   writing-mode: vertical-rl;
   border-left: 1px dashed var(--muted);
   color: var(--ink);
@@ -546,7 +547,8 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   background: var(--paper2);
-  transition: transform 0.6s ease-in, opacity 0.6s;
+  transform-origin: top center;
+  transition: background 0.2s;
 }
 
 .tab:first-child {
@@ -557,9 +559,27 @@ button {
   background: var(--accent);
 }
 
+/* pulled: a little tug, then it falls */
 .tab.torn {
-  transform: translateY(80px) rotate(25deg);
-  opacity: 0;
+  animation: tab-fall 0.9s ease-in forwards;
+  pointer-events: none;
+}
+
+@keyframes tab-fall {
+  0% { transform: none; opacity: 1; }
+  15% { transform: rotate(-5deg); }
+  30% { transform: rotate(4deg) translateY(6px); }
+  100% { transform: translateY(280px) rotate(30deg); opacity: 0; }
+}
+
+/* the new one that shows up after */
+.tab.back {
+  animation: tab-back 0.5s ease-out;
+}
+
+@keyframes tab-back {
+  from { transform: translateY(-16px); opacity: 0; }
+  to { transform: none; opacity: 1; }
 }
 
 .side-cam {

@@ -1,39 +1,64 @@
-# megan's garage sale 📷
+# dig into megan del villar 📷
 
-my portfolio!! but it's a garage sale at night.
+my portfolio!! it's a garage at night full of old stuff, and my projects are hidden inside it.
 
-i love photography and a lot of my projects ended up being horror and mystery, so i wanted the whole site to feel analog, vintage and a little haunted. like digging through a pile of old cameras and tvs at someone's garage sale and finding my projects inside them.
+i love photography and a lot of my projects ended up being horror and mystery, so i wanted the whole site to feel analog, vintage and a little haunted. like going to a thrift store or a garage sale and digging until you find the good stuff. nothing is for sale tho, it's more like a showcase you have to explore.
 
 still a work in progress so some stuff is broken lol (see the list at the bottom)
 
-## what's inside
+## how it's organized
 
-* **intro** (index.html) the garage sale sign and a pile of old stuff. click the old camera with the screen to come in (it flashes)
-* **the sale** (sale.html) towers of old stuff. the tv and the computer show my projects. in front there's an old film camera with my videos playing inside (the heist for now) and a digicam with everything else. click any of them and you get a camera popup. the digicam buttons actually work
+* **entrance** (index.html) the sign and a pile of old stuff. click the old camera with the screen to come in (it flashes)
+* **the garage** (garage.html) the main room. three towers of old stuff where almost everything has a tag and opens something. the letreros at the top (like the signs on the minibuses in bolivia) take you to each room. in front there's the old film camera with my videos, a box with my comms lab projects and a digicam that shuffles through everything
+* **rooms**, one page each:
+  * creative coding (coding.html) my p5.js sketches, they run for real inside the tv so you can play with them
+  * websites (websites.html)
+  * videos (videos.html) they play inside the old film camera
+  * graphic design and photography are coming soon (for now they say "vuelvo en 5 min")
 * **contact** (contact.html) a flyer with tear off tabs like the ones on light poles
 
-## projects in the sale
+## projects
 
-* [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/) interactive short film
-* [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/) audio murder mystery
-* [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html) interactive comic
+* creative coding: Megan Self Portrait, Spiraling Kantuta, YOaMoNUEvAYoL, Salteñada, Music Producer (Arduino + p5.js)
+* websites: [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html)
+* videos: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/)
 
-to add a new one just add it to `js/projects.js` and put a screenshot in `img/`. for videos put `kind: "video"` and a short muted clip in `video/` so it plays in the film camera
+the heist, murder on record and nyuad experiences were for Communications Lab, so they also show up in the comms lab box.
 
-## how to run it
+## how to add a project
+
+everything is in `js/projects.js`. copy a block and change it:
+
+* `room` is where it goes: `coding`, `websites`, `videos` (later `design` and `photo`)
+* `kind` is how it opens: `video` (film camera), `website` (screenshot on the tv) or `sketch` (the real p5 sketch on the tv)
+* for sketches put the id from the p5 editor link in `sketch` and the canvas size in `size` (or `"full"` if it uses windowWidth)
+* `commsLab: true` if it was for comms lab
+* screenshots go in `img/projects/`, short muted clips for the film camera go in `video/`
+
+the rooms are at the bottom of the same file. a room with `page: null` shows the "vuelvo en 5 min" sign.
+
+## files
+
+* `js/projects.js` all the projects + the rooms
+* `js/popup.js` the one popup everything opens in
+* `js/rooms.js` fills the room pages and makes the letreros
+* `js/garage.js` everything you can click in the garage
+* `img/objects/` the cameras, towers and piles. `img/projects/` the screenshots
 
 just open `index.html` or use live server in vs code. no frameworks, no npm, nothing. plain html, css and js.
 
 ## stuff to fix
 
-* [ ] mobile is kinda broken, the towers get tiny and the stickers cover everything
-* [ ] if you go back from the sale page the intro sometimes stays white from the flash
-* [ ] esc doesn't close the camera popup, you have to click the x
-* [ ] the tv and computer screens are a little off on some screen sizes
-* [ ] the film camera only plays the first video, make it flip through them when i have more
-* [ ] the video keeps playing in the background after you close the popup
+* [ ] graphic design and photography rooms
+* [ ] bolivian colors, aguayo texture in the background and the minibus letters for the letreros
+* [ ] cassettes for the menu instead of the tape
+* [ ] a real tv png instead of the css one
+* [ ] if you go back from the garage the entrance sometimes stays white from the flash
+* [ ] the tv and computer screens on the tower are a little off on some screen sizes
+* [ ] the film camera in the garage only plays the first video
+* [ ] music producer needs the arduino to really play, maybe add keyboard controls
+* [ ] yoamonuevayol sometimes gets stuck on "Loading..." inside the p5 page
 * [ ] add a real pic of me in the about polaroid
-* [ ] add more projects + my photos
 * [ ] add linkedin and insta to the contact flyer
 
 ## inspo
@@ -42,6 +67,6 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 * [bruno arizio's portfolio repo](https://github.com/lhbzr/bruno-arizio) plain js, no frameworks, and it still looks so good
 * [codrops demos](https://tympanus.net/codrops/demos/) hover and image effect ideas
 * [odnavin/photography](https://github.com/odnavin/photography) a simple site for photographers, made me want to keep mine simple too
-* [ahzamhaq's portfolio newspaper](https://github.com/ahzamhaq/Portfolio-Website) the fonts and the old newspaper look (datelines, double rules, newsprint dots)
+* [ahzamhaq's newspaper portfolio](https://github.com/ahzamhaq/Portfolio-Website) where the fonts and the old paper look started
 
-the typography is the same one [ahzamhaq's old newspaper portfolio](https://github.com/ahzamhaq/Portfolio-Website) uses: UnifrakturCook for the big titles, Playfair Display for headlines, Lora for text and Cormorant Garamond for the little labels (all from google fonts). VT323 is only on the camera screens. the cameras and garage sale piles are my own mockups.
+fonts (all from google fonts): Alfa Slab One for the big titles and letreros, Playfair Display for headlines, Lora for text and Cormorant Garamond for the little labels. VT323 is only on the camera screens. the cameras and garage piles are my own mockups.

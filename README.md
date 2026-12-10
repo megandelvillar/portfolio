@@ -16,7 +16,7 @@ up top there's a little del vill-arts sign in the corner (it takes you back to t
   * websites (websites.html) the heist plays in the old film camera, the rest are on tvs
   * photography (photo.html) the tape came out of the cassette so i put my photos on it. one tape per series: places in bolivia (the salar, the forest), plants from bolivia, a cholet, khofisuyo (a coffee shop where i worked), the nyuad music program and the lucid dreams triptych
   * creative coding (coding.html) my p5.js sketches, they run for real inside the tv so you can play with them
-  * graphic design (design.html) my designs hang on clothes racks, like at a real garage sale. right now its the merch i made for my senior class in bolivia: one rack for the clothes and one for the artwork (my favorite is the uyuni one, all drawn by hand in procreate)
+  * graphic design (design.html) my designs hang on clothes racks, like at a real garage sale. right now it's the merch i made for my senior class in bolivia: one rack for the clothes and one for the artwork (my favorite is the uyuni one, all drawn by hand in procreate)
 * **new arrivals** (new.html) my newest projects, right now everything from comms lab
 * **special finds** (special.html) my favorites: the heist, spiraling kantuta and the guy getting dragged in lucid dreams
 * **about the shopkeeper** (about.html) me, and made in bolivia

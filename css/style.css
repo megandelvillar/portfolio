@@ -1500,3 +1500,110 @@ button {
   30% { rotate: 6deg; }
   60% { rotate: -4deg; }
 }
+
+/* ~~ phones and small windows ~~ */
+@media (max-width: 760px) {
+  .tape-nav {
+    top: 10px;
+    gap: 6px;
+  }
+
+  .tape {
+    font-size: 12px;
+    padding: 5px 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .sign {
+    padding: 16px 18px 12px;
+  }
+
+  .lights {
+    top: 46px;
+  }
+
+  /* towers go one under the other */
+  .towers {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-top: 10px;
+  }
+
+  .t-photo,
+  .t-screens,
+  .t-music {
+    width: min(330px, 80vw);
+  }
+
+  .ground {
+    display: none;
+  }
+
+  .front-table {
+    margin-top: 30px;
+  }
+
+  .cams {
+    flex-direction: column;
+    align-items: center;
+    gap: 46px;
+  }
+
+  .comms-box {
+    align-self: center;
+  }
+
+  .film-cam {
+    width: min(280px, 66vw);
+  }
+
+  .digi {
+    width: min(380px, 84vw);
+  }
+
+  /* no knobs on phones, more room for the screen */
+  .tv-box {
+    padding-right: 16px;
+  }
+
+  .tv-box::before,
+  .tv-box::after {
+    display: none;
+  }
+
+  .find .tv-box {
+    padding-right: 10px;
+  }
+
+  .popup {
+    justify-content: flex-start;
+    padding: 70px 10px 30px;
+  }
+
+  .close-btn {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+  }
+
+  .price-tag {
+    padding: 14px 18px 14px 36px;
+  }
+
+  .tag-btns {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .old-cam {
+    width: 38%;
+  }
+
+  .intro-sticker {
+    width: 64px;
+    height: 64px;
+    font-size: 12px;
+  }
+}

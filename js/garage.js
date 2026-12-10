@@ -29,6 +29,12 @@ document.querySelectorAll('.hotspot[data-room], .screen[data-room]').forEach(fun
   });
 });
 
+document.querySelectorAll('[data-go]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    window.location.href = btn.dataset.go;
+  });
+});
+
 // ~~ the film camera opens the first video ~~
 document.getElementById('filmCam').addEventListener('click', function () {
   const videos = projects.filter(function (p) { return p.kind === 'video'; });

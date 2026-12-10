@@ -144,7 +144,10 @@ const projects = [
   { title: "Drums and bass", room: "photo", kind: "photo", series: "music", img: "img/photos/drums_and_bass.jpg", text: "Drums and bass on stage." },
   { title: "Trio", room: "photo", kind: "photo", series: "music", img: "img/photos/trio.jpg", text: "A string trio playing." },
 
-  { title: "The room", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_dreams.jpg", text: "For my IB project: what it feels like to have a lucid dream and be able to shape it." },
+  // the first three are a triptych: the bed, and then you controlling your dream
+  { title: "The room", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_dreams.jpg", text: "For my IB project: what it feels like to have a lucid dream and be able to shape it. Part 1 of the triptych." },
+  { title: "Reaching in", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_hand_open.jpg", text: "Part 2 of the triptych: you, starting to control your dream." },
+  { title: "Holding the strings", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_hand_strings.jpg", text: "Part 3 of the triptych: the dream is yours to move now." },
   { title: "Pulled", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_1.jpg", text: "" },
   { title: "Eyes closed", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_2.jpg", text: "" },
   { title: "Dragged", room: "photo", kind: "photo", series: "lucid", special: true, img: "img/photos/portrait_3.jpg", text: "" },
@@ -155,7 +158,7 @@ const photoSeries = {
   bolivia:   { name: "landscapes · bolivia",   blurb: "Places in Bolivia, mostly the Salar de Uyuni." },
   cholet:    { name: "cholet · bolivia",       blurb: "Inside a cholet, the colorful buildings in Bolivia. This one has a wrestling ring in the middle." },
   music:     { name: "music program · nyuad",  blurb: "Photos I took for the NYUAD music program, from rehearsals to the stage." },
-  lucid:     { name: "lucid dreams",           blurb: "What it feels like to have a lucid dream and be able to shape it." }
+  lucid:     { name: "lucid dreams",           blurb: "A triptych about what it feels like to have a lucid dream and control it, and a guy getting dragged through one." }
 };
 
 // the rooms of the garage (the stalls)

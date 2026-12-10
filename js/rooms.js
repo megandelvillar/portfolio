@@ -75,30 +75,46 @@ function renderLetreros() {
 }
 
 // ~~ photography ~~
-// the photos get taped on the cassette's tape, one after the other
+// every series gets its own tape and the photos hang from it
 function renderPhotos() {
-  const strip = document.getElementById('tapeStrip');
-  if (!strip) return;   // only the photo room has the tape
+  const tapes = document.getElementById('tapes');
+  if (!tapes) return;   // only the photo room has tapes
 
-  const list = projects.filter(function (p) { return p.room === 'photo'; });
+  const photos = projects.filter(function (p) { return p.room === 'photo'; });
 
-  // no photos yet, so just some empty spots on the tape
-  if (list.length === 0) {
-    for (let i = 0; i < 5; i++) {
-      strip.innerHTML += '<span class="photo empty"></span>';
-    }
+  // no photos yet
+  if (photos.length === 0) {
     document.getElementById('tapeNote').hidden = false;
     return;
   }
 
-  list.forEach(function (p, i) {
-    const item = document.createElement('button');
-    item.className = 'photo';
-    item.innerHTML = `<img src="${p.img}" alt="${p.title}"><span class="photo-name">${p.title}</span>`;
-    item.addEventListener('click', function () {
-      openProject(list, i);
+  Object.keys(photoSeries).forEach(function (key, n) {
+    const series = photoSeries[key];
+    const list = photos.filter(function (p) { return p.series === key; });
+    if (list.length === 0) return;
+
+    const strip = document.createElement('div');
+    strip.className = 'tape-strip';
+
+    // the first thing on the tape is a label, like the one on the cassette
+    strip.innerHTML = `
+      <div class="series-card">
+        <span class="series-side">track 0${n + 1}</span>
+        <h3>${series.name}</h3>
+        <p>${series.blurb}</p>
+      </div>`;
+
+    list.forEach(function (p, i) {
+      const item = document.createElement('button');
+      item.className = 'photo';
+      item.innerHTML = `<img src="${p.img.replace('photos/', 'photos/small/')}" alt="${p.title}" loading="lazy"><span class="photo-name">${p.title}</span>`;
+      item.addEventListener('click', function () {
+        openProject(list, i);
+      });
+      strip.appendChild(item);
     });
-    strip.appendChild(item);
+
+    tapes.appendChild(strip);
   });
 }
 

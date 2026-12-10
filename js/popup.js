@@ -63,11 +63,15 @@ function showPopupProject() {
   let links = link ? `<a href="${link}" target="_blank">open it ↗</a>` : '';   // photos don't have a link
   if (p.kind === 'sketch') links += `<a href="${codeUrl(p)}" target="_blank">see the code ↗</a>`;
 
+  // photos don't have a type or year, they say which series they're from
+  let info = p.type + ' · ' + p.year;
+  if (p.kind === 'photo') info = photoSeries[p.series].name;
+
   popupTag.innerHTML = `
     ${p.commsLab ? '<span class="comms-sticker">comms lab</span>' : ''}
     <h2>${p.title}</h2>
-    <p class="tag-type">${p.type} · ${p.year}</p>
-    <p>${p.text}</p>
+    <p class="tag-type">${info}</p>
+    ${p.text ? `<p>${p.text}</p>` : ''}
     ${p.how ? `<p class="tag-how">${p.how}</p>` : ''}
     ${p.who ? `<p class="tag-who">${p.who}</p>` : ''}
     <div class="tag-btns">

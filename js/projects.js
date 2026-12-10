@@ -118,7 +118,44 @@ const projects = [
     text: "Build your sound, shape your art. You can play piano, drums and bass, record loops and your own voice, and watch the waves react to every note. I also connected it to an Arduino kit with four buttons, a knob and two LEDs, so it turns into a mini DJ booth.",
     how: "The DJ booth only lives on my desk for now, but you can play around with the menus here."
   },
+
+  // ~~ photography ~~
+  // photos are short so they go one per line. series = which tape they hang on (the series are below)
+  // the small version for the tape lives in img/photos/small with the same name
+  { title: "Walking on the sky", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_walk.jpg", text: "When the salar has a little bit of water it turns into a mirror, so you're basically walking on the sky." },
+  { title: "Last light", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_sunset.jpg", text: "Sunset on the salar, the moon already out and everything reflected." },
+  { title: "Ponchos on the mirror", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_ponchos.jpg", text: "A group in ponchos on the flooded salar, with the 4x4s and the mountains behind." },
+  { title: "Salt and mountain", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_mountain.jpg", text: "The dry part of the salar. Just white salt, one mountain and a huge sky." },
+  { title: "The stop", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_stop.jpg", text: "A stop in the middle of the salt, with the 4x4s and a little stand." },
+  { title: "Rusted window", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/old_train.jpg", text: "Looking out from an old rusted train in the altiplano." },
+
+  { title: "The ring", room: "photo", kind: "photo", series: "cholet", img: "img/photos/cholet_ring.jpg", text: "Everyone waiting around the ring, under all the colors and lights." },
+  { title: "Looking up", room: "photo", kind: "photo", series: "cholet", img: "img/photos/cholet_ceiling.jpg", text: "Chandeliers, columns and every color at once." },
+
+  { title: "Rehearsal", room: "photo", kind: "photo", series: "music", img: "img/photos/strings_rehearsal.jpg", text: "Strings and sax at rehearsal." },
+  { title: "Choir and strings", room: "photo", kind: "photo", series: "music", img: "img/photos/choir_and_strings.jpg", text: "The singers in front, the violins behind the music stands." },
+  { title: "Drums", room: "photo", kind: "photo", series: "music", img: "img/photos/drums.jpg", text: "A very happy drummer behind the cymbals." },
+  { title: "Pink light", room: "photo", kind: "photo", series: "music", img: "img/photos/guitar_pink.jpg", text: "Guitar on stage under pink light." },
+  { title: "Vocals", room: "photo", kind: "photo", series: "music", img: "img/photos/vocals.jpg", text: "Singing on stage." },
+  { title: "Pink light again", room: "photo", kind: "photo", series: "music", img: "img/photos/guitar_again.jpg", text: "Another one of the guitar on stage." },
+  { title: "Drums and bass", room: "photo", kind: "photo", series: "music", img: "img/photos/drums_and_bass.jpg", text: "Drums and bass on stage." },
+  { title: "Trio", room: "photo", kind: "photo", series: "music", img: "img/photos/trio.jpg", text: "A string trio playing." },
+
+  { title: "Lucid dreams", room: "photo", kind: "photo", series: "lucid", img: "img/photos/lucid_dreams.jpg", text: "What it feels like to have a lucid dream and be able to shape it." },
+
+  { title: "Untitled 1", room: "photo", kind: "photo", series: "portraits", img: "img/photos/portrait_1.jpg", text: "" },
+  { title: "Untitled 2", room: "photo", kind: "photo", series: "portraits", img: "img/photos/portrait_2.jpg", text: "" },
+  { title: "Untitled 3", room: "photo", kind: "photo", series: "portraits", img: "img/photos/portrait_3.jpg", text: "" },
 ];
+
+// each series is its own tape in the photo room, in this order
+const photoSeries = {
+  bolivia:   { name: "landscapes · bolivia",   blurb: "Places in Bolivia, mostly the Salar de Uyuni." },
+  cholet:    { name: "cholet · bolivia",       blurb: "Inside a cholet, the colorful buildings in Bolivia. This one has a wrestling ring in the middle." },
+  music:     { name: "music program · nyuad",  blurb: "Photos I took for the NYUAD music program, from rehearsals to the stage." },
+  lucid:     { name: "lucid dreams · ib",      blurb: "For my IB project about lucid dreams." },
+  portraits: { name: "portraits",              blurb: "A little series of portraits." }
+};
 
 // the rooms of the garage
 // page: null means i'm still setting that room up

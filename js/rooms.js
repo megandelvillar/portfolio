@@ -74,5 +74,34 @@ function renderLetreros() {
   });
 }
 
+// ~~ photography ~~
+// the photos get taped on the cassette's tape, one after the other
+function renderPhotos() {
+  const strip = document.getElementById('tapeStrip');
+  if (!strip) return;   // only the photo room has the tape
+
+  const list = projects.filter(function (p) { return p.room === 'photo'; });
+
+  // no photos yet, so just some empty spots on the tape
+  if (list.length === 0) {
+    for (let i = 0; i < 5; i++) {
+      strip.innerHTML += '<span class="photo empty"></span>';
+    }
+    document.getElementById('tapeNote').hidden = false;
+    return;
+  }
+
+  list.forEach(function (p, i) {
+    const item = document.createElement('button');
+    item.className = 'photo';
+    item.innerHTML = `<img src="${p.img}" alt="${p.title}"><span class="photo-name">${p.title}</span>`;
+    item.addEventListener('click', function () {
+      openProject(list, i);
+    });
+    strip.appendChild(item);
+  });
+}
+
 renderLetreros();
 renderRoom();
+renderPhotos();

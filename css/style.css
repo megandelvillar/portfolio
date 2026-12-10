@@ -2012,3 +2012,117 @@ body.night .btn:hover {
   display: block;
   width: 100%;
 }
+
+/* ~~ photography room ~~ */
+.photo-room {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0 30px;
+}
+
+/* the cassette sits on top and its tape goes into the strip */
+.cassette {
+  display: block;
+  width: min(560px, 88vw);
+  margin: 0 0 -96px 4%;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+  transform: rotate(-3deg);
+}
+
+/* the tape is stretched along everything you can scroll */
+/* the photos hang from it, taped at the top */
+.tape-strip {
+  display: flex;
+  align-items: flex-start;
+  gap: 34px;
+  overflow-x: auto;
+  padding: 50px 40px 60px;
+  background: url("../img/objects/tape_strip.webp") 0 34px / 100% 80px no-repeat;
+  background-attachment: local;   /* so the tape scrolls with the photos */
+}
+
+/* each photo is a little print taped on the tape */
+.photo {
+  flex: none;
+  position: relative;
+  width: 230px;
+  padding: 10px 10px 34px;
+  border: 0;
+  background: var(--salar);
+  box-shadow: 4px 6px 0 rgba(36, 26, 22, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.photo:nth-child(odd) {
+  transform: rotate(-3deg);
+}
+
+.photo:nth-child(even) {
+  transform: rotate(2.5deg) translateY(14px);
+}
+
+.photo:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+/* a piece of masking tape on top */
+.photo::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 70px;
+  height: 22px;
+  margin-left: -35px;
+  background: rgba(216, 160, 52, 0.75);
+  transform: rotate(-4deg);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.photo-name {
+  position: absolute;
+  left: 12px;
+  bottom: 8px;
+  font-family: var(--meta);
+  font-size: 13px;
+  color: var(--carbon);
+}
+
+/* empty spots while the photos aren't here yet */
+.photo.empty {
+  height: 290px;
+  background: var(--bg);
+  border: 3px dashed var(--muted);
+  box-shadow: none;
+  cursor: default;
+}
+
+@media (max-width: 760px) {
+  .cassette {
+    margin-bottom: -50px;
+  }
+
+  .tape-strip {
+    gap: 22px;
+    padding: 36px 20px 46px;
+    background-position: 0 26px;
+    background-size: 100% 60px;
+  }
+
+  .photo {
+    width: 170px;
+  }
+
+  .photo.empty {
+    height: 220px;
+  }
+}

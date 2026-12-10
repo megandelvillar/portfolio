@@ -5,7 +5,8 @@ const pages = [
   { name: 'The garage', href: 'garage.html', color: 'rosa' },
   { name: 'Creative code', href: 'coding.html', color: 'lima' },
   { name: 'Websites', href: 'websites.html', color: 'amarillo' },
-  { name: 'Videos', href: 'videos.html', color: 'neon-naranja' }
+  { name: 'Videos', href: 'videos.html', color: 'neon-naranja' },
+  { name: 'Photos', href: 'photo.html', color: 'rosa' }
 ];
 
 // which page am i on? (so its link can be underlined)

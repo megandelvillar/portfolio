@@ -126,7 +126,7 @@ const rooms = {
   websites: { name: "websites",        page: "websites.html", blurb: "Things I built for the browser." },
   videos:   { name: "videos",          page: "videos.html",   blurb: "Stories told with a camera, watched through an old one." },
   design:   { name: "graphic design",  page: null,            blurb: "" },
-  photo:    { name: "photography",     page: null,            blurb: "" }
+  photo:    { name: "photography",     page: "photo.html",    blurb: "My photos on a mixtape." }
 };
 
 // links to the p5 editor

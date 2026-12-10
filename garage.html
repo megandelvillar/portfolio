@@ -11,11 +11,6 @@
 </head>
 <body class="garage">
 
-  <!-- string lights, one of them flickers on purpose -->
-  <div class="lights">
-    <span></span><span></span><span></span><span class="flicker"></span><span></span><span></span><span></span><span></span><span class="flicker"></span><span></span>
-  </div>
-
   <header class="garage-head">
     <h1 class="sign-title">
       <span>The</span>
@@ -86,38 +81,6 @@
   </section>
 
   <div class="ground"></div>
-
-  <!-- ~~ front table ~~ -->
-  <div class="front-table">
-    <div class="cams">
-      <!-- the old film camera plays my videos -->
-      <button class="film-cam" id="filmCam">
-        <video class="film-screen" src="video/heist_preview.mp4" autoplay muted loop playsinline></video>
-        <img class="frame" src="img/objects/film_camera_front.webp" alt="old wooden film camera">
-        <span class="tag-label">videos</span>
-      </button>
-
-      <!-- a box with all my comms lab projects -->
-      <button class="comms-box" id="commsBox">
-        <span class="box-label">COMMS LAB</span>
-        <span class="box-small">class projects inside</span>
-      </button>
-
-      <!-- the walkman with my photography tape goes to the photo room -->
-      <button class="walkman" data-room="photo">
-        <img src="img/objects/walkman.webp" alt="walkman with a cassette that says photography works">
-        <span class="tag-label">photos</span>
-      </button>
-
-      <!-- the digicam shuffles through everything -->
-      <button class="digi" id="digi">
-        <img class="digi-shot" id="digiShot" src="img/projects/comic.jpg" alt="">
-        <img class="frame" src="img/objects/digicam_screen.webp" alt="teal digital camera">
-        <span class="tag-label">lucky find</span>
-      </button>
-    </div>
-    <p class="table-note">the old camera plays my videos, the walkman has my photos. the digicam shuffles through everything, click it for a lucky find ↑</p>
-  </div>
 
   <script src="js/layout.js"></script>
   <script src="js/projects.js"></script>

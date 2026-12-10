@@ -153,42 +153,6 @@ button {
 }
 
 /* ~~ sale page ~~ */
-.lights {
-  position: relative;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 40px;
-  display: flex;
-  justify-content: space-around;
-  border-top: 2px solid var(--ink-soft);
-  border-radius: 0 0 50% 50% / 0 0 30px 30px;
-}
-
-.lights span {
-  width: 12px;
-  height: 16px;
-  margin-top: 8px;
-  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
-  background: var(--paper2);
-  box-shadow: 0 0 14px 4px rgba(240, 230, 210, 0.45);
-}
-
-.lights span:nth-child(odd) {
-  margin-top: 16px;
-  background: var(--accent);
-  box-shadow: 0 0 14px 4px rgba(255, 63, 164, 0.45);
-}
-
-.lights .flicker {
-  animation: flicker 3.7s infinite;
-}
-
-@keyframes flicker {
-  0%, 18%, 22%, 60%, 64%, 100% { opacity: 1; }
-  20%, 62% { opacity: 0.15; }
-  63% { opacity: 0.6; }
-}
 
 .hanging {
   transform: rotate(1.5deg);
@@ -301,47 +265,7 @@ button {
   height: 11.2%;
 }
 
-.front-table {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: -50px;
-  padding-bottom: 60px;
-  position: relative;
-  z-index: 3;
-  overflow-x: clip;   /* the tilted walkman was poking out on tablets */
-}
-
-.cams {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 3vw;
-}
-
 /* old film camera, the video plays behind the glass */
-.film-cam {
-  position: relative;
-  width: min(300px, 40vw);
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  transform: rotate(3deg);
-  transition: transform 0.2s;
-}
-
-.film-cam:hover {
-  transform: rotate(0deg) scale(1.03);
-}
-
-.film-cam .frame {
-  display: block;
-  width: 100%;
-  position: relative;
-  z-index: 2;
-}
 
 .film-screen {
   position: absolute;
@@ -354,28 +278,6 @@ button {
   background: #000;
 }
 
-.digi {
-  position: relative;
-  width: min(430px, 82vw);
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  transform: rotate(-4deg);
-  transition: transform 0.2s;
-}
-
-.digi:hover {
-  transform: rotate(-1deg) scale(1.03);
-}
-
-.digi .frame {
-  display: block;
-  width: 100%;
-  position: relative;
-  z-index: 2;
-}
-
 .digi-shot {
   position: absolute;
   left: 8.7%;
@@ -385,16 +287,6 @@ button {
   object-fit: cover;
   z-index: 1;
   transition: opacity 0.15s;
-}
-
-.table-note {
-  color: var(--muted);
-  font-family: var(--body);
-  font-style: italic;
-  font-size: 18px;
-  margin-top: 18px;
-  padding: 0 20px;
-  text-align: center;
 }
 
 /* ~~ camera popup ~~ */
@@ -1009,26 +901,7 @@ button {
   right: auto;
 }
 
-.film-cam .tag-label {
-  top: -8px;
-  left: -10px;
-  right: auto;
-}
-
-.digi .tag-label {
-  top: -10px;
-  right: 8px;
-}
-
-.walkman .tag-label {
-  top: 0;
-  right: 30%;
-}
-
-.hotspot:hover .tag-label,
-.film-cam:hover .tag-label,
-.walkman:hover .tag-label,
-.digi:hover .tag-label {
+.hotspot:hover .tag-label {
   background: var(--carbon);
   color: var(--neon-yellow);
 }
@@ -1127,97 +1000,9 @@ button {
   transform: rotate(8deg);
 }
 
-/* ~~ the comms lab box ~~ */
-.comms-box {
-  position: relative;
-  align-self: flex-end;
-  width: 170px;
-  height: 120px;
-  margin-bottom: 10px;
-  border: 0;
-  cursor: pointer;
-  background: var(--paper);
-  /* cardboard lines */
-  background-image: repeating-linear-gradient(90deg, rgba(36, 26, 22, 0.06) 0px, rgba(36, 26, 22, 0.06) 2px, transparent 2px, transparent 9px);
-  box-shadow: inset 0 -10px 0 rgba(36, 26, 22, 0.12), 5px 6px 0 rgba(0, 0, 0, 0.35);
-  transform: rotate(-2deg);
-  transition: transform 0.2s;
-}
-
 /* the open flaps */
-.comms-box::before,
-.comms-box::after {
-  content: "";
-  position: absolute;
-  top: -26px;
-  width: 50%;
-  height: 28px;
-  background: var(--panel);
-}
-
-.comms-box::before {
-  left: 0;
-  transform: skewX(-25deg);
-  transform-origin: bottom left;
-}
-
-.comms-box::after {
-  right: 0;
-  transform: skewX(25deg);
-  transform-origin: bottom right;
-}
-
-.comms-box:hover {
-  transform: rotate(0deg) scale(1.04);
-}
-
-.box-label {
-  display: block;
-  font-family: var(--display);
-  font-size: 22px;
-  color: var(--ink);
-}
-
-.box-small {
-  display: block;
-  margin-top: 4px;
-  font-family: var(--body);
-  font-weight: 600;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--ink-soft);
-}
 
 /* the list inside the note */
-.box-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-top: 12px;
-}
-
-.box-item {
-  padding: 8px 10px;
-  border: 1px solid var(--ink-soft);
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--body);
-  font-size: 15px;
-  text-align: left;
-  cursor: pointer;
-}
-
-.box-item small {
-  display: block;
-  font-family: var(--body);
-  font-size: 12px;
-  color: var(--ink-soft);
-}
-
-.box-item:hover {
-  background: var(--accent);
-}
 
 /* ~~ phones and small windows ~~ */
 @media (max-width: 760px) {
@@ -1237,28 +1022,6 @@ button {
 
   .ground {
     display: none;
-  }
-
-  .front-table {
-    margin-top: 30px;
-  }
-
-  .cams {
-    flex-direction: column;
-    align-items: center;
-    gap: 46px;
-  }
-
-  .comms-box {
-    align-self: center;
-  }
-
-  .film-cam {
-    width: min(280px, 66vw);
-  }
-
-  .digi {
-    width: min(380px, 84vw);
   }
 
   .popup {
@@ -1562,8 +1325,7 @@ button {
 /* ~~ entrance and header on phones ~~ */
 @media (max-width: 860px) {
   /* little notes in the garage were touching the edges */
-  .hint,
-  .table-note {
+  .hint {
     padding: 0 20px;
   }
 
@@ -1613,27 +1375,6 @@ button {
   position: absolute;
   left: 0;
   top: 0;
-}
-
-/* ~~ the walkman on the front table ~~ */
-.walkman {
-  position: relative;
-  width: min(290px, 72vw);
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  transform: rotate(-5deg);
-  transition: transform 0.2s;
-}
-
-.walkman:hover {
-  transform: rotate(-1deg) scale(1.04);
-}
-
-.walkman img {
-  display: block;
-  width: 100%;
 }
 
 /* ~~ photography room ~~ */

@@ -1238,3 +1238,122 @@ button {
   letter-spacing: 0.14em;
   transform: rotate(-3deg);
 }
+
+/* ~~ room pages ~~ */
+.room-head {
+  text-align: center;
+  padding-top: 100px;
+  position: relative;
+  z-index: 5;
+}
+
+.room-blurb {
+  max-width: 640px;
+  margin: 30px auto 6px;
+  padding: 0 20px;
+  font-family: var(--headline);
+  font-style: italic;
+  font-size: clamp(18px, 2.2vw, 22px);
+  color: var(--paper2);
+}
+
+/* the grid of projects, it wraps by itself on smaller screens */
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 46px 34px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px 50px;
+}
+
+/* each project on the shelf */
+.find {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.find:nth-child(odd) {
+  transform: rotate(-1.5deg);
+}
+
+.find:nth-child(even) {
+  transform: rotate(1.2deg);
+}
+
+.find:hover {
+  transform: rotate(0deg) scale(1.04);
+}
+
+.find .tv-box {
+  width: 100%;
+  padding: 10px 44px 10px 10px;
+  border-radius: 14px;
+}
+
+.find .tv-box::before,
+.find .tv-box::after {
+  width: 18px;
+  height: 18px;
+  right: 13px;
+}
+
+.find .tv-screen {
+  aspect-ratio: 4 / 3;
+}
+
+.film-thumb {
+  position: relative;
+  width: 82%;
+  margin: 0 auto;
+}
+
+.film-thumb .frame {
+  display: block;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+/* the paper tag under each project */
+.find-tag {
+  display: block;
+  max-width: 92%;
+  margin: 12px auto 0;
+  padding: 8px 12px 10px;
+  background: var(--paper);
+  color: var(--night);
+  box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.35);
+}
+
+.find-tag b {
+  display: block;
+  font-family: var(--display);
+  font-weight: normal;
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.find-tag small {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--meta);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--night3);
+}
+
+.find-tag .comms-sticker {
+  margin-bottom: 4px;
+}
+
+.back-sign {
+  display: table;
+  margin: 10px auto 70px;
+}

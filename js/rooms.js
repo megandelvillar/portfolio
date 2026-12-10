@@ -1,0 +1,50 @@
+// ~~ rooms ~~
+// every room page has <body data-room="..."> and an empty <main id="shelf">
+// this fills the shelf with the projects from projects.js that belong to that room
+
+function renderRoom() {
+  const shelf = document.getElementById('shelf');
+  if (!shelf) return;   // the garage doesn't have a shelf
+
+  const room = document.body.dataset.room;
+  const list = projects.filter(function (p) { return p.room === room; });
+
+  list.forEach(function (p, i) {
+    const item = document.createElement('button');
+    item.className = 'find';
+
+    // videos sit inside the old film camera, everything else inside a little tv
+    if (p.kind === 'video') {
+      item.innerHTML = `
+        <div class="film-thumb">
+          <video class="film-screen" src="${p.video}" autoplay muted loop playsinline></video>
+          <img class="frame" src="img/objects/film_camera_front.webp" alt="">
+        </div>`;
+    } else {
+      item.innerHTML = `<div class="tv-box"><div class="tv-screen"><img src="${p.img}" alt=""></div></div>`;
+    }
+
+    // the paper tag under it
+    item.innerHTML += `
+      <span class="find-tag">
+        ${p.commsLab ? '<span class="comms-sticker">comms lab</span>' : ''}
+        <b>${p.title}</b>
+        <small>${p.type} · ${p.year}</small>
+      </span>`;
+
+    item.addEventListener('click', function () {
+      openProject(list, i);
+    });
+    shelf.appendChild(item);
+  });
+}
+
+// go to a room (used by the garage objects and the letreros)
+function goToRoom(key) {
+  const r = rooms[key];
+  if (r.page) {
+    window.location.href = r.page;
+    return;
+  }
+}
+renderRoom();

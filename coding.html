@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>creative coding · megan del villar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="room" data-room="coding">
+
+  <nav class="tape-nav">
+    <a href="index.html" class="tape">entrance</a>
+    <a href="garage.html" class="tape">the garage</a>
+    <a href="contact.html" class="tape">contact</a>
+  </nav>
+
+  <header class="room-head">
+    <div class="sign hanging">
+      <span class="sign-small">room</span>
+      <h1>Creative Coding</h1>
+    </div>
+    <p class="room-blurb">Sketches you can actually play with. Made in p5.js, and one of them with an Arduino. Click one and it runs inside the tv.</p>
+    <p class="hint">the tv runs the real sketch, so go ahead and click around inside it.</p>
+  </header>
+
+  <!-- the projects get added here by rooms.js -->
+  <main class="shelf" id="shelf"></main>
+
+  <a href="garage.html" class="arrow-sign back-sign">back to the garage</a>
+
+  <script src="js/projects.js"></script>
+  <script src="js/popup.js"></script>
+  <script src="js/rooms.js"></script>
+</body>
+</html>

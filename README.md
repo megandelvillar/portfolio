@@ -9,12 +9,13 @@ still a work in progress so some stuff is broken lol (see the list at the bottom
 ## how it's organized
 
 * **entrance** (index.html) my name in letreros, a pile of old stuff and a brick wall that says hecho en bolivia. click the old camera with the screen to come in (it flashes)
-* **the garage** (garage.html) the main room. three towers of old stuff where almost everything has a tag and opens something. the letreros at the top (like the signs on the minibuses in bolivia) take you to each room. in front there's the old film camera with my videos, a box with my comms lab projects and a digicam that shuffles through everything
+* **the garage** (garage.html) the main room. three towers of old stuff where almost everything has a tag and opens something. the letreros at the top (like the signs on the minibuses in bolivia) take you to each room. in front there's the old film camera with my videos, a box with my comms lab projects, a walkman with my photography tape and a digicam that shuffles through everything
 * **rooms**, one page each:
   * creative coding (coding.html) my p5.js sketches, they run for real inside the tv so you can play with them
   * websites (websites.html)
+  * photography (photo.html) the tape came out of the cassette so i taped my photos on it. you slide along it to see them all
   * videos (videos.html) they play inside the old film camera
-  * graphic design and photography are coming soon (for now they say "vuelvo en 5 min")
+  * graphic design is coming soon (for now it says "vuelvo en 5 min")
 * **contact** (contact.html) a flyer with tear off tabs like the ones on light poles
 
 every page has the same header (with a menu that opens full screen on phones) and the same footer with the illimani at night. both are made in `js/layout.js` so i don't have to copy them into every page.
@@ -32,7 +33,8 @@ the heist, murder on record and nyuad experiences were for Communications Lab, s
 everything is in `js/projects.js`. copy a block and change it:
 
 * `room` is where it goes: `coding`, `websites`, `videos` (later `design` and `photo`)
-* `kind` is how it opens: `video` (film camera), `website` (screenshot on the tv) or `sketch` (the real p5 sketch on the tv)
+* `kind` is how it opens: `video` (film camera), `website` (screenshot on the tv), `sketch` (the real p5 sketch on the tv) or `photo` (a big print)
+* photos go in `room: "photo"` and they get taped on the cassette tape by themselves
 * for sketches put the id from the p5 editor link in `sketch` and the canvas size in `size` (or `"full"` if it uses windowWidth)
 * `commsLab: true` if it was for comms lab
 * screenshots go in `img/projects/`, short muted clips for the film camera go in `video/`
@@ -48,17 +50,19 @@ the rooms are at the bottom of the same file. a room with `page: null` shows the
 * `js/layout.js` header, phone menu, day / night and the footer
 * `fonts/` my letrero font
 * `tools/build_font.py` the script that makes the font
-* `img/objects/` the cameras, towers and piles. `img/projects/` the screenshots
+* `img/objects/` the cameras, tvs, walkman, cassette, towers and piles. `img/projects/` the screenshots
+
+the tvs are real pngs with a see through screen, so the project goes behind them. the three of them take turns on the shelves and the popup uses the same one. their screen positions are in `tvs` at the bottom of `js/projects.js`
 
 just open `index.html` or use live server in vs code. no frameworks, no npm, nothing. plain html, css and js.
 
 ## stuff to fix
 
-* [ ] graphic design and photography rooms
+* [ ] graphic design room
+* [ ] the actual photos for the tape lol
 * [ ] the letrero font only has 3 to 6 versions of each letter, i want to draw more
 * [ ] the contact flyer still looks like the old newspaper version
 * [ ] the city lights in the footer are random so sometimes they look a little weird
-* [ ] cassettes for the menu instead of the tape
 * [ ] if you go back from the garage the entrance sometimes stays white from the flash
 * [ ] the tv and computer screens on the tower are a little off on some screen sizes
 * [ ] the film camera in the garage only plays the first video

@@ -57,7 +57,7 @@ document.body.insertAdjacentHTML('beforeend', `
 `);
 
 // ~~ email window ~~
-// opens immediatly in the page, so nobody waits for gmail to load.
+// opens immediately in the page, so nobody waits for gmail to load.
 // mailto alone does nothing if the computer has no mail app set up,
 // so there's also a copy button and gmail as a backup
 const myEmail = 'megandelvillar021@gmail.com';

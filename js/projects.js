@@ -132,8 +132,17 @@ const projects = [
   { title: "The stop", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_stop.jpg", text: "A stop in the middle of the salt, with the 4x4s and a little stand." },
   { title: "Rusted window", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/old_train.jpg", text: "Looking out from an old rusted train in the altiplano." },
 
+  { title: "White daisy", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_daisy.jpg", text: "Every little dot in the middle is its own tiny flower." },
+  { title: "Yellow wildflowers", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_yellow.jpg", text: "Little yellow flowers hiding in the green." },
+  { title: "Red veins", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_red_leaves.jpg", text: "Dark leaves with bright red veins." },
+  { title: "Two purple flowers", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_purple.jpg", text: "Two tiny purple flowers in a sea of dark leaves." },
+  { title: "Flower spike", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_spike.jpg", text: "A tiny flower spike over red and green leaves." },
+
   { title: "The ring", room: "photo", kind: "photo", series: "cholet", img: "img/photos/cholet_ring.jpg", text: "Everyone waiting around the ring, under all the colors and lights." },
   { title: "Looking up", room: "photo", kind: "photo", series: "cholet", img: "img/photos/cholet_ceiling.jpg", text: "Chandeliers, columns and every color at once." },
+
+  { title: "From above", room: "photo", kind: "photo", series: "khofisuyo", img: "img/photos/cafe_top.jpg", text: "Chocolate drizzle, a little dusting on top and a black mug." },
+  { title: "Warm lights", room: "photo", kind: "photo", series: "khofisuyo", img: "img/photos/cafe_side.jpg", text: "The same drink, with the lights of the coffee shop behind it." },
 
   { title: "Rehearsal", room: "photo", kind: "photo", series: "music", img: "img/photos/strings_rehearsal.jpg", text: "Strings and sax at rehearsal." },
   { title: "Choir and strings", room: "photo", kind: "photo", series: "music", img: "img/photos/choir_and_strings.jpg", text: "The singers in front, the violins behind the music stands." },
@@ -156,7 +165,9 @@ const projects = [
 // each series is its own tape in the photo room, in this order
 const photoSeries = {
   bolivia:   { name: "landscapes · bolivia",   blurb: "Places in Bolivia, mostly the Salar de Uyuni." },
+  plants:    { name: "plants · bolivia",       blurb: "Plants were one of my passions back in Bolivia: the biodiversity is huge, and I was taking Environmental Systems in the IB. I took these as stock photos for pages about the plants of Bolivia." },
   cholet:    { name: "cholet · bolivia",       blurb: "Inside a cholet, the colorful buildings in Bolivia. This one has a wrestling ring in the middle." },
+  khofisuyo: { name: "khofisuyo · coffee shop", blurb: "Product photos for Khofisuyo, a coffee shop in Bolivia where I worked." },
   music:     { name: "music program · nyuad",  blurb: "Photos I took for the NYUAD music program, from rehearsals to the stage." },
   lucid:     { name: "lucid dreams",           blurb: "A triptych about what it feels like to have a lucid dream and control it, and a guy getting dragged through one." }
 };

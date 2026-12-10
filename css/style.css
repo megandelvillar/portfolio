@@ -2054,3 +2054,9 @@ button {
 .footer-links a:hover {
   color: var(--amarillo);
 }
+
+/* the pile lives in the right column of the entrance now */
+.intro-wrap .pile {
+  width: 100%;
+  margin-top: 0;
+}

@@ -3,47 +3,47 @@
    and Instrument Sans for everything else */
 
 :root {
-  /* ~~ aguayo y ladrillo palette ~~ */
+  /* ~~ my palette: aguayo and brick ~~ */
   /* earth and city */
-  --salar: #F0E6D2;
+  --cream: #F0E6D2;
   --adobe: #DFC9A5;
-  --ladrillo: #9C5034;
-  --cerro-rico: #6E4034;
+  --brick: #9C5034;
+  --clay: #6E4034;
   --carbon: #241A16;
-  /* aguayo */
-  --cochinilla: #B1332E;
-  --fucsia: #B03A72;
-  --naranja: #D9692E;
-  --mostaza: #D8A034;
-  --verde: #3D6B45;
-  --turquesa: #296F6D;
-  --morado: #6A3477;
+  /* aguayo colors */
+  --red: #B1332E;
+  --magenta: #B03A72;
+  --orange: #D9692E;
+  --mustard: #D8A034;
+  --green: #3D6B45;
+  --teal: #296F6D;
+  --purple: #6A3477;
   /* landscape */
-  --titicaca: #284D8C;
-  --cielo: #7BA7D4;
-  --laguna: #C97A6A;
-  --illimani: #E9ECEF;
-  --noche: #1B2442;
-  --noche-raised: #27315A;
-  --farol: #E6A24C;
-  /* letrero neons, only on carbon! */
-  --rosa: #FF3FA4;
-  --lima: #C8F53A;
-  --amarillo: #FFF04F;
-  --neon-naranja: #FF8A2B;
+  --lake: #284D8C;
+  --sky: #7BA7D4;
+  --salmon: #C97A6A;
+  --snow: #E9ECEF;
+  --night: #1B2442;
+  --night-raised: #27315A;
+  --lamp: #E6A24C;
+  /* neons, only on carbon! like the minibus signs */
+  --neon-pink: #FF3FA4;
+  --neon-lime: #C8F53A;
+  --neon-yellow: #FFF04F;
+  --neon-orange: #FF8A2B;
 
   /* what each color is for */
-  --bg: var(--salar);           /* page */
+  --bg: var(--cream);           /* page */
   --panel: var(--adobe);        /* cards, panels */
   --text: var(--carbon);        /* text on the page */
-  --muted: var(--cerro-rico);   /* softer text on the page */
+  --muted: var(--clay);   /* softer text on the page */
   --ink: var(--carbon);         /* text on paper things */
-  --ink-soft: var(--cerro-rico);
+  --ink-soft: var(--clay);
   --paper: var(--adobe);        /* signs and tags */
-  --paper2: var(--salar);
-  --accent: var(--mostaza);     /* hovers, little tags */
-  --button: var(--cochinilla);
-  --screen: var(--noche);       /* inside of screens */
+  --paper2: var(--cream);
+  --accent: var(--mustard);     /* hovers, little tags */
+  --button: var(--red);
+  --screen: var(--night);       /* inside of screens */
 
   /* fonts */
   --display: 'Letrero Paceno', 'Instrument Sans', sans-serif;   /* titles and signs */
@@ -202,7 +202,7 @@ button {
   height: 38%;
   z-index: 1;
   background: var(--screen);
-  color: var(--lima);
+  color: var(--neon-lime);
   font-family: var(--body);
   font-style: italic;
   font-size: clamp(12px, 1.7vw, 22px);
@@ -225,7 +225,7 @@ button {
   font-style: italic;
   font-size: 26px;
   text-transform: uppercase;
-  color: var(--amarillo);
+  color: var(--neon-yellow);
   text-decoration: none;
   background: var(--carbon);
   padding: 10px 56px 6px 30px;
@@ -234,7 +234,7 @@ button {
 }
 
 .arrow-sign:hover {
-  color: var(--rosa);
+  color: var(--neon-pink);
 }
 
 .flash {
@@ -573,9 +573,9 @@ button {
 /* the links look like the buttons on the entrance */
 .tag-btns a {
   padding: 7px 14px;
-  background: var(--cochinilla);
-  color: var(--salar);
-  border: 2px solid var(--cochinilla);
+  background: var(--red);
+  color: var(--cream);
+  border: 2px solid var(--red);
   font-family: var(--body);
   text-transform: none;
   letter-spacing: 0;
@@ -591,7 +591,7 @@ button {
 .tag-btns a:hover {
   background: var(--carbon);
   border-color: var(--carbon);
-  color: var(--amarillo);
+  color: var(--neon-yellow);
 }
 
 .tag-btns button:hover {
@@ -791,7 +791,7 @@ button {
   height: 67.6%;
   z-index: 1;
   background: var(--screen);
-  color: var(--lima);
+  color: var(--neon-lime);
   font-family: var(--body);
   font-size: clamp(26px, 5vw, 44px);
   display: flex;
@@ -1129,7 +1129,7 @@ button {
 .walkman:hover .tag-label,
 .digi:hover .tag-label {
   background: var(--carbon);
-  color: var(--amarillo);
+  color: var(--neon-yellow);
 }
 
 /* ~~ easier to read titles ~~ */
@@ -1181,7 +1181,7 @@ button {
   position: relative;
   padding: 7px 14px 3px;
   background: var(--carbon);
-  color: var(--rosa);
+  color: var(--neon-pink);
   border: 0;
   font-family: var(--display);
   font-style: italic;
@@ -1193,9 +1193,9 @@ button {
   transition: transform 0.15s;
 }
 
-.letrero:nth-child(4n+2) { color: var(--lima); transform: rotate(1.2deg); }
-.letrero:nth-child(4n+3) { color: var(--amarillo); }
-.letrero:nth-child(4n+4) { color: var(--neon-naranja); transform: rotate(1deg); }
+.letrero:nth-child(4n+2) { color: var(--neon-lime); transform: rotate(1.2deg); }
+.letrero:nth-child(4n+3) { color: var(--neon-yellow); }
+.letrero:nth-child(4n+4) { color: var(--neon-orange); transform: rotate(1deg); }
 
 .letrero:hover {
   transform: rotate(0deg) scale(1.06);
@@ -1490,10 +1490,10 @@ button {
   transform: rotate(1deg);
 }
 
-.rosa { color: var(--rosa); }
-.lima { color: var(--lima); }
-.amarillo { color: var(--amarillo); }
-.neon-naranja { color: var(--neon-naranja); }
+.rosa { color: var(--neon-pink); }
+.lima { color: var(--neon-lime); }
+.amarillo { color: var(--neon-yellow); }
+.neon-naranja { color: var(--neon-orange); }
 
 /* small courier line above titles */
 .kicker {
@@ -1557,7 +1557,7 @@ button {
   display: inline-block;
   padding: 13px 22px;
   background: var(--button);
-  color: var(--salar);
+  color: var(--cream);
   border: 2px solid var(--button);
   font-family: var(--body);
   font-weight: 600;
@@ -1591,8 +1591,8 @@ button {
 .aguayo {
   height: 14px;
   background: linear-gradient(to bottom,
-    var(--cochinilla) 0px 2px, var(--mostaza) 2px 4px, var(--turquesa) 4px 6px,
-    var(--fucsia) 6px 8px, var(--naranja) 8px 10px, var(--verde) 10px 12px, var(--morado) 12px 14px);
+    var(--red) 0px 2px, var(--mustard) 2px 4px, var(--teal) 4px 6px,
+    var(--magenta) 6px 8px, var(--orange) 8px 10px, var(--green) 10px 12px, var(--purple) 12px 14px);
 }
 
 /* ~~ header ~~ */
@@ -1654,7 +1654,7 @@ button {
 
 .contact-tag:hover {
   background: var(--carbon);
-  color: var(--amarillo);
+  color: var(--neon-yellow);
 }
 
 .menu-btn {
@@ -1674,7 +1674,7 @@ button {
   inset: 0;
   z-index: 90;
   padding: 90px 26px 30px;
-  background: var(--noche);
+  background: var(--night);
   overflow-y: auto;
 }
 
@@ -1687,8 +1687,8 @@ button {
   position: absolute;
   top: 22px;
   right: 22px;
-  border-color: var(--salar);
-  color: var(--salar);
+  border-color: var(--cream);
+  color: var(--cream);
 }
 
 .phone-menu nav {
@@ -1739,7 +1739,7 @@ button {
 .brick,
 .towers,
 .brick-band {
-  background-color: var(--cerro-rico);
+  background-color: var(--clay);
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='32'><rect width='64' height='32' fill='%236E4034'/><rect x='1' y='1' width='30' height='14' fill='%239C5034'/><rect x='33' y='1' width='30' height='14' fill='%23A65A3B'/><rect x='-15' y='17' width='30' height='14' fill='%238E4A31'/><rect x='17' y='17' width='30' height='14' fill='%239C5034'/><rect x='49' y='17' width='30' height='14' fill='%23A65A3B'/></svg>");
 }
 
@@ -1775,8 +1775,8 @@ button {
 .band-note {
   margin: 24px 0 0;
   padding: 18px 22px;
-  background: var(--ladrillo);
-  color: var(--salar);
+  background: var(--brick);
+  color: var(--cream);
   font-size: 17px;
   line-height: 1.6;
   box-shadow: 6px 6px 0 rgba(36, 26, 22, 0.3);
@@ -1797,8 +1797,8 @@ button {
 /* ~~ footer ~~ */
 .site-footer {
   margin-top: 60px;
-  background: var(--noche);
-  color: var(--salar);
+  background: var(--night);
+  color: var(--cream);
 }
 
 .skyline {
@@ -1808,10 +1808,10 @@ button {
 }
 
 .mountain { fill: #4a5584; }
-.snow { fill: var(--illimani); }
-.hills { fill: var(--noche-raised); }
+.snow { fill: var(--snow); }
+.hills { fill: var(--night-raised); }
 .house { fill: #222c52; }
-.window { fill: var(--farol); }
+.window { fill: var(--lamp); }
 
 .footer-bottom {
   display: flex;
@@ -1849,13 +1849,13 @@ button {
 }
 
 .footer-links a {
-  color: var(--cielo);
+  color: var(--sky);
   font-weight: 600;
   text-decoration: none;
 }
 
 .footer-links a:hover {
-  color: var(--amarillo);
+  color: var(--neon-yellow);
 }
 
 /* the pile lives in the right column of the entrance now */
@@ -1866,11 +1866,11 @@ button {
 
 /* ~~ night mode ~~ */
 body.night {
-  --bg: var(--noche);
-  --panel: var(--noche-raised);
-  --text: var(--salar);
+  --bg: var(--night);
+  --panel: var(--night-raised);
+  --text: var(--cream);
   --muted: var(--adobe);
-  --button: var(--farol);
+  --button: var(--lamp);
 }
 
 body.night .btn {
@@ -1878,8 +1878,8 @@ body.night .btn {
 }
 
 body.night .btn:hover {
-  background: var(--salar);
-  border-color: var(--salar);
+  background: var(--cream);
+  border-color: var(--cream);
 }
 
 .mode-btn {
@@ -2047,7 +2047,7 @@ body.night .btn:hover {
   position: relative;
   padding: 10px 10px 34px;
   border: 0;
-  background: var(--salar);
+  background: var(--cream);
   box-shadow: 4px 6px 0 rgba(36, 26, 22, 0.3);
   cursor: pointer;
   transition: transform 0.2s;
@@ -2113,7 +2113,7 @@ body.night .btn:hover {
 
 /* a photo opened in the popup */
 .photo-print {
-  background: var(--salar);
+  background: var(--cream);
   padding: 14px 14px 40px;
   transform: rotate(-1.5deg);
   box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.4);
@@ -2132,8 +2132,8 @@ body.night .btn:hover {
   width: 220px;
   margin-top: 30px;
   padding: 22px 16px 16px;
-  background: var(--salar);
-  background-image: linear-gradient(to bottom, var(--naranja) 0 6px, transparent 6px 9px, var(--cochinilla) 9px 15px, transparent 15px);
+  background: var(--cream);
+  background-image: linear-gradient(to bottom, var(--orange) 0 6px, transparent 6px 9px, var(--red) 9px 15px, transparent 15px);
   box-shadow: 4px 6px 0 rgba(36, 26, 22, 0.3);
   color: var(--carbon);
   transform: rotate(-2deg);
@@ -2143,7 +2143,7 @@ body.night .btn:hover {
   font-family: var(--body);
   font-size: 12px;
   text-transform: uppercase;
-  color: var(--cerro-rico);
+  color: var(--clay);
 }
 
 .series-card h3 {

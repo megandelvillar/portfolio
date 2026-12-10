@@ -1245,3 +1245,31 @@ button {
 .digi:hover .tag-label {
   background: var(--mint);
 }
+
+/* ~~ easier to read titles ~~ */
+:root {
+  --display: 'Alfa Slab One', 'Playfair Display', Georgia, serif;
+}
+
+.sign h1,
+.price-tag h2,
+.flyer h1 {
+  font-weight: normal;
+  letter-spacing: 0.5px;
+}
+
+.big-sign h1 {
+  font-size: clamp(38px, 7vw, 88px);
+}
+
+.hanging h1 {
+  font-size: clamp(30px, 5vw, 60px);
+}
+
+.price-tag h2 {
+  font-size: 28px;
+}
+
+.flyer h1 {
+  font-size: clamp(32px, 5vw, 44px);
+}

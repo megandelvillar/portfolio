@@ -1615,20 +1615,6 @@ button {
   top: 0;
 }
 
-/* a real photo inside the polaroid */
-.polaroid-pic:has(img) {
-  height: 300px;
-  padding: 0;
-}
-
-.polaroid-pic img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 20%;
-  filter: sepia(0.15) contrast(1.05);   /* a little bit of old film */
-}
-
 /* ~~ the walkman on the front table ~~ */
 .walkman {
   position: relative;
@@ -1990,4 +1976,56 @@ button {
   width: auto;
   margin: 0 auto;
   box-shadow: 0 6px 14px rgba(36, 26, 22, 0.25);
+}
+
+/* ~~ about the shopkeeper ~~ */
+.about-wrap {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  align-items: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 50px auto 80px;
+  padding: 0 32px;
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  box-shadow: 0 10px 26px rgba(36, 26, 22, 0.3);
+}
+
+.about-text p {
+  margin: 0 0 16px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.about-text .about-hi {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.about-text .about-small {
+  font-size: 15px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .about-wrap {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 30px;
+    padding: 0 20px;
+  }
+
+  .about-photo {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .brick-band {
+    padding: 50px 20px;
+  }
 }

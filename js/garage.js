@@ -2,10 +2,6 @@
 
 // little notes for the objects that aren't rooms
 const notes = {
-  about: {
-    big: '<img src="img/me.jpg" alt="Megan del Villar">',
-    small: "Hi, I'm Megan! Bolivian, studying Interactive Media and Computer Science at NYU Abu Dhabi. I love photography, creative coding and making websites that feel like places you can walk around in."
-  },
   mixtape: {
     big: "SIDE A ♪",
     small: "songs i code to: frank ocean, mac miller, daniel caesar. on repeat. always."

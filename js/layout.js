@@ -43,13 +43,14 @@ document.getElementById('menuClose').addEventListener('click', function () {
 });
 
 // ~~ footer ~~
+// the email link opens gmail with my email already in "to" (mailto didn't open anything for most people)
 document.body.insertAdjacentHTML('beforeend', `
   <footer class="site-footer">
     <div class="aguayo"></div>
     <p class="sign-line"><span class="pink">Thanks</span> <span class="lime">for</span> <span class="yellow">passing by</span></p>
     <nav class="footer-links">
       <a href="https://github.com/megandelvillar" target="_blank">GitHub</a>
-      <a href="mailto:megandelvillar021@gmail.com">Email</a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=megandelvillar021@gmail.com" target="_blank">Email</a>
       <a href="contact.html">Contact</a>
     </nav>
   </footer>

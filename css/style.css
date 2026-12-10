@@ -440,10 +440,10 @@ button {
   outline-offset: 4px;
 }
 
-/* the driveway */
+/* the sidewalk in front of the wall */
 .ground {
-  height: 70px;
-  margin-top: -30px;
+  height: 26px;
+  margin-top: 0;
   background: linear-gradient(to bottom, rgba(35, 53, 84, 0) 0%, var(--ink-soft) 40%, var(--ink) 100%);
 }
 
@@ -1930,4 +1930,63 @@ button {
   .site-header {
     padding: 18px 20px;
   }
+}
+
+/* ~~ brick wall (a tiny svg of bricks that repeats) ~~ */
+.brick,
+.towers,
+.brick-band {
+  background-color: var(--cerro-rico);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='32'><rect width='64' height='32' fill='%236E4034'/><rect x='1' y='1' width='30' height='14' fill='%239C5034'/><rect x='33' y='1' width='30' height='14' fill='%23A65A3B'/><rect x='-15' y='17' width='30' height='14' fill='%238E4A31'/><rect x='17' y='17' width='30' height='14' fill='%239C5034'/><rect x='49' y='17' width='30' height='14' fill='%23A65A3B'/></svg>");
+}
+
+/* the towers stand against the wall */
+.towers {
+  margin-top: 40px;
+  padding: 60px 20px 0;
+}
+
+.ground {
+  background: var(--carbon);
+}
+
+/* entrance band */
+.brick-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 70px max(32px, calc((100vw - 1200px) / 2));
+}
+
+.band-text {
+  max-width: 600px;
+}
+
+.band-title {
+  align-items: flex-start;
+  font-size: clamp(38px, 5.5vw, 70px);
+}
+
+.band-note {
+  margin: 24px 0 0;
+  padding: 18px 22px;
+  background: var(--ladrillo);
+  color: var(--salar);
+  font-size: 17px;
+  line-height: 1.6;
+  box-shadow: 6px 6px 0 rgba(36, 26, 22, 0.3);
+}
+
+.band-letreros {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.band-letreros .letrero {
+  font-size: clamp(26px, 3.4vw, 40px);
+  text-decoration: none;
 }

@@ -7,6 +7,7 @@
 //             "website" shows a screenshot on the tv + a link
 //             "sketch"  runs the real p5 sketch inside the tv so people can play with it
 //             "photo"   a big print (photos go in room: "photo" and get taped on the cassette tape)
+//             "design"  a big print too (designs go in room: "design" and hang on a clothes rack)
 // commsLab: true if i made it for Communications Lab (they show up in new arrivals)
 // special:  true if it's one of my favorites (they show up in special finds)
 // text:     what it is, short. how: how i made it (optional)
@@ -164,6 +165,29 @@ const projects = [
   { title: "Pulled", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_1.jpg", text: "" },
   { title: "Eyes closed", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_2.jpg", text: "" },
   { title: "Dragged", room: "photo", kind: "photo", series: "lucid", special: true, img: "img/photos/portrait_3.jpg", text: "" },
+
+  // ~~ graphic design ~~
+  // one per line too. series = which clothes rack they hang on (the racks are below)
+  // the small version lives in img/design/small with the same name
+  { title: "Uyuni", room: "design", kind: "design", series: "clothes", favorite: true, img: "img/design/hoodie_uyuni.jpg", text: "My favorite one. Everything on it is drawn by hand in Procreate on my iPad." },
+  { title: "If not now, when?", room: "design", kind: "design", series: "clothes", img: "img/design/hoodie_heart_back.jpg", text: "Hoodie back with a hand drawn heart." },
+  { title: "Seniors' 25 receipt", room: "design", kind: "design", series: "clothes", img: "img/design/hoodie_disco_ball.jpg", text: "A disco ball and a receipt of everything senior year was going to be. APODO is where each person's nickname goes." },
+  { title: "Seniors 2024", room: "design", kind: "design", series: "clothes", img: "img/design/hoodie_seniors2024_back.jpg", text: "Hoodie back, with \"our time is now\" written over it." },
+  { title: "Seniors 25", room: "design", kind: "design", series: "clothes", img: "img/design/hoodie_seniors25_front.jpg", text: "A small bubble letter logo for the front." },
+  { title: "Little sun", room: "design", kind: "design", series: "clothes", img: "img/design/hoodie_sun_front.jpg", text: "A little sun on the chest." },
+  { title: "Twenty four", room: "design", kind: "design", series: "clothes", img: "img/design/hood_twenty_four.jpg", text: "Seniors twenty four, printed on the hood." },
+  { title: "Green tee, front", room: "design", kind: "design", series: "clothes", img: "img/design/tee_green_front.jpg", text: "A small print on the chest: LPZ 2024, seniors, if not now, when?" },
+  { title: "Green tee, back", room: "design", kind: "design", series: "clothes", img: "img/design/tee_green_back.jpg", text: "Melting smileys, and the nickname under them." },
+  { title: "Class of 2024 cap", room: "design", kind: "design", series: "clothes", img: "img/design/cap_class_of_2024.jpg", text: "With a smiley inside the zero." },
+
+  { title: "The Uyuni drawing", room: "design", kind: "design", series: "artwork", favorite: true, img: "img/design/uyuni_drawing.jpg", text: "The whole drawing for the Uyuni hoodie, all by hand in Procreate: a llama, the 4x4, a flamingo, a cactus and a few inside jokes." },
+  { title: "Heart sketch", room: "design", kind: "design", series: "artwork", img: "img/design/heart_sketch.jpg", text: "The sketch for the \"if not now, when?\" hoodie." },
+  { title: "Seniors poster", room: "design", kind: "design", series: "artwork", img: "img/design/seniors_poster.jpg", text: "Black and green, with a grid tunnel and a heartbeat." },
+  { title: "Our time is now", room: "design", kind: "design", series: "artwork", img: "img/design/our_time_is_now.jpg", text: "Black and white, with boxes full of wavy lines." },
+  { title: "Home is where the heart is", room: "design", kind: "design", series: "artwork", img: "img/design/our_time_green.jpg", text: "The green version, with the date: 14/12/24." },
+  { title: "Seniors 2024 sketch", room: "design", kind: "design", series: "artwork", img: "img/design/seniors2024_our_time.jpg", text: "Outlined letters with \"our time is now\" written over them in red." },
+  { title: "Seniors 25 lettering", room: "design", kind: "design", series: "artwork", img: "img/design/seniors25_lettering.jpg", text: "Scribbled lettering in three blues." },
+  { title: "Sinderatium", room: "design", kind: "design", series: "artwork", img: "img/design/sinderatium_logo.jpg", text: "A round logo with warped letters." },
 ];
 
 // each series is its own tape in the photo room, in this order
@@ -176,13 +200,20 @@ const photoSeries = {
   lucid:     { name: "lucid dreams",           blurb: "A triptych about what it feels like to have a lucid dream and control it, and a guy getting dragged through one." }
 };
 
+// each series is its own clothes rack in the design stall, in this order
+// (posters and the designs for brands will get their own racks later)
+const designSeries = {
+  clothes: { name: "senior merch · the clothes", blurb: "All the merch I designed for my senior class at my school in Bolivia. This is how I started designing clothes (well, more like the prints on them), and in the end we actually made a bunch of these." },
+  artwork: { name: "senior merch · the artwork", blurb: "The sketches and prints behind them. My favorite is the Uyuni one: I drew everything by hand in Procreate on my iPad." }
+};
+
 // the rooms of the garage (the stalls)
 // page: null means i'm still setting that one up
 const rooms = {
   websites: { name: "websites",        page: "websites.html", blurb: "Things I built for the browser." },
   photo:    { name: "photography",     page: "photo.html",    blurb: "My photos on a mixtape." },
   coding:   { name: "creative coding", page: "coding.html",   blurb: "Sketches you can actually play with, all made in p5.js." },
-  design:   { name: "graphic design",  page: null,            blurb: "" }
+  design:   { name: "graphic design",  page: "design.html",   blurb: "Prints, merch and other things I designed." }
 };
 
 // links to the p5 editor
@@ -215,8 +246,9 @@ function tvHtml(tv, inside, lines) {
     </div>`;
 }
 
-// the little info line: "type · year", or the series for photos
+// the little info line: "type · year", or the series for photos and designs
 function infoLine(p) {
   if (p.kind === 'photo') return photoSeries[p.series].name;
+  if (p.kind === 'design') return designSeries[p.series].name;
   return p.type + ' · ' + p.year;
 }

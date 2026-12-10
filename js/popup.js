@@ -47,8 +47,8 @@ function showPopupProject() {
     popupFrame.className = 'popup-frame big-tv';
     popupFrame.innerHTML = tvHtml(tv, `<iframe src="${sketchUrl(p)}" title="${p.title}" allow="autoplay; microphone; serial; fullscreen"></iframe>`, false);
     fitSketch(p, tv);
-  } else if (p.kind === 'photo') {
-    // photos are just a big print, no tv
+  } else if (p.kind === 'photo' || p.kind === 'design') {
+    // photos and designs are just a big print, no tv
     popupFrame.className = 'popup-frame';
     popupFrame.innerHTML = `<div class="photo-print"><img src="${p.img}" alt="${p.title}"></div>`;
   } else {

@@ -2135,3 +2135,23 @@ button {
     max-width: 300px;
   }
 }
+
+/* ~~ phones, round 2 ~~ */
+/* stuff i found testing the site on small phones */
+@media (max-width: 760px) {
+  /* the thanks sign was 1px wider than small phones so the whole page wiggled sideways */
+  .sign-line {
+    padding: 8px 14px 2px;
+    font-size: clamp(24px, 7.6vw, 34px);
+  }
+
+  /* the "pull a tab!" sticker was hanging off the left side of the screen */
+  .side-sticker {
+    left: 6px;
+  }
+
+  /* 11px was too small to read on a phone */
+  .comms-sticker {
+    font-size: 12px;
+  }
+}

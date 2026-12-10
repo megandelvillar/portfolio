@@ -692,15 +692,6 @@ button {
 }
 
 /* big first letter on the flyer */
-.flyer .lead::first-letter {
-  float: left;
-  font-family: var(--body);
-  font-weight: 900;
-  text-transform: uppercase;
-  font-size: 58px;
-  line-height: 0.8;
-  padding: 6px 8px 0 0;
-}
 
 /* ~~ the popup ~~ */
 .popup {

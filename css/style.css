@@ -2171,3 +2171,28 @@ button {
     inset: -12px -8px;
   }
 }
+
+/* phone turned sideways (or a really short window) */
+@media (max-height: 500px) {
+  /* the title was taller than the screen and you couldn't see the subtitle */
+  .hero {
+    min-height: 0;
+  }
+
+  .big-title {
+    font-size: clamp(40px, 15vh, 150px);
+  }
+
+  .subtitle {
+    margin-top: 16px;
+  }
+
+  .scroll-cue {
+    bottom: 12px;
+  }
+
+  /* the film camera didn't fit in the popup */
+  .film-frame {
+    width: min(440px, 78vw, 70vh);
+  }
+}

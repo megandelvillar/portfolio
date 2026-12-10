@@ -92,9 +92,9 @@ const projects = [
     year: "2026",
     img: "img/projects/nuevayol.jpg",
     sketch: "gUfJClIwp",
-    size: [500, 800],
+    size: [500, 830],   // the canvas is 800 tall + the play button under it
     text: "Data turned into a party. The Empire State Building is drawn with dots, and each color stands for how many Latin Americans live in a region of the US (South, West and Northeast, with official 2023 data). The dots pulse with Bad Bunny's NUEVAYoL, which he sang at the Super Bowl halftime show. It's my way of showing how present Latinos are in the US, and how much life we bring to it.",
-    how: "Pointillism plus the song's volume: louder moments make the dots grow and dim. You can pause and play anywhere in the song."
+    how: "Pointillism plus the song's volume: louder moments make the dots grow and dim. Click the drawing to play or pause the song."
   },
   {
     title: "Salteñada",

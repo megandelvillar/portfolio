@@ -6,6 +6,7 @@
 //             "video"   plays inside the old film camera
 //             "website" shows a screenshot on the tv + a link
 //             "sketch"  runs the real p5 sketch inside the tv so people can play with it
+//             "photo"   a big print (photos go in room: "photo" and get taped on the cassette tape)
 // commsLab: true if i made it for Communications Lab
 // text:     what it is, short. how: how i made it (optional)
 

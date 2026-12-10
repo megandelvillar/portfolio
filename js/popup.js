@@ -47,6 +47,10 @@ function showPopupProject() {
     popupFrame.className = 'popup-frame big-tv';
     popupFrame.innerHTML = tvHtml(tv, `<iframe src="${sketchUrl(p)}" title="${p.title}" allow="autoplay; microphone; serial; fullscreen"></iframe>`, false);
     fitSketch(p, tv);
+  } else if (p.kind === 'photo') {
+    // photos are just a big print, no tv
+    popupFrame.className = 'popup-frame';
+    popupFrame.innerHTML = `<div class="photo-print"><img src="${p.img}" alt="${p.title}"></div>`;
   } else {
     popupFrame.className = 'popup-frame big-tv';
     popupFrame.innerHTML = tvHtml(tv, `<img src="${p.img}" alt="${p.title}">`, true);
@@ -56,7 +60,7 @@ function showPopupProject() {
   // 2. the tag with the info
   let link = p.link;
   if (p.kind === 'sketch') link = sketchUrl(p);
-  let links = `<a href="${link}" target="_blank">open it ↗</a>`;
+  let links = link ? `<a href="${link}" target="_blank">open it ↗</a>` : '';   // photos don't have a link
   if (p.kind === 'sketch') links += `<a href="${codeUrl(p)}" target="_blank">see the code ↗</a>`;
 
   popupTag.innerHTML = `

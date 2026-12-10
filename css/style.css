@@ -2126,3 +2126,17 @@ body.night .btn:hover {
     height: 220px;
   }
 }
+
+/* a photo opened in the popup */
+.photo-print {
+  background: var(--salar);
+  padding: 14px 14px 40px;
+  transform: rotate(-1.5deg);
+  box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.4);
+}
+
+.photo-print img {
+  display: block;
+  max-width: min(760px, 86vw);
+  max-height: 64vh;
+}

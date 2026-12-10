@@ -20,7 +20,7 @@ up top there's a little del vill-arts sign in the corner (it takes you back to t
 * **new arrivals** (new.html) my newest projects, right now everything from comms lab
 * **special finds** (special.html) my favorites: the heist, spiraling kantuta and the guy getting dragged in lucid dreams
 * **about the shopkeeper** (about.html) me, and made in bolivia
-* **contact** (contact.html) a flyer with tear off tabs like the ones on light poles. when you pull one it falls, the link opens, and 2 seconds later there's a new one. the email ones open gmail with my email already in it
+* **contact** (contact.html) a flyer with tear off tabs like the ones on light poles. when you pull one it falls, the link opens, and 2 seconds later there's a new one. the email ones (and the email link in the footer) open a little window right away with my email, a button for your mail app, one to copy it and gmail just in case
 
 the tabs, the phone menu and the footer are made in `js/layout.js` so i don't have to copy them into every page.
 

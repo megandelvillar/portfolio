@@ -224,21 +224,20 @@ button {
   position: relative;
   z-index: 20;
   margin-top: 10px;
-  font-family: var(--meta);
-  font-weight: 600;
-  font-size: 20px;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 26px;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ink);
+  color: var(--amarillo);
   text-decoration: none;
-  background: var(--paper);
-  padding: 10px 56px 10px 26px;
+  background: var(--carbon);
+  padding: 10px 56px 6px 30px;
   clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%, 4% 50%);
   transform: rotate(2deg);
 }
 
 .arrow-sign:hover {
-  background: var(--accent);
+  color: var(--rosa);
 }
 
 .flash {
@@ -571,10 +570,28 @@ button {
   text-decoration: none;
 }
 
+/* the links look like the buttons on the entrance */
 .tag-btns a {
-  background: var(--accent);
-  padding: 4px 14px;
-  transform: rotate(-2deg);
+  padding: 7px 14px;
+  background: var(--cochinilla);
+  color: var(--salar);
+  border: 2px solid var(--cochinilla);
+  font-family: var(--body);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* the second one (see the code) is just the outline */
+.tag-btns a + a {
+  background: transparent;
+  color: var(--carbon);
+  border-color: var(--carbon);
+}
+
+.tag-btns a:hover {
+  background: var(--carbon);
+  border-color: var(--carbon);
+  color: var(--amarillo);
 }
 
 .tag-btns button:hover {

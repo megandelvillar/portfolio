@@ -23,7 +23,7 @@ document.querySelectorAll('[data-note]').forEach(function (btn) {
   });
 });
 
-document.querySelectorAll('.hotspot[data-room], .screen[data-room]').forEach(function (btn) {
+document.querySelectorAll('.hotspot[data-room], .screen[data-room], .walkman').forEach(function (btn) {
   btn.addEventListener('click', function () {
     goToRoom(btn.dataset.room);
   });

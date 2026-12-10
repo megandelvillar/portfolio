@@ -418,7 +418,7 @@ button {
   justify-content: center;
   align-items: flex-end;
   flex-wrap: wrap;
-  gap: 4vw;
+  gap: 3vw;
 }
 
 /* old film camera, the video plays behind the glass */
@@ -494,6 +494,8 @@ button {
   font-style: italic;
   font-size: 18px;
   margin-top: 18px;
+  padding: 0 20px;
+  text-align: center;
 }
 
 /* ~~ camera popup ~~ */
@@ -1119,8 +1121,14 @@ button {
   right: 8px;
 }
 
+.walkman .tag-label {
+  top: 0;
+  right: 30%;
+}
+
 .hotspot:hover .tag-label,
 .film-cam:hover .tag-label,
+.walkman:hover .tag-label,
 .digi:hover .tag-label {
   background: var(--carbon);
   color: var(--amarillo);
@@ -1982,4 +1990,25 @@ body.night .btn:hover {
   object-fit: cover;
   object-position: 50% 20%;
   filter: sepia(0.15) contrast(1.05);   /* a little bit of old film */
+}
+
+/* ~~ the walkman on the front table ~~ */
+.walkman {
+  position: relative;
+  width: min(290px, 72vw);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform: rotate(-5deg);
+  transition: transform 0.2s;
+}
+
+.walkman:hover {
+  transform: rotate(-1deg) scale(1.04);
+}
+
+.walkman img {
+  display: block;
+  width: 100%;
 }

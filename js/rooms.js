@@ -167,7 +167,49 @@ function renderRacks() {
   });
 }
 
+// the posters get pinned on cork boards, one board per series
+// same idea as the racks but seperate, because posters don't go on hangers lol
+function renderBoards() {
+  const boards = document.getElementById('boards');
+  if (!boards) return;   // only the design stall has boards
+
+  const posters = projects.filter(function (p) { return p.kind === 'poster'; });
+
+  Object.keys(posterSeries).forEach(function (key, n) {
+    const series = posterSeries[key];
+    const list = posters.filter(function (p) { return p.series === key; });
+    if (list.length === 0) return;
+
+    const board = document.createElement('div');
+    board.className = 'board';
+
+    // same tag as the racks, pinned at the start of the board
+    board.innerHTML = `
+      <div class="series-card">
+        <span class="series-side">board 0${n + 1}</span>
+        <h3>${series.name}</h3>
+        <p>${series.blurb}</p>
+      </div>`;
+
+    list.forEach(function (p, i) {
+      const item = document.createElement('button');
+      item.className = 'pinned';
+      item.innerHTML = `
+        <span class="pin"></span>
+        <img src="${p.img.replace('design/', 'design/small/')}" alt="${p.title}" loading="lazy">
+        <span class="photo-name">${p.title}</span>`;
+      item.addEventListener('click', function () {
+        openProject(list, i);
+      });
+      board.appendChild(item);
+    });
+
+    boards.appendChild(board);
+  });
+}
+
 renderSigns();
 renderRoom();
 renderPhotos();
 renderRacks();
+renderBoards();

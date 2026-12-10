@@ -16,7 +16,7 @@ up top there's a little del vill-arts sign in the corner (it takes you back to t
   * websites (websites.html) the heist plays in the old film camera, the rest are on tvs
   * photography (photo.html) the tape came out of the cassette so i put my photos on it. one tape per series: places in bolivia (the salar, the forest), plants from bolivia, a cholet, khofisuyo (a coffee shop where i worked), the nyuad music program and the lucid dreams triptych
   * creative coding (coding.html) my p5.js sketches, they run for real inside the tv so you can play with them
-  * graphic design is coming soon (for now it says "back in 5 min")
+  * graphic design (design.html) my designs hang on clothes racks, like at a real garage sale. right now its the merch i made for my senior class in bolivia: one rack for the clothes and one for the artwork (my favorite is the uyuni one, all drawn by hand in procreate)
 * **new arrivals** (new.html) my newest projects, right now everything from comms lab
 * **special finds** (special.html) my favorites: the heist, spiraling kantuta and the guy getting dragged in lucid dreams
 * **about the shopkeeper** (about.html) me, and made in bolivia
@@ -36,10 +36,11 @@ the heist, murder on record and nyuad experiences were for Communications Lab, s
 
 everything is in `js/projects.js`. copy a block and change it:
 
-* `room` is where it goes: `websites`, `photo`, `coding` (later `design`)
-* `kind` is how it opens: `video` (film camera), `website` (screenshot on the tv), `sketch` (the real p5 sketch on the tv) or `photo` (a big photo)
+* `room` is where it goes: `websites`, `photo`, `coding` or `design`
+* `kind` is how it opens: `video` (film camera), `website` (screenshot on the tv), `sketch` (the real p5 sketch on the tv), `photo` or `design` (a big image)
 * photos go in `room: "photo"` with a `series`, and they go on that series tape by themselves. the series are in `photoSeries` in `js/projects.js`
 * every photo needs a small version with the same name in `img/photos/small` (that one goes on the tape, the big one opens in the popup)
+* designs go in `room: "design"` with a `series` and hang on that clothes rack. the racks are in `designSeries`, and the small versions go in `img/design/small`
 * for sketches put the id from the p5 editor link in `sketch` and the canvas size in `size` (or `"full"` if it uses windowWidth)
 * `commsLab: true` if it was for comms lab (it shows up in new arrivals)
 * `special: true` if it's one of my favorites (it shows up in special finds)
@@ -59,7 +60,7 @@ the stalls are at the bottom of the same file. a stall with `page: null` shows t
 * `js/scroll.js` fade in when things show up, the parallax piles and the title on the entrance
 * `fonts/` my sign font
 * `tools/build_font.py` the script that makes the font
-* `img/objects/` the cameras, tvs, walkman, cassette, towers and piles. `img/projects/` the screenshots. `img/photos/` my photos
+* `img/objects/` the cameras, tvs, walkman, cassette, towers and piles. `img/projects/` the screenshots. `img/photos/` my photos. `img/design/` my designs
 
 the tvs are real pngs with a see through screen, so the project goes behind them. the three of them take turns on the shelves and the popup uses the same one. their screen positions are in `tvs` at the bottom of `js/projects.js`
 
@@ -68,7 +69,7 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 ## stuff to fix
 
 * [ ] the posters for the entrance ("we are open" and "the next project could be yours")
-* [ ] graphic design stall
+* [ ] racks for my posters and the designs i made for brands
 * [ ] more photos!!
 * [ ] my font only has 3 to 6 versions of each letter, i want to draw more
 * [ ] the contact flyer still looks like the old newspaper version

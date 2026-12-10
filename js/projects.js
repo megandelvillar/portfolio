@@ -131,6 +131,10 @@ const projects = [
   { title: "Salt and mountain", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_mountain.jpg", text: "The dry part of the salar. Just white salt, one mountain and a huge sky." },
   { title: "The stop", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_stop.jpg", text: "A stop in the middle of the salt, with the 4x4s and a little stand." },
   { title: "Rusted window", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/old_train.jpg", text: "Looking out from an old rusted train in the altiplano." },
+  { title: "Bus ride", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/bus_ride.jpg", text: "Laughing on the bus, with the green going by outside." },
+  { title: "Crossing", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/bridge_crossing.jpg", text: "A hanging bridge in the middle of the forest." },
+  { title: "Nobody on it", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/bridge_empty.jpg", text: "The bridge again, empty this time." },
+  { title: "Two dogs", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/dogs.jpg", text: "Two dogs standing by the water." },
 
   { title: "White daisy", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_daisy.jpg", text: "Every little dot in the middle is its own tiny flower." },
   { title: "Yellow wildflowers", room: "photo", kind: "photo", series: "plants", img: "img/photos/plant_yellow.jpg", text: "Little yellow flowers hiding in the green." },
@@ -164,7 +168,7 @@ const projects = [
 
 // each series is its own tape in the photo room, in this order
 const photoSeries = {
-  bolivia:   { name: "landscapes · bolivia",   blurb: "Places in Bolivia, mostly the Salar de Uyuni." },
+  bolivia:   { name: "places · bolivia",       blurb: "Places in Bolivia, from the Salar de Uyuni to the forest." },
   plants:    { name: "plants · bolivia",       blurb: "Plants were one of my passions back in Bolivia: the biodiversity is huge, and I was taking Environmental Systems in the IB. I took these as stock photos for pages about the plants of Bolivia." },
   cholet:    { name: "cholet · bolivia",       blurb: "Inside a cholet, the colorful buildings in Bolivia. This one has a wrestling ring in the middle." },
   khofisuyo: { name: "khofisuyo · coffee shop", blurb: "Product photos for Khofisuyo, a coffee shop in Bolivia where I worked." },

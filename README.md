@@ -8,7 +8,7 @@ still a work in progress so some stuff is broken lol (see the list at the bottom
 
 ## how it's organized
 
-the tabs on top are the only thing up there: browse the stalls, new arrivals, special finds, about the shopkeper and contact. on phones they open in a full screen menu.
+the tabs on top are the only thing up there: browse the stalls, new arrivals, special finds, about the shopkeeper and contact. on phones they open in a full screen menu.
 
 * **entrance** (index.html) the title stays stuck while the page slides over it, and then you scroll down to the three main stalls: websites, photography and creative code
 * **browse the stalls** (garage.html) the garage. three towers of old stuff where almost everything has a tag and opens something. the signs at the top (like the ones on the minibus windshields in bolivia) take you to each stall. in front there's the old film camera with the heist, a box with my comms lab projects, a walkman with my photography tape and a digicam that shuffles through everything

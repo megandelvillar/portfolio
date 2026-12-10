@@ -1988,3 +1988,28 @@ body.night .btn:hover {
   background: var(--text);
   color: var(--bg);
 }
+
+/* ~~ entrance and header on phones ~~ */
+@media (max-width: 860px) {
+  /* text on top, the pile under it */
+  .intro-wrap {
+    grid-template-columns: 1fr;
+    padding: 20px 20px 50px;
+  }
+
+  /* the old camera was hanging out of the screen */
+  .intro-wrap .old-cam {
+    right: 0;
+  }
+
+  .logo {
+    font-size: 19px;
+    white-space: nowrap;
+  }
+
+  .mode-btn {
+    padding: 5px 8px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+}

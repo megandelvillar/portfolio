@@ -187,7 +187,29 @@ const projects = [
   { title: "Home is where the heart is", room: "design", kind: "design", series: "artwork", img: "img/design/our_time_green.jpg", text: "The green version, with the date: 14/12/24." },
   { title: "Seniors 2024 sketch", room: "design", kind: "design", series: "artwork", img: "img/design/seniors2024_our_time.jpg", text: "Outlined letters with \"our time is now\" written over them in red." },
   { title: "Seniors 25 lettering", room: "design", kind: "design", series: "artwork", img: "img/design/seniors25_lettering.jpg", text: "Scribbled lettering in three blues." },
-  { title: "Sinderatium", room: "design", kind: "design", series: "artwork", img: "img/design/sinderatium_logo.jpg", text: "A round logo with warped letters." },
+  { title: "Sinderatium", room: "design", kind: "design", series: "artwork", img: "img/design/sinderatium_logo.jpg", text: "The round logo from the Caporales 2024 poster (it's on the poster boards too)." },
+
+  // ~~ posters ~~
+  // these don't hang, they get pinned on cork boards (that's why kind is "poster")
+  // series = which board, the boards are in posterSeries below
+  // the small version lives in img/design/small too
+  { title: "Record your next EP", room: "design", kind: "poster", series: "music", img: "img/design/poster_gazelien_ep.jpg", text: "A call for NYUAD musicians and bands to record an EP with Gazelien Records. Lots of halftone dots, like an old newspaper print." },
+  { title: "Music, education & society", room: "design", kind: "poster", series: "music", img: "img/design/poster_music_education.jpg", text: "For a special topics music course in spring 2026." },
+  { title: "Woodwind evening", room: "design", kind: "poster", series: "music", img: "img/design/poster_woodwind_evening.jpg", text: "The first recital of fall 2025, all flutes." },
+  { title: "Voice evening (birds)", room: "design", kind: "poster", series: "music", img: "img/design/poster_voice_evening_birds.jpg", text: "For the voice recital, with two little birds singing. I made two versions of this one." },
+  { title: "Voice evening (mic)", room: "design", kind: "poster", series: "music", img: "img/design/poster_voice_evening_mic.jpg", text: "The other version, with a mic instead of the birds." },
+
+  { title: "Caporales 2024", room: "design", kind: "poster", series: "senior", img: "img/design/poster_caporales.jpg", text: "For Caporales 2024 at my school, with the Sinderatium logo on top." },
+  { title: "Buy your Valentine", room: "design", kind: "poster", series: "senior", img: "img/design/poster_buy_your_valentine.jpg", text: "The Valentine's menu: a card with a chocolate, roses and even a serenade. The crochet rose sold out." },
+  { title: "Valentine's chocolates", room: "design", kind: "poster", series: "senior", img: "img/design/poster_valentines_chocolate.jpg", text: "Heart chocolates, three per card. The little line at the bottom says they give you better chances with your crush ;)" },
+  { title: "Valentine's cards", room: "design", kind: "poster", series: "senior", img: "img/design/valentine_cards.jpg", text: "The cards I designed for Valentine's: a match, a queen of hearts, a multiple choice and the heart lettering." },
+  { title: "Happy Easter", room: "design", kind: "poster", series: "senior", img: "img/design/poster_happy_easter.jpg", text: "The Easter menu, with the egg and bunny cards I designed." },
+  { title: "Easter bunny", room: "design", kind: "poster", series: "senior", img: "img/design/poster_easter_bunny.jpg", text: "Another version of the Easter menu, with a bunny peeking up from the bottom." },
+
+  { title: "CAT watches", room: "design", kind: "poster", series: "brands", img: "img/design/banner_cat_watches.jpg", text: "A banner for CAT watches at Duty Free Concept." },
+  { title: "Vitamins", room: "design", kind: "poster", series: "brands", img: "img/design/poster_vitamins.jpg", text: "A poster to promote a vitamin pack: zinc, omega 3, vitamin C, D3 and black elderberry." },
+  { title: "Emerge", room: "design", kind: "poster", series: "brands", img: "img/design/poster_emerge.jpg", link: "https://www.instagram.com/emergetechclub/", text: "Emerge was an international tech club I was part of, and I was its graphic designer. This one was to get people to sign up." },
+  { title: "The Weeknd", room: "design", kind: "poster", series: "brands", img: "img/design/poster_the_weeknd.jpg", text: "Just practice: a poster for The Weeknd's After Hours til Dawn tour." },
 ];
 
 // each series is its own tape in the photo room, in this order
@@ -201,10 +223,17 @@ const photoSeries = {
 };
 
 // each series is its own clothes rack in the design stall, in this order
-// (posters and the designs for brands will get their own racks later)
+// (posters don't go here, they have their own boards in posterSeries)
 const designSeries = {
   clothes: { name: "senior merch · the clothes", blurb: "All the merch I designed for my senior class at my school in Bolivia. This is how I started designing clothes (well, more like the prints on them), and in the end we actually made a bunch of these." },
   artwork: { name: "senior merch · the artwork", blurb: "The sketches and prints behind them. My favorite is the Uyuni one: I drew everything by hand in Procreate on my iPad." }
+};
+
+// each series is its own cork board in the back of the design stall, in this order
+const posterSeries = {
+  music:  { name: "music program · nyuad",      blurb: "Posters I made for the NYUAD music program: recitals, a course and a call for bands." },
+  senior: { name: "senior year · events",       blurb: "Posters for the stuff my senior class sold and the events we did, plus the cards I designed for Valentine's and Easter." },
+  brands: { name: "brands, clubs and practice", blurb: "Ads for brands, posters for Emerge (the tech club where I was the graphic designer) and one just for practice." }
 };
 
 // the rooms of the garage (the stalls)
@@ -250,5 +279,6 @@ function tvHtml(tv, inside, lines) {
 function infoLine(p) {
   if (p.kind === 'photo') return photoSeries[p.series].name;
   if (p.kind === 'design') return designSeries[p.series].name;
+  if (p.kind === 'poster') return posterSeries[p.series].name;
   return p.type + ' · ' + p.year;
 }

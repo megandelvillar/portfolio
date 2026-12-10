@@ -2112,9 +2112,6 @@ body.night .btn:hover {
     height: 160px;
   }
 
-  .series-card {
-    width: 170px;
-  }
 }
 
 /* a photo opened in the popup */
@@ -2170,4 +2167,25 @@ body.night .btn:hover {
 /* a little space between the tapes */
 .tape-strip + .tape-strip {
   margin-top: 6px;
+}
+
+/* on phones the label is smaller so you see the first photo next to it */
+@media (max-width: 760px) {
+  .series-card {
+    width: 150px;
+    margin-top: 22px;
+    padding: 20px 12px 12px;
+  }
+
+  .series-card h3 {
+    font-size: 19px;
+  }
+
+  .series-card p {
+    font-size: 13px;
+  }
+
+  .tape-strip {
+    padding-bottom: 30px;
+  }
 }

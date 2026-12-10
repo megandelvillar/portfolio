@@ -52,6 +52,71 @@ const projects = [
     text: "An interactive comic about campus life. Pick a place on the map and see what happened there.",
     who: "class project"
   },
+
+  // ~~ p5.js sketches ~~
+  // sketch: the id at the end of the p5 editor link
+  // size:   the canvas size from createCanvas(), or "full" if it uses windowWidth / windowHeight
+  {
+    title: "Megan Self Portrait",
+    room: "coding",
+    kind: "sketch",
+    type: "self portrait · animation",
+    year: "2026",
+    img: "img/projects/portrait.jpg",
+    sketch: "XJVWVqCJQ",
+    size: [600, 700],
+    text: "My very first time coding, and my first time animating anything. I drew myself in my favorite color, green, and gave it my little tic: I stick my tongue out when I don't know what to say. Click me and you'll see.",
+    how: "Made only with ellipses, arcs and strokes, in HSB color mode because that's how I was used to working in graphic design."
+  },
+  {
+    title: "Spiraling Kantuta",
+    room: "coding",
+    kind: "sketch",
+    type: "generative art",
+    year: "2026",
+    img: "img/projects/kantuta.jpg",
+    sketch: "2sSqb_EEga",
+    size: [600, 600],
+    text: "A spiral in the colors of the kantuta, the Bolivian national flower. It grows up to 3,800 meters high in the Andes and carries the red, yellow and green of our flag, so for me it's about resilience and home. I wanted it to feel organic and a little random, but never chaotic, like something alive.",
+    how: "I taught myself translate() and rotate() to build it. Run it and click it."
+  },
+  {
+    title: "YOaMoNUEvAYoL",
+    room: "coding",
+    kind: "sketch",
+    type: "data visualization · sound",
+    year: "2026",
+    img: "img/projects/nuevayol.jpg",
+    sketch: "gUfJClIwp",
+    size: [500, 800],
+    text: "Data turned into a party. The Empire State Building is drawn with dots, and each color stands for how many Latin Americans live in a region of the US (South, West and Northeast, with official 2023 data). The dots pulse with Bad Bunny's NUEVAYoL, which he sang at the Super Bowl halftime show. It's my way of showing how present Latinos are in the US, and how much life we bring to it.",
+    how: "Pointillism plus the song's volume: louder moments make the dots grow and dim. You can pause and play anywhere in the song."
+  },
+  {
+    title: "Salteñada",
+    room: "coding",
+    kind: "sketch",
+    type: "game",
+    year: "2026",
+    img: "img/projects/saltena.jpg",
+    sketch: "DoNzovs1b",
+    size: "full",
+    text: "A cooking game where you learn to make salteñas, the most iconic Bolivian dish (in my opinion). It's inspired by Papa's Pizzeria, which I played as a kid: orders come in at random and you have to fill four salteñas following each recipe. My little brother was my first tester, and thanks to him the tutorial got a lot better.",
+    how: "Everything is drawn with p5 shapes and organized in classes, over an aguayo background in pointillism."
+  },
+  {
+    title: "Music Producer",
+    room: "coding",
+    kind: "sketch",
+    type: "instrument · Arduino + p5.js",
+    year: "2026",
+    img: "img/projects/music_producer.jpg",
+    sketch: "YOHXYEeWk",
+    size: "full",
+    code: "https://github.com/megandelvillar/Music-Producer-Project",
+    text: "Build your sound, shape your art. A homemade controller with four buttons, a knob and two LEDs talks to p5.js, so you can play piano, drums and bass, record loops and your own voice, and watch the waves react to every note.",
+    how: "You need the Arduino controller to really play it, but you can look around the menus here."
+  },
 ];
 
 // the rooms of the garage

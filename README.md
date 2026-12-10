@@ -21,7 +21,7 @@ every page has the same header (with a menu that opens full screen on phones) an
 
 ## projects
 
-* creative coding: Megan Self Portrait, Spiraling Kantuta, YOaMoNUEvAYoL, Salteñada, Music Producer (Arduino + p5.js)
+* creative coding: Megan Self Portrait, Spiraling Kantuta, YOaMoNUEvAYoL, Salteñada, Music Producer (i also connected it to an arduino kit so it works like a mini dj booth)
 * websites: [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html)
 * videos: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/)
 
@@ -63,7 +63,6 @@ just open `index.html` or use live server in vs code. no frameworks, no npm, not
 * [ ] if you go back from the garage the entrance sometimes stays white from the flash
 * [ ] the tv and computer screens on the tower are a little off on some screen sizes
 * [ ] the film camera in the garage only plays the first video
-* [ ] music producer needs the arduino to really play, maybe add keyboard controls
 * [ ] yoamonuevayol sometimes gets stuck on "Loading..." inside the p5 page
 * [ ] add a real pic of me in the about polaroid
 * [ ] add linkedin and insta to the contact flyer

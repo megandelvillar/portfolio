@@ -108,21 +108,21 @@ const projects = [
     title: "Music Producer",
     room: "coding",
     kind: "sketch",
-    type: "instrument · Arduino + p5.js",
+    type: "instrument · p5.js",
     year: "2026",
     img: "img/projects/music_producer.jpg",
     sketch: "YOHXYEeWk",
     size: "full",
     code: "https://github.com/megandelvillar/Music-Producer-Project",
-    text: "Build your sound, shape your art. A homemade controller with four buttons, a knob and two LEDs talks to p5.js, so you can play piano, drums and bass, record loops and your own voice, and watch the waves react to every note.",
-    how: "You need the Arduino controller to really play it, but you can look around the menus here."
+    text: "Build your sound, shape your art. You can play piano, drums and bass, record loops and your own voice, and watch the waves react to every note. I also connected it to an Arduino kit with four buttons, a knob and two LEDs, so it turns into a mini DJ booth.",
+    how: "The DJ booth only lives on my desk for now, but you can play around with the menus here."
   },
 ];
 
 // the rooms of the garage
 // page: null means i'm still setting that room up
 const rooms = {
-  coding:   { name: "creative coding", page: "coding.html",   blurb: "Sketches you can actually play with. Made in p5.js, and one of them with an Arduino." },
+  coding:   { name: "creative coding", page: "coding.html",   blurb: "Sketches you can actually play with, all made in p5.js." },
   websites: { name: "websites",        page: "websites.html", blurb: "Things I built for the browser." },
   videos:   { name: "videos",          page: "videos.html",   blurb: "Stories told with a camera, watched through an old one." },
   design:   { name: "graphic design",  page: null,            blurb: "" },

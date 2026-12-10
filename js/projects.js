@@ -138,3 +138,23 @@ function codeUrl(p) {
   // some projects have their code somewhere else (like github)
   return p.code || "https://editor.p5js.org/megandelvillar/sketches/" + p.sketch;
 }
+
+// ~~ the tvs ~~
+// three real tvs. the screen in the png is see through, so the project goes
+// behind it. "screen" is where the hole is, in % of the png (left, top, width, height)
+const tvs = [
+  { name: 'wood', ratio: 900 / 772,  screen: [11.03, 26.44, 57.76, 51.31] },
+  { name: 'red',  ratio: 900 / 870,  screen: [12.69, 32.71, 56.09, 46.77] },
+  { name: 'vhs',  ratio: 900 / 1095, screen: [14.37, 8.56, 71.04, 44.26] }
+];
+
+// makes the html for a tv. lines = true uses the version with scanlines
+function tvHtml(tv, inside, lines) {
+  const s = tv.screen;
+  const file = 'img/objects/tv_' + tv.name + (lines ? '_lines' : '') + '.webp';
+  return `
+    <div class="real-tv">
+      <div class="tv-screen" style="left:${s[0]}%; top:${s[1]}%; width:${s[2]}%; height:${s[3]}%;">${inside}</div>
+      <img class="tv-frame" src="${file}" alt="">
+    </div>`;
+}

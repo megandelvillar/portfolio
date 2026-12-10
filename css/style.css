@@ -2025,3 +2025,42 @@ body.night .btn:hover {
     white-space: nowrap;
   }
 }
+
+/* ~~ the real tvs ~~ */
+/* the png goes on top and the project sits behind its see through screen */
+.real-tv {
+  position: relative;
+}
+
+.real-tv .tv-frame {
+  display: block;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;   /* so you can still click the sketch behind it */
+}
+
+.real-tv .tv-screen {
+  position: absolute;
+  z-index: 1;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--carbon);
+}
+
+/* the png already has scanlines */
+.real-tv .tv-screen::after {
+  display: none;
+}
+
+/* on the shelf all tvs are the same height so the tags line up */
+.find .real-tv {
+  height: 250px;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.find .real-tv .tv-frame {
+  width: auto;
+  height: 100%;
+}

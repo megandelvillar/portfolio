@@ -13,7 +13,8 @@ function renderRoom() {
     const item = document.createElement('button');
     item.className = 'find';
 
-    // videos sit inside the old film camera, everything else inside a little tv
+    // videos sit inside the old film camera, everything else inside a tv
+    // (the three tvs take turns so the shelf doesn't look all the same)
     if (p.kind === 'video') {
       item.innerHTML = `
         <div class="film-thumb">
@@ -21,7 +22,7 @@ function renderRoom() {
           <img class="frame" src="img/objects/film_camera_front.webp" alt="">
         </div>`;
     } else {
-      item.innerHTML = `<div class="tv-box"><div class="tv-screen"><img src="${p.img}" alt=""></div></div>`;
+      item.innerHTML = tvHtml(tvs[i % tvs.length], `<img src="${p.img}" alt="">`, true);
     }
 
     // the paper tag under it

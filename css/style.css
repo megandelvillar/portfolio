@@ -411,6 +411,7 @@ button {
   padding-bottom: 60px;
   position: relative;
   z-index: 3;
+  overflow-x: clip;   /* the tilted walkman was poking out on tablets */
 }
 
 .cams {

@@ -10,15 +10,17 @@ document.querySelectorAll('.tab').forEach(function (tab) {
       return;
     }
 
-    // links with target="_blank" (gmail, github) open by themselves right away.
-    // the other ones (the garage) wait for the tab to fall before going
+    // links with target="_blank" (github) open by themselves right away,
+    // the email ones open the email window (layout.js does that part),
+    // and the garage one waits for the tab to fall before going
     const newWindow = tab.getAttribute('target') === '_blank';
+    const isEmail = tab.classList.contains('email-link');
     if (!newWindow) e.preventDefault();
 
     tab.classList.remove('back');
     tab.classList.add('torn');
 
-    if (newWindow) {
+    if (newWindow || isEmail) {
       setTimeout(function () {
         tab.classList.remove('torn');
         tab.classList.add('back');   // the new tab slides in

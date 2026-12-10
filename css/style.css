@@ -1,6 +1,6 @@
 /* megan's garage sale */
-/* fonts: Letrero Paceño (titles, i made it from my specimen), Barlow (text),
-   Courier Prime (little tags), VT323 (only for the camera screens) */
+/* fonts: Letrero Paceno (titles and signs, my own font made from my specimen)
+   and Instrument Sans for everything else */
 
 :root {
   /* ~~ aguayo y ladrillo palette ~~ */
@@ -46,11 +46,8 @@
   --screen: var(--noche);       /* inside of screens */
 
   /* fonts */
-  --display: 'Letrero Paceno', 'Barlow', sans-serif;   /* titles, letreros */
-  --headline: 'Barlow', sans-serif;                     /* subtitles */
-  --body: 'Barlow', sans-serif;                         /* normal text */
-  --meta: 'Courier Prime', 'Courier New', monospace;    /* little labels and tags */
-  --lcd: 'VT323', monospace;                            /* camera screens */
+  --display: 'Letrero Paceno', 'Instrument Sans', sans-serif;   /* titles and signs */
+  --body: 'Instrument Sans', sans-serif;                         /* everything else */
 }
 
 /* letrero paceño: the minibus font, built from my specimen (see tools/build_font.py)
@@ -113,7 +110,7 @@ button {
   border-radius: 50%;
   background: var(--accent);
   color: var(--ink);
-  font-family: var(--headline);
+  font-family: var(--body);
   font-weight: 900;
   font-style: italic;
   font-size: 15px;
@@ -129,7 +126,7 @@ button {
 
 .hint {
   color: var(--muted);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-style: italic;
   font-size: 18px;
 }
@@ -154,7 +151,7 @@ button {
 }
 
 .catchy {
-  font-family: var(--headline);
+  font-family: var(--body);
   font-style: italic;
   font-size: clamp(19px, 2.4vw, 26px);
   color: var(--text);
@@ -206,7 +203,7 @@ button {
   z-index: 1;
   background: var(--screen);
   color: var(--lima);
-  font-family: var(--headline);
+  font-family: var(--body);
   font-style: italic;
   font-size: clamp(12px, 1.7vw, 22px);
   display: flex;
@@ -491,7 +488,7 @@ button {
 
 .table-note {
   color: var(--muted);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-style: italic;
   font-size: 18px;
   margin-top: 18px;
@@ -540,7 +537,7 @@ button {
 
 .tag-type {
   color: var(--ink-soft);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -561,7 +558,7 @@ button {
 
 .tag-btns button,
 .tag-btns a {
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 15px;
   text-transform: uppercase;
@@ -612,7 +609,7 @@ button {
   border-radius: 50%;
   background: var(--accent);
   color: var(--ink);
-  font-family: var(--headline);
+  font-family: var(--body);
   font-weight: 700;
   font-size: 20px;
   cursor: pointer;
@@ -638,7 +635,7 @@ button {
   justify-content: center;
   text-align: center;
   padding: 20px;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-style: italic;
   font-size: 22px;
 }
@@ -702,7 +699,7 @@ button {
 }
 
 .flyer-top {
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 18px;
   text-transform: uppercase;
@@ -720,7 +717,7 @@ button {
 }
 
 .flyer-sub {
-  font-family: var(--headline);
+  font-family: var(--body);
   font-style: italic;
   font-size: 19px;
 }
@@ -750,7 +747,7 @@ button {
   border-left: 1px dashed var(--muted);
   color: var(--ink);
   text-decoration: none;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 15px;
   text-transform: uppercase;
@@ -795,7 +792,7 @@ button {
   z-index: 1;
   background: var(--screen);
   color: var(--lima);
-  font-family: var(--lcd);
+  font-family: var(--body);
   font-size: clamp(26px, 5vw, 44px);
   display: flex;
   align-items: center;
@@ -838,7 +835,7 @@ button {
   padding: 6px 4px;
   border-top: 3px double var(--muted);
   border-bottom: 1px solid var(--muted);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 13px;
   text-transform: uppercase;
@@ -884,7 +881,7 @@ button {
 /* big first letter on the flyer */
 .flyer .lead::first-letter {
   float: left;
-  font-family: var(--headline);
+  font-family: var(--body);
   font-weight: 900;
   text-transform: uppercase;
   font-size: 58px;
@@ -967,7 +964,7 @@ button {
   padding: 2px 8px;
   background: var(--accent);
   color: var(--ink);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 11px;
   text-transform: uppercase;
@@ -987,7 +984,7 @@ button {
   max-width: 640px;
   margin: 30px auto 6px;
   padding: 0 20px;
-  font-family: var(--headline);
+  font-family: var(--body);
   font-size: clamp(18px, 2.2vw, 22px);
   color: var(--text);
 }
@@ -1060,7 +1057,7 @@ button {
 .find-tag small {
   display: block;
   margin-top: 4px;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 12px;
   text-transform: uppercase;
@@ -1094,7 +1091,7 @@ button {
   padding: 3px 9px 3px 15px;
   background: var(--accent);
   color: var(--carbon);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 12px;
   text-transform: uppercase;
@@ -1162,7 +1159,7 @@ button {
 /* neon letters on carbon, every one a different color */
 .where-to {
   margin: 26px 0 10px;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 700;
   font-size: 13px;
   text-transform: uppercase;
@@ -1222,7 +1219,7 @@ button {
   padding: 1px 6px;
   background: var(--accent);
   color: var(--carbon);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-style: normal;
   font-weight: 700;
   font-size: 11px;
@@ -1283,7 +1280,7 @@ button {
 .box-small {
   display: block;
   margin-top: 4px;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 11px;
   text-transform: uppercase;
@@ -1312,7 +1309,7 @@ button {
 
 .box-item small {
   display: block;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-size: 12px;
   color: var(--ink-soft);
 }
@@ -1338,7 +1335,7 @@ button {
   background: var(--accent);
   color: var(--ink);
   border: 1px solid rgba(36, 26, 22, 0.45);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 600;
   font-size: 13px;
   text-transform: uppercase;
@@ -1501,7 +1498,7 @@ button {
 /* small courier line above titles */
 .kicker {
   margin: 0 0 14px;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 700;
   font-size: 13px;
   text-transform: uppercase;
@@ -1647,7 +1644,7 @@ button {
   padding: 6px 12px;
   background: var(--accent);
   color: var(--carbon);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 700;
   font-size: 13px;
   text-transform: uppercase;
@@ -1891,7 +1888,7 @@ body.night .btn:hover {
   border: 2px solid var(--text);
   background: transparent;
   color: var(--text);
-  font-family: var(--meta);
+  font-family: var(--body);
   font-weight: 700;
   font-size: 13px;
   cursor: pointer;
@@ -2091,7 +2088,7 @@ body.night .btn:hover {
   position: absolute;
   left: 12px;
   bottom: 8px;
-  font-family: var(--meta);
+  font-family: var(--body);
   font-size: 13px;
   color: var(--carbon);
 }
@@ -2143,7 +2140,7 @@ body.night .btn:hover {
 }
 
 .series-side {
-  font-family: var(--meta);
+  font-family: var(--body);
   font-size: 12px;
   text-transform: uppercase;
   color: var(--cerro-rico);

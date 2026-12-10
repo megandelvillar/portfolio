@@ -1820,3 +1820,94 @@ button {
     padding: 50px 20px;
   }
 }
+
+/* ~~ email window ~~ */
+.email-card {
+  position: fixed;
+  inset: 0;
+  z-index: 250;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(36, 26, 22, 0.6);
+}
+
+.email-card[hidden] {
+  display: none;
+}
+
+/* a piece of paper, like the flyer */
+.email-box {
+  position: relative;
+  width: min(460px, 100%);
+  padding: 34px 28px 28px;
+  background: var(--cream);
+  text-align: center;
+  box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.35);
+  transform: rotate(-1deg);
+  animation: email-in 0.25s ease-out;
+}
+
+@keyframes email-in {
+  from { transform: rotate(-1deg) translateY(16px); opacity: 0; }
+}
+
+.email-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--mustard);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.email-title {
+  font-size: 34px;
+}
+
+.email-address {
+  margin: 22px 0 20px;
+  font-size: 20px;
+  font-weight: 600;
+  word-break: break-all;
+  user-select: all;   /* one click selects the whole email */
+}
+
+.email-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.email-btns a,
+.email-btns button {
+  padding: 9px 14px;
+  border: 2px solid var(--carbon);
+  background: transparent;
+  color: var(--carbon);
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* the first one is the main one */
+.email-btns a:first-child {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--cream);
+}
+
+.email-btns a:hover,
+.email-btns button:hover {
+  background: var(--carbon);
+  border-color: var(--carbon);
+  color: var(--neon-yellow);
+}

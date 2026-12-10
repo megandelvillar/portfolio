@@ -43,15 +43,74 @@ document.getElementById('menuClose').addEventListener('click', function () {
 });
 
 // ~~ footer ~~
-// the email link opens gmail with my email already in "to" (mailto didn't open anything for most people)
+// the email link opens the little email window (below)
 document.body.insertAdjacentHTML('beforeend', `
   <footer class="site-footer">
     <div class="aguayo"></div>
     <p class="sign-line"><span class="pink">Thanks</span> <span class="lime">for</span> <span class="yellow">passing by</span></p>
     <nav class="footer-links">
       <a href="https://github.com/megandelvillar" target="_blank">GitHub</a>
-      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=megandelvillar021@gmail.com" target="_blank">Email</a>
+      <a href="mailto:megandelvillar021@gmail.com" class="email-link">Email</a>
       <a href="contact.html">Contact</a>
     </nav>
   </footer>
 `);
+
+// ~~ email window ~~
+// opens immediatly in the page, so nobody waits for gmail to load.
+// mailto alone does nothing if the computer has no mail app set up,
+// so there's also a copy button and gmail as a backup
+const myEmail = 'megandelvillar021@gmail.com';
+
+document.body.insertAdjacentHTML('beforeend', `
+  <div class="email-card" id="emailCard" hidden>
+    <div class="email-box">
+      <button class="email-close" id="emailClose" title="close">x</button>
+      <p class="sign-line email-title"><span class="pink">Write</span> <span class="yellow">me!</span></p>
+      <p class="email-address">${myEmail}</p>
+      <div class="email-btns">
+        <a href="mailto:${myEmail}">open my mail app</a>
+        <button id="copyEmail">copy email</button>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=${myEmail}" target="_blank">gmail</a>
+      </div>
+    </div>
+  </div>
+`);
+
+const emailCard = document.getElementById('emailCard');
+const copyBtn = document.getElementById('copyEmail');
+
+function openEmail() {
+  copyBtn.textContent = 'copy email';
+  emailCard.hidden = false;
+}
+
+function closeEmail() {
+  emailCard.hidden = true;
+}
+
+// every link with class="email-link" opens the window instead of going anywhere
+document.querySelectorAll('.email-link').forEach(function (link) {
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    openEmail();
+  });
+});
+
+copyBtn.addEventListener('click', function () {
+  // the clipboard needs https (github pages has it)
+  navigator.clipboard.writeText(myEmail).then(function () {
+    copyBtn.textContent = 'copied!';
+  }).catch(function () {
+    copyBtn.textContent = 'select it above :(';
+  });
+});
+
+// close with the x, esc, or clicking outside the card
+document.getElementById('emailClose').addEventListener('click', closeEmail);
+emailCard.addEventListener('click', function (e) {
+  if (e.target === emailCard) closeEmail();
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') closeEmail();
+});

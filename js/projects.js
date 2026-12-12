@@ -1,6 +1,12 @@
+////// PROJECTS //////
 // all my projects live here!!
-// to add a new one just copy a block and change the stuff
-//
+// the other files (rooms.js, popup.js) read this list to put everything on the page,
+// so to add a new one i just copy a block and change the stuff
+
+// =========================
+// WHAT EACH FIELD MEANS
+// =========================
+
 // room:     which room of the garage it goes in (the rooms are at the bottom)
 // kind:     how it opens in the popup
 //             "video"   plays inside the old film camera
@@ -8,13 +14,16 @@
 //             "sketch"  runs the real p5 sketch inside the tv so people can play with it
 //             "photo"   a big print (photos go in room: "photo" and get taped on the cassette tape)
 //             "design"  a big print too (designs go in room: "design" and hang on a clothes rack)
+//             "poster"  a big print as well, but it gets pinned on a cork board in the design stall
 // commsLab: true if i made it for Communications Lab (they show up in new arrivals)
 // special:  true if it's one of my favorites (they show up in special finds)
 // text:     what it is, short. how: how i made it (optional)
 
 const projects = [
 
-  // ~~ comms lab stuff ~~
+  // =========================
+  // COMMS LAB STUFF
+  // =========================
   {
     title: "The Heist",
     room: "websites",
@@ -57,7 +66,10 @@ const projects = [
     who: "class project"
   },
 
-  // ~~ p5.js sketches ~~
+  // =========================
+  // P5.JS SKETCHES
+  // =========================
+
   // sketch: the id at the end of the p5 editor link
   // size:   the canvas size from createCanvas(), or "full" if it uses windowWidth / windowHeight
   {
@@ -123,7 +135,10 @@ const projects = [
     how: "The DJ booth only lives on my desk for now, but you can play around with the menus here."
   },
 
-  // ~~ photography ~~
+  // =========================
+  // PHOTOGRAPHY
+  // =========================
+
   // photos are short so they go one per line. series = which tape they hang on (the series are below)
   // the small version for the tape lives in img/photos/small with the same name
   { title: "Walking on the sky", room: "photo", kind: "photo", series: "bolivia", img: "img/photos/salar_walk.jpg", text: "When the salar has a little bit of water it turns into a mirror, so you're basically walking on the sky." },
@@ -166,7 +181,10 @@ const projects = [
   { title: "Eyes closed", room: "photo", kind: "photo", series: "lucid", img: "img/photos/portrait_2.jpg", text: "" },
   { title: "Dragged", room: "photo", kind: "photo", series: "lucid", special: true, img: "img/photos/portrait_3.jpg", text: "" },
 
-  // ~~ graphic design ~~
+  // =========================
+  // GRAPHIC DESIGN
+  // =========================
+
   // one per line too. series = which clothes rack they hang on (the racks are below)
   // the small version lives in img/design/small with the same name
   { title: "Uyuni", room: "design", kind: "design", series: "clothes", favorite: true, img: "img/design/hoodie_uyuni.jpg", text: "My favorite one. Everything on it is drawn by hand in Procreate on my iPad." },
@@ -189,7 +207,10 @@ const projects = [
   { title: "Seniors 25 lettering", room: "design", kind: "design", series: "artwork", img: "img/design/seniors25_lettering.jpg", text: "Scribbled lettering in three blues." },
   { title: "Sinderatium", room: "design", kind: "design", series: "artwork", img: "img/design/sinderatium_logo.jpg", text: "The round logo from the Caporales 2024 poster (it's on the poster boards too)." },
 
-  // ~~ posters ~~
+  // =========================
+  // POSTERS
+  // =========================
+
   // these don't hang, they get pinned on cork boards (that's why kind is "poster")
   // series = which board, the boards are in posterSeries below
   // the small version lives in img/design/small too
@@ -211,6 +232,12 @@ const projects = [
   { title: "Emerge", room: "design", kind: "poster", series: "brands", img: "img/design/poster_emerge.jpg", link: "https://www.instagram.com/emergetechclub/", text: "Emerge was an international tech club I was part of, and I was its graphic designer. This one was to get people to sign up." },
   { title: "The Weeknd", room: "design", kind: "poster", series: "brands", img: "img/design/poster_the_weeknd.jpg", text: "Just practice: a poster for The Weeknd's After Hours til Dawn tour." },
 ];
+
+// =========================
+// SERIES (tapes, racks and boards)
+// =========================
+
+// name is the label on the card at the start, blurb is the text under it
 
 // each series is its own tape in the photo room, in this order
 const photoSeries = {
@@ -236,8 +263,12 @@ const posterSeries = {
   brands: { name: "brands, clubs and practice", blurb: "Ads for brands, posters for Emerge (the tech club where I was the graphic designer) and one just for practice." }
 };
 
+// =========================
+// ROOMS
+// =========================
+
 // the rooms of the garage (the stalls)
-// page: null means i'm still setting that one up
+// page: null means i'm still setting that one up (it shows a "back in 5 min" sign)
 const rooms = {
   websites: { name: "websites",        page: "websites.html", blurb: "Things I built for the browser." },
   photo:    { name: "photography",     page: "photo.html",    blurb: "My photos on a mixtape." },
@@ -245,17 +276,26 @@ const rooms = {
   design:   { name: "graphic design",  page: "design.html",   blurb: "Prints, merch and other things I designed." }
 };
 
-// links to the p5 editor
+// =========================
+// LINKS
+// =========================
+
+// the full screen version of the sketch, this is the one that goes inside the tv
 function sketchUrl(p) {
   return "https://editor.p5js.org/megandelvillar/full/" + p.sketch;
 }
 
+// the link to see the code
 function codeUrl(p) {
-  // some projects have their code somewhere else (like github)
+  // some projects have their code somewhere else (like github), if not it's the p5 editor
+  // || means "use p.code, or if it doesn't have one use the other thing"
   return p.code || "https://editor.p5js.org/megandelvillar/sketches/" + p.sketch;
 }
 
-// ~~ the tvs ~~
+// =========================
+// TVS
+// =========================
+
 // three real tvs. the screen in the png is see through, so the project goes
 // behind it. "screen" is where the hole is, in % of the png (left, top, width, height)
 const tvs = [
@@ -265,8 +305,9 @@ const tvs = [
 ];
 
 // makes the html for a tv. lines = true uses the version with scanlines
+// inside = whatever goes on the screen (an image, a video or the sketch)
 function tvHtml(tv, inside, lines) {
-  const s = tv.screen;
+  const s = tv.screen; // just so the line below isn't super long
   const file = 'img/objects/tv_' + tv.name + (lines ? '_lines' : '') + '.webp';
   return `
     <div class="real-tv">
@@ -275,7 +316,12 @@ function tvHtml(tv, inside, lines) {
     </div>`;
 }
 
-// the little info line: "type · year", or the series for photos and designs
+// =========================
+// INFO LINE
+// =========================
+
+// the little line on top of the popup text: "type · year",
+// or the series name for photos, designs and posters becuase they don't have a year
 function infoLine(p) {
   if (p.kind === 'photo') return photoSeries[p.series].name;
   if (p.kind === 'design') return designSeries[p.series].name;

@@ -67,16 +67,6 @@ the tvs are real pngs with a see through screen, so the project goes behind them
 
 just open `index.html` or use live server in vs code. no frameworks, no npm, nothing. plain html, css and js.
 
-## stuff to fix
-
-* [x] the posters for the entrance ("we are open" and "the next project could be yours")
-* [x] boards for my posters and the designs i made for brands
-* [ ] more photos!!
-* [ ] my font only has 3 to 6 versions of each letter, i want to draw more
-* [ ] the contact flyer still looks like the old newspaper version
-* [ ] the tv and computer screens on the tower are a little off on some screen sizes
-* [x] add linkedin and insta to the contact flyer
-
 ## inspo
 
 * [bruno simon's folio](https://github.com/brunosimon/folio-2019) the idea that a portfolio can be a place you explore and not just a page you scroll

@@ -331,7 +331,7 @@ button {
   clip-path: polygon(7% 0, 100% 0, 100% 100%, 7% 100%, 0 50%);
 }
 
-/* the hole of the tag. it's the color of the backround so it looks like a real hole */
+/* the hole of the tag. it's the color of the background so it looks like a real hole */
 .price-tag::before {
   content: "";
   position: absolute;

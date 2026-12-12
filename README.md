@@ -30,7 +30,7 @@ the tabs, the phone menu and the footer are made in `js/layout.js` so i don't ha
 * websites: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/), [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html), [Things Not To Do With a Dead Body](https://megandelvillar.github.io/project-1-website/)
 * photography: places in bolivia, plants, a cholet, khofisuyo, the nyuad music program and lucid dreams
 
-the heist, murder on record, nyuad experiences and things not to do with a dead body were for Communications Lab, so they also show upp in new arrivals.
+the heist, murder on record, nyuad experiences and things not to do with a dead body were for Communications Lab, so they also show up in new arrivals.
 
 ## how to add a project
 

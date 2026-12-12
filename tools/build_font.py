@@ -78,7 +78,7 @@ def path_to_points(d):
         n = [float(v) for v in re.findall(r'-?\d+(?:\.\d+)?', args)]
         pairs = [(n[i], n[i + 1]) for i in range(0, len(n) - 1, 2)]  #the numbers come in x, y pairs
         if cmd == 'M':
-            points = []  #the begining of a new shape
+            points = []  #the beginning of a new shape
             for x, y in pairs:
                 points.append((x, y))
         elif cmd == 'L':

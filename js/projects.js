@@ -65,6 +65,20 @@ const projects = [
     text: "An interactive comic about campus life. Pick a place on the map and see what happened there.",
     who: "class project"
   },
+  // my frist comms lab project: the page is a face and the eyes open when you click them
+  {
+    title: "Things Not To Do With a Dead Body",
+    room: "websites",
+    kind: "website",
+    commsLab: true,
+    type: "promo website for a short film",
+    year: "2026",
+    date: "'26 09 23",
+    img: "img/projects/deadbody.jpg",
+    link: "https://megandelvillar.github.io/project-1-website/",
+    text: "The website for our short film, a dark comedy about a girl who finds a dead body and thinks nobody is watching. The whole page is a face: click an eye to open it, and double click to watch the film.",
+    who: "class project"
+  },
 
   // =========================
   // P5.JS SKETCHES

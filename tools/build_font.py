@@ -182,7 +182,7 @@ def build(italic, out):
     fea.append('} calt;')
     addOpenTypeFeaturesFromString(fb.font, '\n'.join(fea))
     fb.font['head'].macStyle = 2 if italic else 0  #2 = italic, for macs
-    fb.font.flavor = 'woff2'  #woff2 is the compresed font format for websites
+    fb.font.flavor = 'woff2'  #woff2 is the compressed font format for websites
     fb.save(out)
     print('saved', out, len(order), 'glyphs, ascent', asc, 'descent', desc)
 

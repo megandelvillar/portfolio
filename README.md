@@ -27,7 +27,7 @@ the tabs, the phone menu and the footer are made in `js/layout.js` so i don't ha
 ## projects
 
 * creative coding: Megan Self Portrait, Spiraling Kantuta, YOaMoNUEvAYoL, Salteñada, Music Producer (i also connected it to an arduino kit so it works like a mini dj booth)
-* websites: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/), [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html)
+* websites: [The Heist](https://mariam9766.github.io/CommLab-Project4-TheHeist/), [Murder on Record](https://megandelvillar.github.io/audio-murder-mystery/), [NYUAD Experiences](https://megandelvillar.github.io/project-2-nyuad-comic/index.html), [Things Not To Do With a Dead Body](https://megandelvillar.github.io/project-1-website/)
 * photography: places in bolivia, plants, a cholet, khofisuyo, the nyuad music program and lucid dreams
 
 the heist, murder on record and nyuad experiences were for Communications Lab, so they also show up in new arrivals.

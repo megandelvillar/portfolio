@@ -10,7 +10,7 @@ still a work in progress so some stuff is broken lol (see the list at the bottom
 
 up top there's a little del vill-arts sign in the corner (it takes you back to the entrance) and the tabs: browse the stalls, new arrivals, special finds, about the shopkeeper and contact. on phones the tabs open in a full screen menu.
 
-* **entrance** (index.html) the title stays stuck while the page slides over it, and then you scroll down to the three main stalls: websites, photography and creative code
+* **entrance** (index.html) the title stays stuck while the page slides over it, and then you scroll down to the four main stalls: websites, photography, creative code and graphic design (the uyuni hoodie hanging on a little rack)
 * **browse the stalls** (garage.html) the garage. three towers of old stuff against a brick wall, where almost everything has a tag and opens something. the signs at the top (like the ones on the minibus windshields in bolivia) take you to each stall
 * **stalls**, one page each:
   * websites (websites.html) the heist plays in the old film camera, the rest are on tvs

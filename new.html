@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="room" data-room="new">
+  <!-- ////// NEW ARRIVALS (comms lab stuff) ////// -->
+  <!-- the tabs on top and the footer get added by js/layout.js -->
 
   <header class="room-head">
     <p class="kicker">just came in</p>
@@ -28,6 +30,9 @@
 
   <a href="garage.html" class="arrow-sign back-sign">back to the garage</a>
 
+  <!-- the order matters: layout.js first (tabs + footer), then the list of projects,
+       then the popup and rooms.js, that use the list. letters and scroll go last
+       so they also get the stuff the other files added -->
   <script src="js/layout.js"></script>
   <script src="js/projects.js"></script>
   <script src="js/popup.js"></script>

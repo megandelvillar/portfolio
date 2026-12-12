@@ -69,14 +69,17 @@
   font-display: swap;
 }
 
+/* padding and borders count inside the width, so the sizes are easier to calculate */
 * {
   box-sizing: border-box;
 }
 
+/* cream behind everything, even when you scroll past the end */
 html {
   background: var(--bg);
 }
 
+/* overflow-x: hidden so nothing that sticks out makes the page scroll sideways */
 body {
   margin: 0;
   min-height: 100vh;
@@ -98,10 +101,12 @@ body::after {
   z-index: 300;
 }
 
+/* images never get wider than the box they're in */
 img {
   max-width: 100%;
 }
 
+/* buttons don't use the font of the page by default, so i tell them to */
 button {
   font-family: inherit;
 }
@@ -128,6 +133,7 @@ button {
   pointer-events: none;
 }
 
+/* the little italic notes under the titles */
 .hint {
   color: var(--muted);
   font-family: var(--body);
@@ -162,6 +168,7 @@ button {
    SALE PAGE
    ========================= */
 
+/* hanging things are a little crooked */
 .hanging {
   transform: rotate(1.5deg);
 }
@@ -170,6 +177,7 @@ button {
   font-size: clamp(34px, 6vw, 70px);
 }
 
+/* the three towers of stuff in the garage, next to each other and standing on the floor */
 .towers {
   display: flex;
   justify-content: center;
@@ -178,6 +186,7 @@ button {
   padding: 30px 20px 0;
 }
 
+/* relative so the tags (position: absolute) stay on the right spot of each tower */
 .tower {
   position: relative;
 }
@@ -187,6 +196,7 @@ button {
   width: 100%;
 }
 
+/* each tower has its own width so they look like the same size next to each other */
 .t-photo {
   width: min(340px, 31vw);
 }
@@ -199,6 +209,7 @@ button {
   width: min(290px, 27vw);
 }
 
+/* the invisible clickable spots on the towers */
 .hotspot {
   position: absolute;
   padding: 0;
@@ -208,6 +219,7 @@ button {
   border-radius: 10px;
 }
 
+/* a dashed line on hover so you know you can click it */
 .hotspot:hover {
   outline: 2px dashed var(--accent);
   outline-offset: 4px;
@@ -233,6 +245,7 @@ button {
   border-radius: 12px / 16px;
 }
 
+/* a little faded, like an old screen */
 .screen img {
   display: block;
   width: 100%;
@@ -251,6 +264,7 @@ button {
   background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.28) 0px, rgba(0, 0, 0, 0.28) 1px, transparent 1px, transparent 3px);
 }
 
+/* on hover the screen does a little static (the keyframes are right below) */
 .screen:hover img {
   animation: static 0.35s steps(3) 2;
 }
@@ -261,6 +275,7 @@ button {
   100% { filter: saturate(0.8) contrast(1.1); transform: none; }
 }
 
+/* where each screen is on the tower png, in % */
 .tv {
   left: 31.9%;
   top: 29.7%;
@@ -288,6 +303,7 @@ button {
   background: #000;
 }
 
+/* the photo goes where the screen of the digicam png is (behind it) */
 .digi-shot {
   position: absolute;
   left: 8.7%;
@@ -315,6 +331,7 @@ button {
   clip-path: polygon(7% 0, 100% 0, 100% 100%, 7% 100%, 0 50%);
 }
 
+/* the hole of the tag. it's the color of the backround so it looks like a real hole */
 .price-tag::before {
   content: "";
   position: absolute;
@@ -340,6 +357,7 @@ button {
   line-height: 1.4;
 }
 
+/* the little info line (type · year) */
 .tag-type {
   color: var(--ink-soft);
   font-family: var(--body);
@@ -349,11 +367,13 @@ button {
   font-size: 13px !important;
 }
 
+/* who i made it with or for (like "class project") */
 .tag-who {
   font-size: 13px !important;
   color: var(--ink-soft);
 }
 
+/* prev on the left, the links in the middle, next on the right */
 .tag-btns {
   display: flex;
   justify-content: space-between;
@@ -362,6 +382,7 @@ button {
 }
 
 .tag-btns button,
+/* prev and next look like plain text */
 .tag-btns a {
   font-family: var(--body);
   font-weight: 600;
@@ -403,6 +424,7 @@ button {
   text-decoration: underline;
 }
 
+/* the round x to close the popup */
 .close-btn {
   position: absolute;
   top: 70px;
@@ -424,6 +446,7 @@ button {
    POLAROID NOTES
    ========================= */
 
+/* the polaroid for the little notes, a little crooked */
 .polaroid {
   position: relative;
   width: min(330px, 86vw);
@@ -433,6 +456,7 @@ button {
   box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.4);
 }
 
+/* the "photo" part of the polaroid, with big text instead of a photo */
 .polaroid-pic {
   height: 230px;
   background: var(--screen);
@@ -447,6 +471,7 @@ button {
   font-size: 22px;
 }
 
+/* the handwritten part under it */
 .polaroid-text {
   font-family: var(--body);
   font-style: italic;
@@ -456,6 +481,7 @@ button {
   margin-top: 16px;
 }
 
+/* a smaller x for small boxes */
 .close-btn.small {
   top: -16px;
   right: -16px;
@@ -478,6 +504,7 @@ button {
   z-index: 2;
 }
 
+/* the flyer on the contact page, a little crooked */
 .flyer {
   position: relative;
   width: min(440px, 92vw);
@@ -488,6 +515,7 @@ button {
   box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.35);
 }
 
+/* the two staples on top of the flyer */
 .staple {
   position: absolute;
   top: 10px;
@@ -540,12 +568,14 @@ button {
   color: var(--ink-soft);
 }
 
+/* the tear off tabs at the bottom of the flyer. the negative margin makes them go edge to edge */
 .tabs {
   display: flex;
   margin: 26px -30px 0;
   border-top: 2px dashed var(--muted);
 }
 
+/* each tab. writing-mode makes the text go sideways like on real flyers */
 .tab {
   flex: 1;
   height: 170px;
@@ -567,6 +597,7 @@ button {
   transition: background 0.2s;
 }
 
+/* the first one doesn't need the dashed line on its left */
 .tab:first-child {
   border-left: 0;
 }
@@ -598,6 +629,7 @@ button {
   to { transform: none; opacity: 1; }
 }
 
+/* the digicam next to the flyer, tilted */
 .side-cam {
   position: relative;
   width: min(400px, 86vw);
@@ -612,6 +644,7 @@ button {
   z-index: 2;
 }
 
+/* the "say hi :)" screen, it sits behind the digicam png */
 .side-screen {
   position: absolute;
   left: 8.7%;
@@ -628,6 +661,7 @@ button {
   justify-content: center;
 }
 
+/* the blinking cursor on the screen */
 .cursor {
   animation: blink 1s steps(1) infinite;
 }
@@ -636,12 +670,14 @@ button {
   50% { opacity: 0; }
 }
 
+/* the "pull a tab!" sticker on the corner of the camera */
 .side-sticker {
   bottom: -30px;
   left: -20px;
   z-index: 3;
 }
 
+/* the pile of stuff under everything, a little darker so it stays in the back */
 .contact-pile {
   display: block;
   width: min(760px, 92vw);
@@ -676,6 +712,7 @@ button {
   z-index: 20;
 }
 
+/* a smaller version of the strip, inside the flyer */
 .flyer .dateline {
   width: auto;
   margin: 0 0 14px;
@@ -726,6 +763,7 @@ button {
   overflow-y: auto;
 }
 
+/* hidden has to win over the display: flex from above, if not it never closes */
 .popup[hidden] {
   display: none;
 }
@@ -740,6 +778,7 @@ button {
   width: min(440px, 78vw);
 }
 
+/* the camera png goes on top of the video */
 .film-frame .frame {
   display: block;
   width: 100%;
@@ -763,6 +802,7 @@ button {
   object-fit: cover;
 }
 
+/* transform-origin 0 0 so when the sketch shrinks it stays in the top left corner */
 .tv-screen iframe {
   display: block;
   border: 0;
@@ -781,6 +821,7 @@ button {
   gap: 10px;
 }
 
+/* the little yellow "comms lab" sticker */
 .comms-sticker {
   display: inline-block;
   padding: 2px 8px;
@@ -804,6 +845,7 @@ button {
   z-index: 5;
 }
 
+/* the text under the room titles */
 .room-blurb {
   max-width: 640px;
   margin: 30px auto 6px;
@@ -833,6 +875,7 @@ button {
   transition: transform 0.2s;
 }
 
+/* the projects are a little crooked, one to each side */
 .find:nth-child(odd) {
   transform: rotate(-1.5deg);
 }
@@ -841,10 +884,12 @@ button {
   transform: rotate(1.2deg);
 }
 
+/* on hover it goes straight and a little bigger */
 .find:hover {
   transform: rotate(0deg) scale(1.04);
 }
 
+/* the film camera on the shelf (for videos) */
 .film-thumb {
   position: relative;
   width: 82%;
@@ -893,6 +938,7 @@ button {
   margin-bottom: 4px;
 }
 
+/* display: table so margin auto can center it */
 .back-sign {
   display: table;
   margin: 10px auto 70px;
@@ -934,6 +980,7 @@ button {
   right: auto;
 }
 
+/* the tag turns into a sign when you hover the spot */
 .hotspot:hover .tag-label {
   background: var(--carbon);
   color: var(--neon-yellow);
@@ -978,6 +1025,7 @@ button {
   color: var(--muted);
 }
 
+/* the box with all the minibus signs */
 .signs {
   display: flex;
   flex-wrap: wrap;
@@ -988,6 +1036,7 @@ button {
   padding: 0 16px;
 }
 
+/* each sign: carbon with neon letters */
 .sign {
   position: relative;
   padding: 7px 14px 3px;
@@ -1022,6 +1071,7 @@ button {
   opacity: 0.55;
 }
 
+/* the little "soon" sticker on the stalls that aren't ready */
 .sign.closed::after {
   content: "soon";
   position: absolute;
@@ -1055,6 +1105,7 @@ button {
     width: min(330px, 80vw);
   }
 
+  /* no sidewalk on phones */
   .ground {
     display: none;
   }
@@ -1064,6 +1115,7 @@ button {
     padding: 70px 10px 30px;
   }
 
+  /* fixed so the x stays on the screen even when you scroll the popup */
   .close-btn {
     position: fixed;
     top: 12px;
@@ -1108,6 +1160,7 @@ button {
   box-shadow: 5px 6px 0 rgba(36, 26, 22, 0.25);
 }
 
+/* the second word tilts to the other side */
 .sign-title > span:nth-child(2) {
   transform: rotate(1deg);
 }
@@ -1172,6 +1225,7 @@ button {
   transform: rotate(0deg) scale(1.06);
 }
 
+/* the menu button goes all the way to the right */
 .menu-btn {
   justify-self: end;
 }
@@ -1184,6 +1238,7 @@ button {
   gap: 10px;
 }
 
+/* each tab is a little piece of paper */
 .top-tabs a {
   padding: 8px 14px;
   background: var(--adobe);
@@ -1195,6 +1250,7 @@ button {
   transition: transform 0.15s;
 }
 
+/* crooked, one to each side */
 .top-tabs a:nth-child(odd) {
   transform: rotate(-1.5deg);
 }
@@ -1213,6 +1269,7 @@ button {
   background: var(--mustard);
 }
 
+/* the ☰ button, hidden on computers */
 .menu-btn {
   display: none;
   width: 46px;
@@ -1236,6 +1293,7 @@ button {
   overflow-y: auto;
 }
 
+/* same as the popup, hidden has to win */
 .phone-menu[hidden] {
   display: none;
 }
@@ -1254,6 +1312,7 @@ button {
   gap: 16px;
 }
 
+/* every link is a big minibus sign */
 .phone-menu nav a {
   padding: 6px 14px 0;
   background: var(--carbon);
@@ -1288,6 +1347,7 @@ button {
 }
 
 @media (max-width: 860px) {
+  /* small screens: no tabs, the ☰ menu instead */
   .top-tabs {
     display: none;
   }
@@ -1341,6 +1401,7 @@ button {
   font-size: clamp(38px, 5.5vw, 70px);
 }
 
+/* the brick colored note with my text */
 .band-note {
   margin: 24px 0 0;
   padding: 18px 22px;
@@ -1351,6 +1412,7 @@ button {
   box-shadow: 6px 6px 0 rgba(36, 26, 22, 0.3);
 }
 
+/* the signs next to the text */
 .band-signs {
   display: flex;
   flex-direction: column;
@@ -1396,6 +1458,7 @@ button {
   margin-top: 30px;
 }
 
+/* the mustard line is like an underline but thicker */
 .footer-links a {
   color: var(--text);
   font-weight: 600;
@@ -1441,6 +1504,7 @@ button {
   pointer-events: none;   /* so you can still click the sketch behind it */
 }
 
+/* the screen hole, the project goes in here (the % come from projects.js) */
 .real-tv .tv-screen {
   position: absolute;
   z-index: 1;
@@ -1522,6 +1586,7 @@ button {
   box-shadow: 0 6px 14px rgba(36, 26, 22, 0.25);
 }
 
+/* the name under each photo */
 .photo-name {
   position: absolute;
   left: 0;
@@ -1554,6 +1619,7 @@ button {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
 }
 
+/* big, but it always fits on the screen */
 .photo-print img {
   display: block;
   max-width: min(760px, 86vw);
@@ -1575,6 +1641,7 @@ button {
   color: var(--carbon);
 }
 
+/* "track 01", "rack 01", "board 01" */
 .series-side {
   font-family: var(--body);
   font-size: 12px;
@@ -1641,6 +1708,7 @@ button {
   z-index: 0;
 }
 
+/* the big del vill-arts */
 .big-title {
   font-size: clamp(56px, 11vw, 150px);
 }
@@ -1652,6 +1720,7 @@ button {
   font-style: italic;
 }
 
+/* "scroll down and dig" at the bottom of the screen */
 .scroll-cue {
   position: absolute;
   bottom: 28px;
@@ -1661,6 +1730,7 @@ button {
   color: var(--muted);
 }
 
+/* the little arrow goes up and down */
 .scroll-cue span {
   display: inline-block;
   animation: bob 1.4s ease-in-out infinite;
@@ -1678,6 +1748,7 @@ button {
   background: var(--bg);
 }
 
+/* a soft shadow on top so it looks like a sheet of paper */
 .over-hero {
   box-shadow: 0 -18px 40px rgba(36, 26, 22, 0.08);
 }
@@ -1739,6 +1810,7 @@ button {
   transition: transform 0.2s;
 }
 
+/* on hover the stall jumps up a little */
 .stall:hover {
   transform: translateY(-6px);
 }
@@ -1856,6 +1928,7 @@ button {
   transition-delay: var(--delay, 0s);
 }
 
+/* when it's on the screen */
 .fade.seen {
   opacity: 1;
   translate: 0 0;
@@ -1938,6 +2011,7 @@ button {
   background: rgba(36, 26, 22, 0.6);
 }
 
+/* hidden has to win here too */
 .email-card[hidden] {
   display: none;
 }
@@ -1958,6 +2032,7 @@ button {
   from { transform: rotate(-1deg) translateY(16px); opacity: 0; }
 }
 
+/* the x in the corner of the box */
 .email-close {
   position: absolute;
   top: 10px;
@@ -2037,6 +2112,7 @@ button {
   background-attachment: local;
 }
 
+/* a little space between the racks */
 .rack + .rack {
   margin-top: 10px;
 }
@@ -2073,6 +2149,7 @@ button {
   pointer-events: none;
 }
 
+/* the metal hook */
 .hanger::before {
   content: "";
   position: absolute;
@@ -2086,6 +2163,7 @@ button {
   border-radius: 10px 10px 0 0;
 }
 
+/* the wooden bar of the hanger */
 .hanger::after {
   content: "";
   position: absolute;

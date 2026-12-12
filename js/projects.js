@@ -321,7 +321,7 @@ function tvHtml(tv, inside, lines) {
 // =========================
 
 // the little line on top of the popup text: "type · year",
-// or the series name for photos, designs and posters becuase they don't have a year
+// or the series name for photos, designs and posters because they don't have a year
 function infoLine(p) {
   if (p.kind === 'photo') return photoSeries[p.series].name;
   if (p.kind === 'design') return designSeries[p.series].name;

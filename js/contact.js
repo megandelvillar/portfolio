@@ -10,7 +10,7 @@
 
 document.querySelectorAll('.tab').forEach(function (tab) {
   tab.addEventListener('click', function (e) {
-    // it's already falling, wait untill the new one is there
+    // it's already falling, wait until the new one is there
     if (tab.classList.contains('torn')) {
       e.preventDefault();
       return;

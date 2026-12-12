@@ -1674,19 +1674,18 @@ button {
   right: -12%;
 }
 
+/* 4 stalls in a row on big screens, 2 and 2 on tablets, 1 by 1 on phones */
 .stall-row {
   position: relative;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-end;
-  gap: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: end;
+  gap: 40px;
   max-width: 1200px;
   margin: 0 auto;
 }
 
 .stall {
-  width: 320px;
   color: var(--text);
   text-decoration: none;
   transition: transform 0.2s;
@@ -1722,6 +1721,48 @@ button {
   z-index: 2;
 }
 
+/* the uyuni hoodie hanging from a little piece of rack, like in the design stall */
+.stall-hoodie {
+  position: relative;
+  width: 62%;
+  margin: 0 auto 24px;
+  padding-top: 26px;   /* space for the bar and the hook on top */
+}
+
+/* the metal bar */
+.stall-hoodie::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: -28%;
+  right: -28%;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(#E4E1DC, #8C8780);
+  box-shadow: 0 3px 4px rgba(36, 26, 22, 0.3);
+}
+
+/* the hook: goes over the bar and down to the hanger */
+.stall-hoodie::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 49%;
+  width: 10px;
+  height: 26px;
+  border-top: 3px solid #8C8780;
+  border-left: 3px solid #8C8780;
+  border-top-left-radius: 10px;
+}
+
+.stall-hoodie img {
+  display: block;
+  width: 100%;
+  transform: rotate(1.5deg);
+  transform-origin: top center;
+  filter: drop-shadow(0 8px 10px rgba(36, 26, 22, 0.25));
+}
+
 .stall-name {
   font-size: 36px;
 }
@@ -1730,6 +1771,15 @@ button {
   margin: 18px 0 0;
   font-size: 16px;
   line-height: 1.5;
+}
+
+/* tablets: 2 and 2 */
+@media (max-width: 1000px) {
+  .stall-row {
+    grid-template-columns: repeat(2, minmax(0, 320px));
+    justify-content: center;
+    gap: 60px 50px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1741,8 +1791,9 @@ button {
     width: 70vw;
   }
 
-  .stall {
-    width: min(320px, 88vw);
+  /* phones: one stall after the other */
+  .stall-row {
+    grid-template-columns: minmax(0, 320px);
   }
 }
 

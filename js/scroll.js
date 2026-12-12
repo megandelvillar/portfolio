@@ -19,8 +19,8 @@ if (!calm && 'IntersectionObserver' in window) {
   const things = document.querySelectorAll('.stall, .find, .tape-strip, .rack, .board, .tower, .front-table, .about-photo, .about-text, .brick-band, .flyer');
   things.forEach(function (el, i) {
     el.classList.add('fade');
-    // the ones next to each other come in one after the other
-    el.style.setProperty('--delay', (i % 3) * 0.12 + 's');
+    // the ones next to each other come in one after the other (4 is the most in one row)
+    el.style.setProperty('--delay', (i % 4) * 0.12 + 's');
     watcher.observe(el);
 
     // when it's done, take the class off so its own hover animations work again

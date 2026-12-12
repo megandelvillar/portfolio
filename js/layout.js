@@ -102,11 +102,13 @@ document.body.insertAdjacentHTML('beforeend', `
 const emailCard = document.getElementById('emailCard');
 const copyBtn = document.getElementById('copyEmail');
 
+// shows the email window
 function openEmail() {
   copyBtn.textContent = 'copy email'; // reset it in case it said "copied!" from last time
   emailCard.hidden = false;
 }
 
+// hides it again
 function closeEmail() {
   emailCard.hidden = true;
 }

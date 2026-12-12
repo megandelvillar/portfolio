@@ -42,10 +42,11 @@ if (!calm && 'IntersectionObserver' in window) {
 // 2 + 3. PARALLAX AND THE TITLE
 // =========================
 
-const floaty = document.querySelectorAll('[data-speed]');
-const hero = document.querySelector('.hero');
-let ticking = false;
+const floaty = document.querySelectorAll('[data-speed]'); // everything that has data-speed="..." in the html
+const hero = document.querySelector('.hero');             // the big title, only on the entrance
+let ticking = false;  // true while a frame is already waiting, so i don't ask for two
 
+// moves the piles and fades the title, depending on how far you scrolled
 function moveThings() {
   // 2. the piles move slower than the page, so they look like they're further back
   floaty.forEach(function (el) {

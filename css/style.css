@@ -1,9 +1,13 @@
-/* megan's garage sale */
+/* ////// DEL VILL-ARTS: ALL THE STYLES ////// */
+/* by: megan del villar */
+
 /* fonts: Letrero Paceno (titles and signs, my own font made from my specimen)
    and Instrument Sans for everything else */
 
 :root {
-  /* ~~ my palette: aguayo and brick ~~ */
+  /* =========================
+     MY PALETTE: AGUAYO AND BRICK
+     ========================= */
   /* earth and city */
   --cream: #F0E6D2;
   --adobe: #DFC9A5;
@@ -131,7 +135,9 @@ button {
   font-size: 18px;
 }
 
-/* ~~ arrow sign (back to the garage) ~~ */
+/* =========================
+   ARROW SIGN (back to the garage)
+   ========================= */
 .arrow-sign {
   position: relative;
   z-index: 20;
@@ -152,7 +158,9 @@ button {
   color: var(--neon-pink);
 }
 
-/* ~~ sale page ~~ */
+/* =========================
+   SALE PAGE
+   ========================= */
 
 .hanging {
   transform: rotate(1.5deg);
@@ -212,7 +220,9 @@ button {
   background: linear-gradient(to bottom, rgba(35, 53, 84, 0) 0%, var(--ink-soft) 40%, var(--ink) 100%);
 }
 
-/* ~~ tv + computer screens ~~ */
+/* =========================
+   TV + COMPUTER SCREENS
+   ========================= */
 .screen {
   position: absolute;
   padding: 0;
@@ -289,7 +299,9 @@ button {
   transition: opacity 0.15s;
 }
 
-/* ~~ camera popup ~~ */
+/* =========================
+   CAMERA POPUP
+   ========================= */
 
 /* price tag with the hole */
 .price-tag {
@@ -408,7 +420,9 @@ button {
   cursor: pointer;
 }
 
-/* ~~ polaroid notes ~~ */
+/* =========================
+   POLAROID NOTES
+   ========================= */
 
 .polaroid {
   position: relative;
@@ -450,7 +464,9 @@ button {
   font-size: 16px;
 }
 
-/* ~~ contact page ~~ */
+/* =========================
+   CONTACT PAGE
+   ========================= */
 .contact-wrap {
   display: flex;
   flex-wrap: wrap;
@@ -635,7 +651,9 @@ button {
   z-index: 1;
 }
 
-/* ~~ old newspaper stuff ~~ */
+/* =========================
+   OLD NEWSPAPER STUFF
+   ========================= */
 
 /* the strip under the big signs, like the top of a newspaper */
 .dateline {
@@ -691,9 +709,9 @@ button {
   padding-bottom: 10px;
 }
 
-/* big first letter on the flyer */
-
-/* ~~ the popup ~~ */
+/* =========================
+   THE POPUP
+   ========================= */
 .popup {
   position: fixed;
   inset: 0;
@@ -776,7 +794,9 @@ button {
   transform: rotate(-3deg);
 }
 
-/* ~~ room pages ~~ */
+/* =========================
+   ROOM PAGES
+   ========================= */
 .room-head {
   text-align: center;
   padding-top: 40px;
@@ -878,7 +898,9 @@ button {
   margin: 10px auto 70px;
 }
 
-/* ~~ garage page ~~ */
+/* =========================
+   GARAGE PAGE
+   ========================= */
 .garage-head {
   text-align: center;
   padding-top: 50px;
@@ -917,7 +939,9 @@ button {
   color: var(--neon-yellow);
 }
 
-/* ~~ easier to read titles ~~ */
+/* =========================
+   EASIER TO READ TITLES
+   ========================= */
 .price-tag h2,
 .flyer h1 {
   font-weight: normal;
@@ -940,7 +964,9 @@ button {
   font-size: clamp(32px, 5vw, 44px);
 }
 
-/* ~~ signs, like the signs on the minibus windshields ~~ */
+/* =========================
+   SIGNS, LIKE THE SIGNS ON THE MINIBUS WINDSHIELDS
+   ========================= */
 /* neon letters on carbon, every one a different color */
 .where-to {
   margin: 26px 0 10px;
@@ -1011,11 +1037,9 @@ button {
   transform: rotate(8deg);
 }
 
-/* the open flaps */
-
-/* the list inside the note */
-
-/* ~~ phones and small windows ~~ */
+/* =========================
+   PHONES AND SMALL WINDOWS
+   ========================= */
 @media (max-width: 760px) {
   /* towers go one under the other */
   .towers {
@@ -1058,7 +1082,9 @@ button {
 
 }
 
-/* ~~ sign titles: neon words on carbon, like the minibus signs ~~ */
+/* =========================
+   SIGN TITLES: NEON WORDS ON CARBON, LIKE THE MINIBUS SIGNS
+   ========================= */
 .sign-title {
   display: flex;
   flex-direction: column;
@@ -1105,7 +1131,9 @@ button {
   color: var(--muted);
 }
 
-/* ~~ aguayo stripe on top of every page ~~ */
+/* =========================
+   AGUAYO STRIPE ON TOP OF EVERY PAGE
+   ========================= */
 .aguayo {
   height: 14px;
   background: linear-gradient(to bottom,
@@ -1113,7 +1141,9 @@ button {
     var(--magenta) 6px 8px, var(--orange) 8px 10px, var(--green) 10px 12px, var(--purple) 12px 14px);
 }
 
-/* ~~ tabs on top ~~ */
+/* =========================
+   TABS ON TOP
+   ========================= */
 /* three columns: the home sign on the left, the tabs in the middle, the menu button on the right (phones) */
 .site-header {
   display: grid;
@@ -1194,7 +1224,9 @@ button {
   cursor: pointer;
 }
 
-/* ~~ phone menu: big signs ~~ */
+/* =========================
+   PHONE MENU: BIG SIGNS
+   ========================= */
 .phone-menu {
   position: fixed;
   inset: 0;
@@ -1270,7 +1302,9 @@ button {
   }
 }
 
-/* ~~ brick wall (a tiny svg of bricks that repeats) ~~ */
+/* =========================
+   BRICK WALL (a tiny svg of bricks that repeats)
+   ========================= */
 .brick,
 .towers,
 .brick-band {
@@ -1329,7 +1363,9 @@ button {
   text-decoration: none;
 }
 
-/* ~~ footer ~~ */
+/* =========================
+   FOOTER
+   ========================= */
 .site-footer {
   margin-top: 60px;
   padding-bottom: 50px;
@@ -1372,7 +1408,9 @@ button {
   border-bottom-color: var(--red);
 }
 
-/* ~~ entrance and header on phones ~~ */
+/* =========================
+   ENTRANCE AND HEADER ON PHONES
+   ========================= */
 @media (max-width: 860px) {
   /* little notes in the garage were touching the edges */
   .hint {
@@ -1387,7 +1425,9 @@ button {
 
 }
 
-/* ~~ the real tvs ~~ */
+/* =========================
+   THE REAL TVS
+   ========================= */
 /* the png goes on top and the project sits behind its see through screen */
 .real-tv {
   position: relative;
@@ -1427,7 +1467,9 @@ button {
   top: 0;
 }
 
-/* ~~ photography room ~~ */
+/* =========================
+   PHOTOGRAPHY ROOM
+   ========================= */
 .photo-room {
   max-width: 1200px;
   margin: 0 auto;
@@ -1518,7 +1560,9 @@ button {
   max-height: 64vh;
 }
 
-/* ~~ the label at the start of each tape ~~ */
+/* =========================
+   THE LABEL AT THE START OF EACH TAPE
+   ========================= */
 /* looks like the cassette label: paper with an orange and a red line on top */
 .series-card {
   flex: none;
@@ -1579,7 +1623,9 @@ button {
   }
 }
 
-/* ~~ entrance ~~ */
+/* =========================
+   ENTRANCE
+   ========================= */
 /* the title sticks to the top and the rest of the page slides over it */
 .hero {
   position: sticky;
@@ -1642,7 +1688,9 @@ button {
   padding-top: 60px;
 }
 
-/* ~~ the main stalls ~~ */
+/* =========================
+   THE MAIN STALLS
+   ========================= */
 .stalls {
   position: relative;
   overflow: hidden;
@@ -1797,7 +1845,9 @@ button {
   }
 }
 
-/* ~~ fade in on scroll (scroll.js adds these) ~~ */
+/* =========================
+   FADE IN ON SCROLL (scroll.js adds these)
+   ========================= */
 /* translate is separate from transform, so it doesn't break the tilted stuff */
 .fade {
   opacity: 0;
@@ -1820,7 +1870,9 @@ button {
   box-shadow: 0 6px 14px rgba(36, 26, 22, 0.25);
 }
 
-/* ~~ about the shopkeeper ~~ */
+/* =========================
+   ABOUT THE SHOPKEEPER
+   ========================= */
 .about-wrap {
   display: grid;
   grid-template-columns: 340px 1fr;
@@ -1872,7 +1924,9 @@ button {
   }
 }
 
-/* ~~ email window ~~ */
+/* =========================
+   EMAIL WINDOW
+   ========================= */
 .email-card {
   position: fixed;
   inset: 0;
@@ -1963,7 +2017,9 @@ button {
   color: var(--neon-yellow);
 }
 
-/* ~~ graphic design stall: clothes racks ~~ */
+/* =========================
+   GRAPHIC DESIGN STALL: CLOTHES RACKS
+   ========================= */
 .design-room {
   max-width: 1200px;
   margin: 0 auto;
@@ -2066,7 +2122,9 @@ button {
   }
 }
 
-/* ~~ graphic design stall: poster boards ~~ */
+/* =========================
+   GRAPHIC DESIGN STALL: POSTER BOARDS
+   ========================= */
 /* the posters are pinned on cork boards in the back of the stall */
 .boards-title {
   margin: 20px 0 30px;
@@ -2187,7 +2245,9 @@ button {
   }
 }
 
-/* ~~ phones, round 2 ~~ */
+/* =========================
+   PHONES, ROUND 2
+   ========================= */
 /* stuff i found testing the site on small phones */
 @media (max-width: 760px) {
   /* the thanks sign was 1px wider than small phones so the whole page wiggled sideways */

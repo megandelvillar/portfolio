@@ -1740,6 +1740,45 @@ button {
   50% { transform: translateY(6px); }
 }
 
+/* the cardboard signs taped around the title */
+/* the hero is sticky, so position: absolute here counts from the hero */
+.hero-sign {
+  position: absolute;
+  width: clamp(130px, 15vw, 230px);
+  filter: drop-shadow(3px 6px 6px rgba(36, 26, 22, 0.25));
+  pointer-events: none;   /* just decoration, clicks go through them */
+}
+
+/* "we are open" up on the left */
+.hero-sign.open {
+  top: 9%;
+  left: calc(50% - min(46vw, 600px));
+  transform: rotate(-7deg);
+}
+
+/* "the next project could be yours!" down on the right */
+.hero-sign.next {
+  bottom: 13%;
+  right: calc(50% - min(46vw, 600px));
+  transform: rotate(5deg);
+}
+
+@media (max-width: 760px) {
+  .hero-sign {
+    width: 124px;
+  }
+
+  .hero-sign.open {
+    top: 3%;
+    left: 4%;
+  }
+
+  .hero-sign.next {
+    bottom: 11%;
+    right: 4%;
+  }
+}
+
 /* everything after the title is a sheet that covers it when you scroll */
 .over-hero,
 .intro .site-footer {

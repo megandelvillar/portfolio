@@ -1841,51 +1841,16 @@ button {
   z-index: 2;
 }
 
-/* the uyuni hoodie hanging from a little piece of rack, like in the design stall */
-.stall-hoodie {
-  position: relative;
-  width: 62%;
-  margin: 0 auto 24px;
-  padding-top: 26px;   /* space for the bar and the hook on top */
-}
-
-/* the metal bar */
-.stall-hoodie::before {
-  content: "";
-  position: absolute;
-  top: 8px;
-  left: -28%;
-  right: -28%;
-  height: 8px;
-  border-radius: 4px;
-  background: linear-gradient(#E4E1DC, #8C8780);
-  box-shadow: 0 3px 4px rgba(36, 26, 22, 0.3);
-}
-
-/* the hook: goes over the bar and down to the hanger */
-.stall-hoodie::after {
-  content: "";
-  position: absolute;
-  top: 2px;
-  left: 49%;
-  width: 10px;
-  height: 26px;
-  border-top: 3px solid #8C8780;
-  border-left: 3px solid #8C8780;
-  border-top-left-radius: 10px;
-}
-
-.stall-hoodie img {
-  display: block;
-  width: 100%;
-  transform: rotate(1.5deg);
-  transform-origin: top center;
-  filter: drop-shadow(0 8px 10px rgba(36, 26, 22, 0.25));
+/* the drawing is square and the screen isn't, so it fits whole (contain)
+   and the white on the sides blends with the white of the paper */
+.tv-screen img.drawing {
+  object-fit: contain;
+  background: #fff;
 }
 
 /* the 90s tv is taller than the other ones (it has the vhs under it), so it's a little narrower */
 .stall-tv.stall-vhs {
-  width: 80%;
+  width: 88%;
   margin: 0 auto 24px;
 }
 

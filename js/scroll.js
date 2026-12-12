@@ -22,7 +22,7 @@ if (!calm && 'IntersectionObserver' in window) {
     });
   }, { threshold: 0.12 });
 
-  const things = document.querySelectorAll('.stall, .find, .tape-strip, .rack, .board, .tower, .front-table, .about-photo, .about-text, .brick-band, .flyer');
+  const things = document.querySelectorAll('.stall, .find, .tape-strip, .rack, .board, .tower, .about-photo, .about-text, .brick-band, .flyer');
   things.forEach(function (el, i) {
     el.classList.add('fade'); // .fade = invisible and a little lower, waiting
     // the ones next to each other come in one after the other (4 is the most in one row)

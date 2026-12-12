@@ -4,7 +4,7 @@ an assortment of creative goods. aka my portfolio!! it's a garage full of old st
 
 i love photography and a lot of my projects ended up being horror and mystery, so i wanted the whole site to feel analog, vintage and a little haunted. like going to a thrift store or a garage sale and digging until you find the good stuff. nothing is for sale tho, it's more like a showcase you have to explore.
 
-still a work in progress so some stuff is broken lol (see the list at the bottom)
+i keep adding new projects as i make them, so it keeps growing little by litle
 
 ## how it's organized
 

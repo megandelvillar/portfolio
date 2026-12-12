@@ -158,13 +158,8 @@ button {
 }
 
 /* =========================
-   SALE PAGE
+   THE GARAGE (the towers)
    ========================= */
-
-/* hanging things are a little crooked */
-.hanging {
-  transform: rotate(1.5deg);
-}
 
 /* the three towers of stuff in the garage, next to each other and standing on the floor */
 .towers {
@@ -172,7 +167,6 @@ button {
   justify-content: center;
   align-items: flex-end;
   gap: 3vw;
-  padding: 30px 20px 0;
 }
 
 /* relative so the tags (position: absolute) stay on the right spot of each tower */
@@ -218,7 +212,7 @@ button {
 .ground {
   height: 26px;
   margin-top: 0;
-  background: linear-gradient(to bottom, rgba(35, 53, 84, 0) 0%, var(--ink-soft) 40%, var(--ink) 100%);
+  background: var(--carbon);
 }
 
 /* =========================
@@ -334,10 +328,14 @@ button {
 }
 
 .price-tag h2 {
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 3px double var(--ink-soft);
   font-family: var(--display);
-  font-weight: 700;
-  font-size: 36px;
-  margin: 0;
+  font-weight: normal;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 1px rgba(36, 26, 22, 0.45);   /* ink bleeding a little into the paper */
 }
 
 .price-tag p {
@@ -526,11 +524,15 @@ button {
 }
 
 .flyer h1 {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: clamp(40px, 6vw, 56px);
-  line-height: 1;
   margin: 4px 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--ink-soft);
+  font-family: var(--display);
+  font-weight: normal;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 1px rgba(36, 26, 22, 0.45);   /* ink bleeding a little into the paper */
 }
 
 .flyer-sub {
@@ -707,23 +709,6 @@ button {
 .price-tag {
   background-image: radial-gradient(rgba(36, 26, 22, 0.08) 1px, transparent 1.3px);
   background-size: 4px 4px;
-}
-
-/* ink bleeding a little into the paper */
-.flyer h1,
-.price-tag h2 {
-  text-shadow: 0 0 1px rgba(36, 26, 22, 0.45);
-}
-
-.price-tag h2 {
-  border-bottom: 3px double var(--ink-soft);
-  padding-bottom: 4px;
-  margin-bottom: 8px;
-}
-
-.flyer h1 {
-  border-bottom: 1px solid var(--ink-soft);
-  padding-bottom: 10px;
 }
 
 /* =========================
@@ -967,23 +952,6 @@ button {
 }
 
 /* =========================
-   EASIER TO READ TITLES
-   ========================= */
-.price-tag h2,
-.flyer h1 {
-  font-weight: normal;
-  letter-spacing: 0.5px;
-}
-
-.price-tag h2 {
-  font-size: 28px;
-}
-
-.flyer h1 {
-  font-size: clamp(32px, 5vw, 44px);
-}
-
-/* =========================
    SIGNS, LIKE THE SIGNS ON THE MINIBUS WINDSHIELDS
    ========================= */
 /* neon letters on carbon, every one a different color */
@@ -1176,11 +1144,6 @@ button {
   transform: rotate(0deg) scale(1.06);
 }
 
-/* the menu button goes all the way to the right */
-.menu-btn {
-  justify-self: end;
-}
-
 /* little paper tabs, the page you're on is the mustard one */
 .top-tabs {
   display: flex;
@@ -1220,9 +1183,10 @@ button {
   background: var(--mustard);
 }
 
-/* the ☰ button, hidden on computers */
+/* the ☰ button, hidden on computers. justify-self end = all the way to the right */
 .menu-btn {
   display: none;
+  justify-self: end;
   width: 46px;
   height: 46px;
   border: 2px solid var(--text);
@@ -1326,10 +1290,6 @@ button {
 .towers {
   margin-top: 40px;
   padding: 60px 20px 0;
-}
-
-.ground {
-  background: var(--carbon);
 }
 
 /* entrance band */
@@ -1553,7 +1513,7 @@ button {
 
   .tape-strip {
     gap: 22px;
-    padding: 36px 20px 46px;
+    padding: 36px 20px 30px;
     background-position: 0 26px;
     background-size: 100% 60px;
   }
@@ -1635,9 +1595,6 @@ button {
     font-size: 13px;
   }
 
-  .tape-strip {
-    padding-bottom: 30px;
-  }
 }
 
 /* =========================
@@ -2050,6 +2007,7 @@ button {
   border: 0;
   background: none;
   cursor: pointer;
+  transform: rotate(1.5deg);   /* a little crooked, like real clothes on a rack */
   transform-origin: top center;
   transition: transform 0.3s;
 }

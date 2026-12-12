@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="garage">
+  <!-- ////// THE GARAGE (browse the stalls) ////// -->
+  <!-- the tabs on top and the footer get added by js/layout.js -->
 
   <header class="garage-head">
     <h1 class="sign-title">
@@ -27,7 +29,7 @@
 
   <section class="towers">
 
-    <!-- ~~ tower 1: photo stuff ~~ -->
+    <!-- ========== TOWER 1: PHOTO STUFF ========== -->
     <div class="tower t-photo">
       <img src="img/objects/tower_photo.webp" alt="tower of old cameras, lamps, paint cans and a typewriter">
 
@@ -46,7 +48,7 @@
       </button>
     </div>
 
-    <!-- ~~ tower 2: screens (the one with the most stuff to click) ~~ -->
+    <!-- ========== TOWER 2: SCREENS (the one with the most stuff to click) ========== -->
     <div class="tower t-screens">
       <img src="img/objects/tower_screens.webp" alt="tower of old tvs, a computer monitor, phones and cables">
 
@@ -63,7 +65,7 @@
       </button>
     </div>
 
-    <!-- ~~ tower 3: music stuff ~~ -->
+    <!-- ========== TOWER 3: MUSIC STUFF ========== -->
     <div class="tower t-music">
       <img src="img/objects/tower_music.webp" alt="tower of a gramophone, speakers, a boombox, a reel to reel and records">
 
@@ -82,6 +84,9 @@
 
   <div class="ground"></div>
 
+  <!-- the order matters: layout.js first (tabs + footer), then the list of projects,
+       the popup and rooms.js, and then garage.js that gives the tags their clicks.
+       letters and scroll go last so they also get the stuff the other files added -->
   <script src="js/layout.js"></script>
   <script src="js/projects.js"></script>
   <script src="js/popup.js"></script>

@@ -47,7 +47,7 @@ everything is in `js/projects.js`. copy a block and change it:
 * `special: true` if it's one of my favorites (it shows up in special finds)
 * screenshots go in `img/projects/`, short muted clips for the film camera go in `video/`
 
-the stalls are at the bottom of the same file. a stall with `page: null` shows the "back in 5 min" sign.
+the stalls are at the bottom of the same file: `name` is what the minibus sign says and `page` is the page it opens.
 
 ## files
 
@@ -61,7 +61,7 @@ the stalls are at the bottom of the same file. a stall with `page: null` shows t
 * `js/scroll.js` fade in when things show up, the parallax piles and the title on the entrance
 * `fonts/` my sign font
 * `tools/build_font.py` the script that makes the font
-* `img/objects/` the cameras, tvs, walkman, cassette, towers and piles. `img/projects/` the screenshots. `img/photos/` my photos. `img/design/` my designs
+* `img/objects/` the cameras, tvs, cassette, towers and piles. `img/projects/` the screenshots. `img/photos/` my photos. `img/design/` my designs
 
 the tvs are real pngs with a see through screen, so the project goes behind them. the three of them take turns on the shelves and the popup uses the same one. their screen positions are in `tvs` at the bottom of `js/projects.js`
 

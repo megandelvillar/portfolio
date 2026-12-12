@@ -1883,6 +1883,12 @@ button {
   filter: drop-shadow(0 8px 10px rgba(36, 26, 22, 0.25));
 }
 
+/* the 90s tv is taller than the other ones (it has the vhs under it), so it's a little narrower */
+.stall-tv.stall-vhs {
+  width: 80%;
+  margin: 0 auto 24px;
+}
+
 .stall-name {
   font-size: 36px;
 }

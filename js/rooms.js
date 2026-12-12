@@ -60,13 +60,7 @@ function renderRoom() {
 
 // go to a room (used by the garage objects and the signs)
 function goToRoom(key) {
-  const r = rooms[key];
-  if (r.page) {
-    window.location.href = r.page; // this is how you change page with js
-    return;
-  }
-  // stalls i'm still setting up get the classic sign from the little shops in bolivia
-  openNote('BACK<br>IN 5 MIN', 'the ' + r.name + ' stall is still being set up. come back soon!');
+  window.location.href = rooms[key].page; // this is how you change page with js
 }
 
 // =========================
@@ -81,9 +75,8 @@ function renderSigns() {
     for (const key in rooms) { // key = websites, photo, coding, design
       const r = rooms[key];
       // the room you're already in gets highlighted
-      const here = (r.page && window.location.pathname.endsWith(r.page)) ? ' here' : '';
-      const closed = r.page ? '' : ' closed'; // the ones still being set up look a little faded
-      html += `<button class="sign${here}${closed}" data-room="${key}">${r.name}</button>`;
+      const here = window.location.pathname.endsWith(r.page) ? ' here' : '';
+      html += `<button class="sign${here}" data-room="${key}">${r.name}</button>`;
     }
     box.innerHTML = html;
   });

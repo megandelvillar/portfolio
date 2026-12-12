@@ -32,7 +32,6 @@ const projects = [
     commsLab: true,
     type: "interactive short film",
     year: "2026",
-    date: "'26 11 25",
     img: "img/projects/heist.jpg",
     video: "video/heist_preview.mp4",
     link: "https://mariam9766.github.io/CommLab-Project4-TheHeist/",
@@ -46,7 +45,6 @@ const projects = [
     commsLab: true,
     type: "audio murder mystery",
     year: "2026",
-    date: "'26 11 04",
     img: "img/projects/murder.jpg",
     link: "https://megandelvillar.github.io/audio-murder-mystery/",
     text: "A murder mystery you solve by listening. Every voice is a witness and one of them is lying. Use headphones!",
@@ -59,7 +57,6 @@ const projects = [
     commsLab: true,
     type: "interactive comic",
     year: "2026",
-    date: "'26 10 13",
     img: "img/projects/comic.jpg",
     link: "https://megandelvillar.github.io/project-2-nyuad-comic/index.html",
     text: "An interactive comic about campus life. Pick a place on the map and see what happened there.",
@@ -73,7 +70,6 @@ const projects = [
     commsLab: true,
     type: "promo website for a short film",
     year: "2026",
-    date: "'26 09 23",
     img: "img/projects/deadbody.jpg",
     link: "https://megandelvillar.github.io/project-1-website/",
     text: "The website for our short film, a dark comedy about a girl who finds a dead body and thinks nobody is watching. The whole page is a face: click an eye to open it, and double click to watch the film.",
@@ -282,12 +278,12 @@ const posterSeries = {
 // =========================
 
 // the rooms of the garage (the stalls)
-// page: null means i'm still setting that one up (it shows a "back in 5 min" sign)
+// name is what the minibus sign says, page is where it takes you
 const rooms = {
-  websites: { name: "websites",        page: "websites.html", blurb: "Things I built for the browser." },
-  photo:    { name: "photography",     page: "photo.html",    blurb: "My photos on a mixtape." },
-  coding:   { name: "creative coding", page: "coding.html",   blurb: "Sketches you can actually play with, all made in p5.js." },
-  design:   { name: "graphic design",  page: "design.html",   blurb: "Prints, merch and other things I designed." }
+  websites: { name: "websites",        page: "websites.html" },
+  photo:    { name: "photography",     page: "photo.html" },
+  coding:   { name: "creative coding", page: "coding.html" },
+  design:   { name: "graphic design",  page: "design.html" }
 };
 
 // =========================

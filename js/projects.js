@@ -65,7 +65,7 @@ const projects = [
     text: "An interactive comic about campus life. Pick a place on the map and see what happened there.",
     who: "class project"
   },
-  // my frist comms lab project: the page is a face and the eyes open when you click them
+  // my first comms lab project: the page is a face and the eyes open when you click them
   {
     title: "Things Not To Do With a Dead Body",
     room: "websites",
